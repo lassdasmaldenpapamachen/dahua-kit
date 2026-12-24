@@ -1,6 +1,5 @@
 <!-- ENTWURF: Erst nach tatsächlicher Veröffentlichung verwenden.
-[[REPO_URL]], [[START_URL]] und [[RELEASE_URL]] durch geprüfte öffentliche Links
-ersetzen. Der Text setzt voraus, dass die angekündigten Inhalte verfügbar sind. -->
+Alle drei Links und die Verfügbarkeit der angekündigten Inhalte vor dem Posten prüfen. -->
 
 Hallo zusammen,
 
@@ -47,11 +46,11 @@ Die öffentlichen Beispielbuilds sind offline geprüft; ihre eigene physische
 Abnahme steht noch aus. Bitte beachte den Prüfstatus des Releases. Die
 HA-Anrufansicht ist auch kein nativer Android-/iOS-Telefonieersatz.
 
-**Projekt und Quellen:** [[REPO_URL]]
+**Projekt und Quellen:** https://github.com/lassdasmaldenpapamachen/dahua-kit
 
-**Hier anfangen / Handbuch:** [[START_URL]]
+**Hier anfangen / Handbuch:** https://github.com/lassdasmaldenpapamachen/dahua-kit/blob/main/docs/start-here.md
 
-**Versionierter Download und Prüfsummen:** [[RELEASE_URL]]
+**Versionierter Download und Prüfsummen:** https://github.com/lassdasmaldenpapamachen/dahua-kit/releases/tag/v1.1.0-rc.1
 
 Danke an alle hier, die über die Jahre Grundlagen und Erfahrungen gesammelt
 haben. Wenn du Verbesserungen, verständlichere Anleitungen oder Tests mitbringen

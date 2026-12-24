@@ -45,11 +45,11 @@ Die öffentlichen Beispielbuilds sind offline geprüft; ihre eigene physische
 Abnahme steht noch aus. Bitte beachte den Prüfstatus des Releases. Die
 HA-Anrufansicht ist auch kein nativer Android-/iOS-Telefonieersatz.
 
-[b]Projekt und Quellen:[/b] [[REPO_URL]]
+[b]Projekt und Quellen:[/b] https://github.com/lassdasmaldenpapamachen/dahua-kit
 
-[b]Hier anfangen / Handbuch:[/b] [[START_URL]]
+[b]Hier anfangen / Handbuch:[/b] https://github.com/lassdasmaldenpapamachen/dahua-kit/blob/main/docs/start-here.md
 
-[b]Versionierter Download und Prüfsummen:[/b] [[RELEASE_URL]]
+[b]Versionierter Download und Prüfsummen:[/b] https://github.com/lassdasmaldenpapamachen/dahua-kit/releases/tag/v1.1.0-rc.1
 
 Danke an alle hier, die über die Jahre Grundlagen und Erfahrungen gesammelt
 haben. Wenn du Verbesserungen, verständlichere Anleitungen oder Tests mitbringen
