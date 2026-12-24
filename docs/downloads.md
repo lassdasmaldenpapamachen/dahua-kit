@@ -1,15 +1,14 @@
 # Downloads und Versionen
 
-## Aktuell vorbereitete erste Ausgabe
+## Erste Vorabversion
 
-**Projektrelease vorgesehen:** `v1.1.0-rc.1`.
+**Projektrelease:** [v1.1.0-rc.1](https://github.com/lassdasmaldenpapamachen/dahua-kit/releases/tag/v1.1.0-rc.1).
 **Enthaltene Installationsreferenz:** `intercom-rebuild-kit-1.0.1.zip`.
 Dies sind unterschiedliche Versionen: neue Repo-Struktur, unveränderte Firmwarebasis.
 
-Der öffentliche Upload ist in diesem vorbereiteten Stand noch nicht erfolgt.
-Öffne nach Veröffentlichung auf der Repo-Startseite **Releases** und dort den
-genannten festen Tag. Eine Vorabversion wird nicht verlässlich durch
-`releases/latest` ausgewählt; verwende den festen Release-Link.
+**[Installationspaket herunterladen](https://github.com/lassdasmaldenpapamachen/dahua-kit/releases/download/v1.1.0-rc.1/intercom-rebuild-kit-1.0.1.zip)** · **[SHA256-Prüfsumme](https://github.com/lassdasmaldenpapamachen/dahua-kit/releases/download/v1.1.0-rc.1/intercom-rebuild-kit-1.0.1.zip.sha256)**
+
+Nutze für diese Vorabversion den oben verlinkten festen Release-Tag.
 
 | Datei | Zweck |
 |---|---|
@@ -37,12 +36,13 @@ Die Modellseiten führen Originalbasis und Custom-Beispiel separat auf.
 Einzelne `.bin`-Dateien sind kein pauschaler Web-Updater-Auftrag. Richte dich
 nach dem modellbezogenen Installationshandbuch.
 
-## Vor der Veröffentlichung
+## Lizenzen
 
-Die [Weitergabefrage](../LICENSE.md) umfasst Herstellerimages und native Assets.
-Solange sie offen ist, wird der vorbereitete Komplettdownload nicht als bereits
-öffentlich verfügbar beworben. Der [Veröffentlichungsablauf](publishing.md)
-führt diese Entscheidung ausdrücklich vor dem öffentlichen Upload auf.
+Die [MIT-Freigabe](../LICENSE.md) gilt für unsere eigenen Teile.
+Herstellerimages und übernommene native Assets behalten ihren gesonderten,
+bisher ungeklärten Weitergabestatus. Die Veröffentlichung behauptet keine
+Herstellerfreigabe. Die aktuelle Lizenzzuordnung liegt dem Release zusätzlich
+als `dahua-kit-LICENSE.md` bei; das Referenzarchiv 1.0.1 bleibt bytegleich.
 
 ## Weitere Modelle
 

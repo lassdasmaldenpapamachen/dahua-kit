@@ -1,8 +1,5 @@
 # dahua-kit v1.1.0-rc.1 — VTO2000A / VTH5241D reference kit
 
-> Vorlage für die erste Veröffentlichung. Erst nach tatsächlichem Upload
-> übernehmen; Inhalte und Weitergabestatus müssen zur Veröffentlichung passen.
-
 Du bekommst einen nach Modell und Hardwarestand gegliederten Gerätekatalog,
 Quellen, Werkzeuge und das vollständige erste Installationshandbuch.
 
@@ -41,3 +38,10 @@ beider Gesprächsrichtungen werden nicht zugesichert.
 
 Fragen und Nachbauberichte sind in Discussions willkommen; Fehler und
 Verbesserungen in Issues, Änderungen als Pull Request.
+
+## Lizenzen
+
+Eigene Beiträge: MIT. Die gesonderte Lizenzzuordnung liegt als `dahua-kit-LICENSE.md` bei.
+Bestehende Drittanbieter-Lizenzen bleiben erhalten. Für Herstellerfirmware und
+übernommene native Assets ist keine Weitergabefreigabe belegt; die Veröffentlichung
+behauptet keine solche Freigabe. Das Installationsarchiv 1.0.1 bleibt unverändert.

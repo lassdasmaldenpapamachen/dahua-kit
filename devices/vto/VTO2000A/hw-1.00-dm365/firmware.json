@@ -5,8 +5,8 @@
     {
       "installation_package": "intercom-rebuild-kit-1.0.1.zip",
       "package_sha256": "665bd0ec86e839539c2e7090473e95193e5e7e34ac0faacfa4b574865c0b5458",
-      "release_url": null,
-      "download_url": null,
+      "release_url": "https://github.com/lassdasmaldenpapamachen/dahua-kit/releases/tag/v1.1.0-rc.1",
+      "download_url": "https://github.com/lassdasmaldenpapamachen/dahua-kit/releases/download/v1.1.0-rc.1/intercom-rebuild-kit-1.0.1.zip",
       "redistribution_status": "pending",
       "kind": "vendor",
       "version": "4.300.0000002.0.R",
@@ -21,8 +21,8 @@
     {
       "installation_package": "intercom-rebuild-kit-1.0.1.zip",
       "package_sha256": "665bd0ec86e839539c2e7090473e95193e5e7e34ac0faacfa4b574865c0b5458",
-      "release_url": null,
-      "download_url": null,
+      "release_url": "https://github.com/lassdasmaldenpapamachen/dahua-kit/releases/tag/v1.1.0-rc.1",
+      "download_url": "https://github.com/lassdasmaldenpapamachen/dahua-kit/releases/download/v1.1.0-rc.1/intercom-rebuild-kit-1.0.1.zip",
       "redistribution_status": "pending",
       "kind": "custom",
       "version": "1.0.1",
