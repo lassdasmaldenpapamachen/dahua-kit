@@ -1,0 +1,15 @@
+{
+  "CreateTime": null,
+  "FamilyName": "",
+  "FirstName": "@CONTACT@",
+  "Nickname": null,
+  "Notes": null,
+  "VTLongNumber": null,
+  "VTMiddleNumber": null,
+  "VTNetAddress": null,
+  "VTShortNumber": "@NUMBER@",
+  "VTSlaveAddress": null,
+  "VTSlaveBindMode": null,
+  "VTSlaveId": null,
+  "VTSlavePort": null
+}

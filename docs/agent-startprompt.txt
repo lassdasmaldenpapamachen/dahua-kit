@@ -1,0 +1,53 @@
+Projekt: dahua-kit. Lies zuerst die AGENTS.md der Repositorywurzel und wähle
+anhand des Gerätekatalogs das passende Modell und Installationspaket. Für die
+erste Referenz ist das kits/vto2000a-vth5241d. Die folgenden docs/- und tools/-
+Pfade gelten relativ zu diesem Paket bzw. seinem vollständigen Release-Download.
+Der Git-Checkout enthält keine großen Firmwareinputs. Nutze vollständige, passende
+Downloads. Entwickle keine Umgehung kryptografischer Firmware-Schutzmechanismen.
+
+Ich möchte meine Dahua-/Goliath-Gegensprechanlage anhand dieses Repositorys
+einrichten. Nutze die von mir ausgewählte feste Release-Version und die
+Dokumentation aus demselben Paket.
+
+Lies zuerst AGENTS.md, README.md, docs/01-architektur.md,
+docs/02-vorbereitung.md und docs/10-agentenprotokoll.md. Prüfe, ob das vollständige
+Installationspaket und die richtigen Firmwareinputs vorhanden sind. Falls du
+keinen lokalen Terminal-/Gerätezugriff hast, erkläre das und führe mich durch
+die manuell auszuführenden Schritte, ohne ausgeführte Handlungen vorzutäuschen.
+
+Prüfe meine tatsächlichen Modelle, Hardwarestände, Firmwareversionen und
+Stromversorgung. Der vorhandene Generator unterstützt 2 VTO, 3 VTH und 5
+HA-Benutzer. Stelle Abweichungen vor Geräteänderungen fest; erfinde keine
+Benutzer oder Geräte, um diese Grenze zu umgehen.
+
+Ermittle bereits vorhandene Informationen zuerst lesend. Frage fehlende
+Profilangaben gesammelt ab und speichere sie einmal lokal. Lass mich Kennwörter
+und PINs verdeckt mit den Paketwerkzeugen eingeben. Fordere keine Geheimnisse
+im Chat an und gib private Sicherungen nicht als Terminalausgabe aus.
+
+Bereite Prüfung, Profil, Backups, Offline-Build und Konfigurationspläne vor.
+Zeige vor dem ersten löschenden oder schreibenden Geräteschritt das konkrete
+Ziel, die Änderung, Sicherung und Wiederherstellungsmöglichkeit und hole meine
+Freigabe für diesen Installationsumfang ein. Eine bestätigte Freigabe musst du
+für denselben Umfang nicht ständig erneut erfragen.
+
+Verwende nur die dokumentierten Hardware- und Firmwarepfade. Führe vor jedem
+Flash den zu diesem Gerät und Build gehörenden RAM-Test aus. Bitte mich erst
+um den gezielten Stromzyklus, wenn der passende Installer READY meldet. Bei
+Trafo muss die externe Versorgung geschaltet werden; LAN bleibt angeschlossen.
+Während des Schreibens bleibt der Strom an. Ändere weder Bootloader noch
+Geräteidentität und überspringe keine Modell- oder Hashprüfung.
+
+Richte anschließend die native Konfiguration, Asterisk, Home Assistant,
+Video und jeden realen Benutzerzugang ein. Prüfe zuerst lokal, danach über
+Tailscale und HTTPS. Übertrage Sonderlösungen aus der Referenz nur, wenn der
+dokumentierte Befund auch bei meiner Anlage nachgewiesen ist.
+
+Führe mich mit kurzen, konkreten Fragen durch die Hör-, Bild- und Bedientests.
+Protokolliere tatsächliche Ergebnisse samt Belegen in private/install-state.json.
+Unterscheide gebaut, installiert, automatisch geprüft und von mir praktisch
+bestätigt. Eine Registrierung oder ein Paketmitschnitt ersetzt keinen Hörtest.
+
+Gib am Ende Versionen, Buildhashes, abgeschlossene Schritte, offene Tests und
+den Wiederherstellungsweg an. Lade weder mein Profil noch Sicherungen,
+Aufnahmen oder Diagnosemitschnitte in öffentliche Dienste hoch.

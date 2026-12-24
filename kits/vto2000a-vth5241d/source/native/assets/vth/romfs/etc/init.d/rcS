@@ -1,0 +1,86 @@
+#! /bin/sh
+/bin/mount -t devpts devpts /dev/pts 
+
+#hotplug
+echo /sbin/mdev > /proc/sys/kernel/hotplug
+
+
+
+mount -t ramfs /dev/ram0  /var
+
+mount -t ramfs /dev/ram2  /utils
+
+# Jarvis test image: use bundled BusyBox if standalone telnetd is absent.
+if [ -x /sbin/telnetd ]; then
+    cp /sbin/telnetd /utils -rf
+else
+    cp /bin/busybox /utils/telnetd
+fi
+cp /sbin/upgraded /utils -rf
+cp /sbin/syshelper /utils -rf
+
+hwclock -r
+hwclock -s
+
+if cat /proc/mtd | grep -q "ARA5402A"; then
+mnt_jffs2_erase "mount -t jffs2 /dev/mtdblock10 /mnt/backup"
+mnt_jffs2_erase "mount -t jffs2 /dev/mtdblock11 /mnt/mtd"
+/bin/mount -t cramfs  /dev/mtdblock2 /mnt/custom
+/bin/mount -t cramfs  /dev/mtdblock5 /mnt/gui
+/bin/mount -t cramfs  /dev/mtdblock6 /mnt/web
+/bin/mount -t cramfs  /dev/mtdblock7 /mnt/pd
+/bin/mount -t squashfs    /dev/mtdblock8 /usr
+/bin/mount -t cramfs    /dev/mtdblock9 /mnt/data
+else
+	if cat /proc/mtd | grep -q "MTD_NEW"; then
+		mnt_jffs2_erase "mount -t jffs2 /dev/mtdblock8 /mnt/backup"
+		mnt_jffs2_erase "mount -t jffs2 /dev/mtdblock9 /mnt/mtd"
+	if cat /proc/mtd | grep -q "VTH2201D"; then
+		mnt_jffs2_erase "mount -t jffs2 /dev/mtdblock3 /mnt/web"
+	else
+		/bin/mount -t cramfs  /dev/mtdblock3 /mnt/web
+	fi
+		/bin/mount -t cramfs  /dev/mtdblock5 /mnt/pd
+		/bin/mount -t squashfs  /dev/mtdblock6 /usr
+		/bin/mount -t cramfs    /dev/mtdblock7 /mnt/data
+	else
+		mnt_jffs2_erase "mount -t jffs2 /dev/mtdblock6 /mnt/backup"
+		mnt_jffs2_erase "mount -t jffs2 /dev/mtdblock7 /mnt/mtd"
+		/bin/mount -t squashfs  /dev/mtdblock9 /usr
+		/bin/mount -t cramfs  /dev/mtdblock2 /mnt/custom
+		/bin/mount -t cramfs  /dev/mtdblock5 /mnt/web
+		/bin/mount -t cramfs  /dev/mtdblock8 /mnt/pd
+		/bin/mount -t cramfs    /dev/mtdblock10 /mnt/data
+
+		#check if the partition exist
+		if cat /proc/mtd | grep -q mtd11; then /bin/mount /dev/mtdblock11 /mnt/gui; fi
+		if cat /proc/mtd | grep -q mtd12; then /bin/mount /dev/mtdblock12 /mnt/pcm; fi
+		if cat /proc/mtd | grep -q mtd13; then /bin/mount /dev/mtdblock13 /mnt/misc; fi
+	fi
+fi
+
+/sbin/insmod /usr/lib/modules/gpio.ko
+sethwinfo
+
+mkdir -p /var/tmp 
+mkdir -p /var/empty
+
+mkdir -p /mnt/mtd/Config /mnt/mtd/Log /mnt/mtd/Config/ppp /mnt/mtd/3A
+mkdir -p /mnt/backup/Config /mnt/backup/Log /mnt/backup/Config/ppp /mnt/backup/3A
+cd /mnt/mtd/Config/ppp
+touch pppoe-enable pap-secrets pppoesessionctx pppoe-redial_time dial-ip
+
+/utils/syshelper 25 &
+
+/bin/gettimeofday 
+/usr/etc/imod
+# Services are started after imod has unpacked sshd and initialized networking.
+# Vendor authentication and login shells remain unchanged.
+if [ -x /var/usr/sshd ]; then
+    /var/usr/sshd
+fi
+if [ -x /utils/telnetd ]; then
+    /utils/telnetd &
+fi
+
+exit 0

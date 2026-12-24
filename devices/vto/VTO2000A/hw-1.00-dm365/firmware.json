@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "device_id": "vto2000a-hw1.00-dm365",
+  "images": [
+    {
+      "installation_package": "intercom-rebuild-kit-1.0.1.zip",
+      "package_sha256": "665bd0ec86e839539c2e7090473e95193e5e7e34ac0faacfa4b574865c0b5458",
+      "release_url": null,
+      "download_url": null,
+      "redistribution_status": "pending",
+      "kind": "vendor",
+      "version": "4.300.0000002.0.R",
+      "vendor_build_date": "20210722",
+      "filename": "General_VTOXXX_Eng_P_16M_SIP_V4.300.0000002.0.R.20210722.bin",
+      "sha256": "29a3d37b237fc0bcf30b01c332eee4ec0477dc576b2ce89856456443bb206544",
+      "archive_member": "firmware/inputs/vto-vendor.bin",
+      "language": "English vendor base",
+      "source": "Dahua; exact original input recorded in reference package 1.0.1",
+      "validation": "hash_pinned_reference_input"
+    },
+    {
+      "installation_package": "intercom-rebuild-kit-1.0.1.zip",
+      "package_sha256": "665bd0ec86e839539c2e7090473e95193e5e7e34ac0faacfa4b574865c0b5458",
+      "release_url": null,
+      "download_url": null,
+      "redistribution_status": "pending",
+      "kind": "custom",
+      "version": "1.0.1",
+      "vendor_base_version": "4.300.0000002.0.R",
+      "filename": "Intercom_VTO2000A_1.00.bin",
+      "sha256": "0760c88f65059761374701323acc9f4bf269414ef72653c17b81fd75a7e3f0c3",
+      "archive_member": "firmware/example/Intercom_VTO2000A_1.00.bin",
+      "language": "German reference customization",
+      "source": "Reference package 1.0.1, example profile",
+      "validation": "offline_verified",
+      "physical_acceptance": "pending"
+    }
+  ]
+}

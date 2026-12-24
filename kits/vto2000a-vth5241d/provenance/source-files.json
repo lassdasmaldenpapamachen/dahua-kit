@@ -1,0 +1,182 @@
+[
+  {
+    "file": "templates/ha/custom_components/jarvis_intercom/vth_events.py",
+    "release_sha256": "c3212abe8a52ab8aba578ab5efb75f31ecd7a2b8b58b03ac693ed2d79d82650a"
+  },
+  {
+    "file": "templates/ha/custom_components/jarvis_intercom/manual.py",
+    "release_sha256": "080ff04bee0d5e18d8f5005c5d4698e79820c7ea8bc5856551b2c730fd14525d"
+  },
+  {
+    "file": "templates/ha/custom_components/jarvis_intercom/__init__.py",
+    "release_sha256": "3a1fa7687b450cd617f8d84c0c7b2620c8b51adedfe72e4d49ba3c1040406368"
+  },
+  {
+    "file": "templates/ha/custom_components/jarvis_intercom/ringing.py",
+    "release_sha256": "26be7cc61250924c90bcd06cd588e19ba86e1fc4abacd33000da079b2063e146"
+  },
+  {
+    "file": "templates/ha/custom_components/jarvis_intercom/voicemail.py",
+    "release_sha256": "a6cb81eb5668b54d6eba489356cdf73a96078d06f89533c715eea1cced588b4e"
+  },
+  {
+    "file": "templates/ha/custom_components/jarvis_intercom/mobile_notify.py",
+    "release_sha256": "2e7b3bea9e8d2196c86c157a53a34304dda4d57cafe9f0b57610082670542273"
+  },
+  {
+    "file": "templates/ha/custom_components/jarvis_intercom/policy.py",
+    "release_sha256": "4e98e62b54a0c29e2a78da83c4cdcf8ad32ed9540782cceb8f41334c77d3474b"
+  },
+  {
+    "file": "templates/ha/custom_components/jarvis_intercom/manifest.json",
+    "release_sha256": "b3ec55051550908cd7a75a8e068d87e55fff42aef85d7a703652906e5ff74cfc"
+  },
+  {
+    "file": "templates/ha/www/jarvis/jarvis-gates.js",
+    "release_sha256": "61ee56dae350e0f157c9291ff651e7a2c525aac1d6b811796f0b0bf6ed4e120f"
+  },
+  {
+    "file": "templates/ha/www/jarvis/jarvis-call-screen.js",
+    "release_sha256": "71635a7e98293b88d41f5b0ae021a96dcc2462f8c13412dff32f8897cb666999"
+  },
+  {
+    "file": "templates/ha/www/jarvis/jarvis-intercom-stations.js",
+    "release_sha256": "87c1fe3c3bbded06f472b409d1d663c039e560a81131f93dd87f479f8bc55d2d"
+  },
+  {
+    "file": "templates/ha/www/jarvis/jarvis-call-history.js",
+    "release_sha256": "161a2725641677d912d8cf6720abda4ab456166449f56f34d7d5ce6f5e4675c1"
+  },
+  {
+    "file": "templates/ha/custom_components/sip_core/__init__.py",
+    "release_sha256": "82d86263c70841e2d81c33171087eb73f731e4866a7ef409e885c61f3d2b2fd5"
+  },
+  {
+    "file": "templates/ha/custom_components/sip_core/const.py",
+    "release_sha256": "4eee455fec504009004a62d762ef058dd21ddfa74070cd9785ce2934690a35c9"
+  },
+  {
+    "file": "templates/ha/custom_components/sip_core/manifest.json",
+    "release_sha256": "1ab0d4f39e73350cc8e97fe888cef19da0c1e0c1eed6d3b6e6fcb654b3b0b9ed"
+  },
+  {
+    "file": "templates/ha/custom_components/sip_core/config_flow.py",
+    "release_sha256": "50e779b8dc8dd524f22c8b444b6f61dc442f5802d52a126682cba1ab3e41ece9"
+  },
+  {
+    "file": "templates/ha/custom_components/sip_core/defaults.py",
+    "release_sha256": "f3dfad38a97e2e9b24101974bf91e90e2ea5f3f7a3bdd56f6a0e38b0cf82e237"
+  },
+  {
+    "file": "templates/ha/custom_components/sip_core/resources.py",
+    "release_sha256": "c6137d45760f9d03f0c800581650965d3914f9fe83c98ef86c3f804f05221dc3"
+  },
+  {
+    "file": "templates/ha/custom_components/sip_core/translations/en.json",
+    "release_sha256": "fb514e7b078f7cd549939a10ab622cd04da86bfd7dc1f551c85c34c47e20a1a0"
+  },
+  {
+    "file": "templates/ha/custom_components/sip_core/www/sip_core.js",
+    "release_sha256": "9463be17047b1e8209be606aedee4e3b348593de269bd3843ac30de88593c0ff"
+  },
+  {
+    "file": "templates/ha/custom_components/sip_core/www/ringback-tone.mp3",
+    "release_sha256": "577bb0dd14b3ff5778819fd71fb4dae1897236c607ddda7d90b0a6ce56a7bc52"
+  },
+  {
+    "file": "templates/ha/custom_components/sip_core/www/sip_core.js.LICENSE.txt",
+    "release_sha256": "8b199dedbb42975129358251e611d58de85c79d4a08c3fca675fc034ccfd2e07"
+  },
+  {
+    "file": "templates/ha/custom_components/sip_core/www/ring-tone.mp3",
+    "release_sha256": "e3a5935db49fd7e9a3d345d01c8cd76ac69ced0b7fc3093c22d5b41509c33d33"
+  },
+  {
+    "file": "templates/ha/custom_components/sip_core/scoped_config.py",
+    "release_sha256": "4971302e7e7a58d0ddb4b0bc9c8ecee119fba3c29a3026c794287e0b1a84e50d"
+  },
+  {
+    "file": "templates/ha/custom_components/sip_core/resources.py",
+    "release_sha256": "c6137d45760f9d03f0c800581650965d3914f9fe83c98ef86c3f804f05221dc3"
+  },
+  {
+    "file": "source/sipcore/package-lock.json",
+    "release_sha256": "ab7ed09d5ab0b5aac83f1b28500908993ba1f1928ee70b210d8cb121d5db132d"
+  },
+  {
+    "file": "source/sipcore/webpack.config.js",
+    "release_sha256": "fc98a439baf834397afca70a28170101c09eb22247c49ed680c831b60c835301"
+  },
+  {
+    "file": "source/sipcore/package.json",
+    "release_sha256": "02eef49fda262e05db5a4952a94c04fe64f0639816099bf5816beca8c45e7c8d"
+  },
+  {
+    "file": "source/sipcore/LICENSE",
+    "release_sha256": "3b6bce08d48124068d7f155f487f75148c0c33b1d240f4dcd58f313b90a5d48a"
+  },
+  {
+    "file": "source/sipcore/src/index.ts",
+    "release_sha256": "92c917e230d0d7de3386661244aa369360c2bd6e675e1619bca85af156bc4656"
+  },
+  {
+    "file": "source/sipcore/src/audio-visualizer.ts",
+    "release_sha256": "f1c49a36702c9791f4a12ff96064b20ebc65fe4267803640547f03923f61411e"
+  },
+  {
+    "file": "source/sipcore/src/sip-call-button.ts",
+    "release_sha256": "6595062d36ffe809bbeb270cc04c640c3e46898f0f1e1fab2b6090e13d9db402"
+  },
+  {
+    "file": "source/sipcore/src/sip-core.ts",
+    "release_sha256": "719bee77ed5964b38c48f41ffce3fdcae0153b6fc3dd1b5f0c41121f0bca986f"
+  },
+  {
+    "file": "source/sipcore/src/sip-contacts-card.ts",
+    "release_sha256": "a22cdc79ea7f7dd2b5b93d5e8d7e61da309a5f2e3a86d19f73e77e2841d2c46f"
+  },
+  {
+    "file": "source/sipcore/src/tsconfig.json",
+    "release_sha256": "369585734450c4f86e8d1fbe68a2a1ce5e03fc99156e3348ab3170cd7e14edc5"
+  },
+  {
+    "file": "source/sipcore/src/sip-call-dialog.ts",
+    "release_sha256": "a94ae13b1939ef6e17a74c3decf3f21bd475f613c8a454df44e2da4b7f0cfda9"
+  },
+  {
+    "file": "source/sipcore/src/sip-call-card.ts",
+    "release_sha256": "36832536aedda71cb80082e785b8b698700b4dc4fc49237aeaf31ec03e1707b1"
+  },
+  {
+    "file": "templates/ha/custom_components/sip_core/www/sip_core.js.LICENSE.txt",
+    "release_sha256": "8b199dedbb42975129358251e611d58de85c79d4a08c3fca675fc034ccfd2e07"
+  },
+  {
+    "file": "templates/pbx/extensions-jarvis-house.conf",
+    "release_sha256": "59d60341455006c1517993423faa8a50d59ee95e3677813c936da2b989be8aa9"
+  },
+  {
+    "file": "templates/pbx/pjsip-jarvis-browser.conf",
+    "release_sha256": "62b32c08f739c18066b809100013a0443c92837e354c3608d0070e6391242a40"
+  },
+  {
+    "file": "templates/ha/jarvis-sip-pilot/browser-config.json",
+    "release_sha256": "96e02f8800f2797a6dab591bdaedbc85ffb0aa1da96f1e2cc4619d43b3580f18"
+  },
+  {
+    "file": "templates/ha/jarvis-sip-pilot/ensure-rtp-nat.py",
+    "release_sha256": "c920d14d422879fea142eb03d682d0ed62115d7a19f6dbcd1f7ada7b88c2a53c"
+  },
+  {
+    "file": "tools/partition_checks.py",
+    "release_sha256": "8e3e8b879b4fe0ba2017f09451da5c59290b525564b5c3eb9a874cac101312b9"
+  },
+  {
+    "file": "tools/vto_partition_checks.py",
+    "release_sha256": "8a3cf838a1a8b03f5bc3866893d3c6397d7e85a432352a831bcf4480de912e23"
+  },
+  {
+    "file": "tools/cramfs.py",
+    "release_sha256": "87e98213aab8fc0e15c4c80ea457d5e3201681b735db9bf144f6695b45a690d5"
+  }
+]

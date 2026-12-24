@@ -1,0 +1,117 @@
+{
+  "schema_version": 1,
+  "network": {
+    "domain": "intercom.example.org",
+    "ha_ip": "192.168.50.10",
+    "gateway": "192.168.50.1",
+    "tailnet_ip": "100.100.10.10",
+    "recovery_interface": "enp1s0"
+  },
+  "credentials": {
+    "sip": "Intercom2026",
+    "admin": "Intercom2026!",
+    "ami": "IntercomAMI2026!"
+  },
+  "house_number": "1099",
+  "sos_number": "1098",
+  "wifi": {
+    "ssid": "",
+    "password": ""
+  },
+  "doors": [
+    {
+      "key": "sw",
+      "title": "Eingang 1",
+      "number": "2001",
+      "ip": "192.168.50.70",
+      "mac": "",
+      "serial_hash": ""
+    },
+    {
+      "key": "ne",
+      "title": "Eingang 2",
+      "number": "2002",
+      "ip": "192.168.50.71",
+      "mac": "",
+      "serial_hash": ""
+    }
+  ],
+  "rooms": [
+    {
+      "key": "r1",
+      "title": "R1 Wohnung 1",
+      "contact": "Alex&Sam",
+      "number": "1001",
+      "ip": "192.168.50.75",
+      "wifi_ip": "",
+      "mac": "",
+      "serial_hash": ""
+    },
+    {
+      "key": "r2",
+      "title": "R2 Wohnung 2",
+      "contact": "Mia&Ben",
+      "number": "1002",
+      "ip": "192.168.50.76",
+      "wifi_ip": "192.168.50.78",
+      "mac": "",
+      "serial_hash": ""
+    },
+    {
+      "key": "r3",
+      "title": "R3 Wohnung 3",
+      "contact": "Kim",
+      "number": "1003",
+      "ip": "192.168.50.77",
+      "wifi_ip": "192.168.50.79",
+      "mac": "",
+      "serial_hash": ""
+    }
+  ],
+  "users": [
+    {
+      "name": "Alex",
+      "floor": "r1",
+      "ha_id": "11111111111111111111111111111111",
+      "endpoint": "intercom-u1",
+      "notify": ""
+    },
+    {
+      "name": "Sam",
+      "floor": "r1",
+      "ha_id": "22222222222222222222222222222222",
+      "endpoint": "intercom-u2",
+      "notify": ""
+    },
+    {
+      "name": "Mia",
+      "floor": "r2",
+      "ha_id": "33333333333333333333333333333333",
+      "endpoint": "intercom-u3",
+      "notify": ""
+    },
+    {
+      "name": "Ben",
+      "floor": "r2",
+      "ha_id": "44444444444444444444444444444444",
+      "endpoint": "intercom-u4",
+      "notify": ""
+    },
+    {
+      "name": "Kim",
+      "floor": "r3",
+      "ha_id": "55555555555555555555555555555555",
+      "endpoint": "intercom-u5",
+      "notify": ""
+    }
+  ],
+  "owner": "11111111111111111111111111111111",
+  "camera": {
+    "enabled": false,
+    "name": "Kamera Garten",
+    "ip": "192.168.50.90",
+    "username": "viewer",
+    "password": "",
+    "rtsp": ""
+  }
+}

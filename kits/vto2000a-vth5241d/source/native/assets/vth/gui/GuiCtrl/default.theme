@@ -1,0 +1,132 @@
+{
+   "Button": {
+      "Bitmap": {
+         "Pushed": "button/button_select.png",
+         "Selected": "button/button_normal.png"
+      },
+      "Color": {
+         "FontNormal": [
+            237,
+            242,
+            245,
+            255
+         ],
+         "FontSelected": [
+            237,
+            242,
+            245,
+            255
+         ],
+         "FontPushed": [
+            237,
+            242,
+            245,
+            255
+         ],
+         "FontDisabled": [
+            128,
+            148,
+            159,
+            255
+         ]
+      }
+   },
+   "Edit": {
+      "Color": {
+         "Background": [
+            17,
+            28,
+            36,
+            255
+         ],
+         "BackgroundSelectd": [
+            29,
+            48,
+            59,
+            255
+         ],
+         "Caret": [
+            237,
+            242,
+            245,
+            255
+         ],
+         "FontNormal": [
+            237,
+            242,
+            245,
+            255
+         ],
+         "FontSelected": [
+            237,
+            242,
+            245,
+            255
+         ],
+         "FrameNormal": [
+            100,
+            123,
+            136,
+            255
+         ],
+         "FrameSelected": [
+            139,
+            212,
+            220,
+            255
+         ]
+      }
+   },
+   "InputDevice": "TouchScreen",
+   "InputTray": {
+      "KeySelMap": false
+   },
+   "Item": {
+      "SingleItemHight": 38
+   },
+   "ListBox": {
+      "Color": {
+         "BackgroundSelectedSingle": [
+            29,
+            48,
+            59,
+            255
+         ]
+      }
+   },
+   "MessageBox": {
+      "Color": {
+         "Font": [
+            237,
+            242,
+            245,
+            255
+         ]
+      },
+      "SelectItem": false
+   },
+   "NumberPad": {
+      "EnableShiftLanguage": false
+   },
+   "Page": {
+      "Bitmap": {
+         "ClosePushed": "pagebase/button_close_select.png",
+         "CloseSelected": "pagebase/button_close_normal.png"
+      },
+      "Color": {
+         "FontNormal": [
+            237,
+            242,
+            245,
+            255
+         ],
+         "FontSelected": [
+            237,
+            242,
+            245,
+            255
+         ]
+      }
+   },
+   "ShowTip": false
+}

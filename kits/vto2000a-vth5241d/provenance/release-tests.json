@@ -1,0 +1,136 @@
+{
+  "schema_version": 1,
+  "release": "intercom-rebuild-kit-1.0.1",
+  "date": "2026-12-09",
+  "status": "OFFLINE_VERIFIED_PHYSICAL_ACCEPTANCE_REQUIRED",
+  "scope": "Public example package extracted from its ZIP; no household devices contacted or changed.",
+  "environment": {
+    "python": "3.13.5",
+    "node": "22.23.4",
+    "npm": "10.9.9",
+    "7zip": "25.01",
+    "gcc": "14.2.0",
+    "playwright": "1.58.2"
+  },
+  "clean_extract_checks": [
+    {
+      "name": "zip_crc_and_all_file_sha256",
+      "status": "pass",
+      "files": 810
+    },
+    {
+      "name": "relative_markdown_links",
+      "status": "pass"
+    },
+    {
+      "name": "python_tests_13",
+      "status": "pass"
+    },
+    {
+      "name": "python_compile",
+      "status": "pass"
+    },
+    {
+      "name": "example_config_render",
+      "status": "pass"
+    },
+    {
+      "name": "firmware_build_from_clean_sources",
+      "status": "pass"
+    },
+    {
+      "name": "firmware_images_bit_identical",
+      "status": "pass",
+      "images": {
+        "Intercom_VTH5241D_1.10.bin": "dc99a52aeacc244714cfdc4465eca16f9bca76fd066e9fe92ac20a4d87e8fe62",
+        "Intercom_VTO2000A_1.00.bin": "0760c88f65059761374701323acc9f4bf269414ef72653c17b81fd75a7e3f0c3"
+      }
+    },
+    {
+      "name": "native_sonia_reproduction",
+      "status": "pass"
+    },
+    {
+      "name": "npm_locked_install",
+      "status": "pass"
+    },
+    {
+      "name": "sip_core_bundle_build",
+      "status": "pass"
+    },
+    {
+      "name": "sip_bundle_bit_identical",
+      "status": "pass"
+    },
+    {
+      "name": "sip_core_lifecycle",
+      "status": "pass"
+    },
+    {
+      "name": "browser_fixture",
+      "status": "pass"
+    }
+  ],
+  "python_test_count": 13,
+  "python_test_skips": 0,
+  "additional_builds": {
+    "identical_example_repeat": {
+      "status": "pass",
+      "images": {
+        "Intercom_VTH5241D_1.10.bin": "dc99a52aeacc244714cfdc4465eca16f9bca76fd066e9fe92ac20a4d87e8fe62",
+        "Intercom_VTO2000A_1.00.bin": "0760c88f65059761374701323acc9f4bf269414ef72653c17b81fd75a7e3f0c3"
+      }
+    },
+    "alternative_room_and_door_numbers_and_sos": {
+      "status": "pass",
+      "sos_number": "4198",
+      "images": {
+        "Intercom_VTH5241D_1.10.bin": "87f4385a49b9d98e682bda891f39aff85bcd93abde2abccf46f6137b8185f798",
+        "Intercom_VTO2000A_1.00.bin": "0760c88f65059761374701323acc9f4bf269414ef72653c17b81fd75a7e3f0c3"
+      }
+    }
+  },
+  "privacy_scan": {
+    "files": 810,
+    "distinct_payloads": 1926,
+    "payload_checks": 10259,
+    "historical_compressed_blocks": 8332,
+    "public_numeric_alphabet_matches_ignored": 368,
+    "unchanged_vendor_numeric_literal_matches": 17,
+    "private_identifier_rules": 19,
+    "known_secret_values_checked": 14,
+    "hits": [],
+    "scope": "Allowlisted release payloads before adding this test report; final report and checksum metadata receive a separate text check.",
+    "exclusions": "Installed node_modules, compiler outputs, caches and all private work are excluded from the ZIP.",
+    "numeric_match_explanation": "Digit-alphabet substrings and identical numeric literals already in hash-pinned vendor originals were distinguished from inserted private data."
+  },
+  "bundle": {
+    "sha256": "9463be17047b1e8209be606aedee4e3b348593de269bd3843ac30de88593c0ff",
+    "reproduced_from_clean_sources": true,
+    "webpack_warnings": "Three bundle-size warnings; no compile errors."
+  },
+  "physical_tests": {
+    "status": "not_executed_for_public_builds",
+    "required": [
+      "Exact-model device flash and display check",
+      "Both entrances x all three rooms, audio and video",
+      "First-answer cancellation",
+      "SOS, house and internal calls",
+      "Every real Android/iOS phone and HA user",
+      "Background/locked-screen return",
+      "VTH and mobile photo/video",
+      "Optional WiFi-only and camera setup",
+      "Restart and recovery acceptance"
+    ]
+  },
+  "historical_reference": "See docs/08-abnahme.md. Earlier reference tests are not counted as public-build physical acceptance.",
+  "published": false,
+  "privacy_revision": {
+    "report": "privacy-review.json",
+    "fixed_private_display_label": true,
+    "python_tests_after_fix": 13,
+    "browser_fixture_after_fix": "pass",
+    "original_firmware_and_sip_bundle_bytes_unchanged": true
+  },
+  "clean_extract_checks_origin": "Initial 1.0 baseline; unchanged firmware and SIP bundle proofs carry forward. The 1.0.1 delta is covered by privacy_revision and the external final archive attestation."
+}

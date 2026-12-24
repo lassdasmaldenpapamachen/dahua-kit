@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "id": "vth5241d-hw1.10-dm365",
+  "type": "vth",
+  "model": "VTH5241D",
+  "hardware": "1.10",
+  "platform": "dm365",
+  "status": "reference_deployed",
+  "public_build_status": "offline_verified",
+  "public_physical_acceptance": "pending",
+  "readme": "devices/vth/VTH5241D/hw-1.10-dm365/README.md",
+  "firmware_catalog": "devices/vth/VTH5241D/hw-1.10-dm365/firmware.json",
+  "kits": [
+    "kits/vto2000a-vth5241d"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "vth-vendor.bin": {
+    "sha256": "28ebf1f919526121de710c5bcbaff54f298b7d32f42d7e5ec7f96cd2bac471cb",
+    "bytes": 13165317,
+    "upstream_filename": "General_VTH52X1D_Eng_P_SIP_V4.300.0000000.5.R.20211126.bin"
+  },
+  "vth-ui-base.bin": {
+    "sha256": "d5281538426a6c171f8ee485bf4505d50a68ec68f3d0f25c231ba751ef242865",
+    "bytes": 12473024,
+    "upstream_filename": "locally modified vendor image"
+  },
+  "vto-vendor.bin": {
+    "sha256": "29a3d37b237fc0bcf30b01c332eee4ec0477dc576b2ce89856456443bb206544",
+    "bytes": 13040330,
+    "upstream_filename": "General_VTOXXX_Eng_P_16M_SIP_V4.300.0000002.0.R.20210722.bin"
+  },
+  "vto-kernel-base.bin": {
+    "sha256": "ca7bc54500110d4c1ffd5b4d49a2fc193e55b9c770a2ff71846e480b35fdeba8",
+    "bytes": 2200240,
+    "upstream_filename": "locally modified vendor image"
+  },
+  "vto-german-data.bin": {
+    "sha256": "0e14be9212c483652dfbd2b34edfe9fb671503c1ea254cc52b4d72d7f29a4a1f",
+    "bytes": 523879,
+    "upstream_filename": "locally modified vendor image"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "schema_version": 1,
+  "devices": [
+    "devices/vto/VTO2000A/hw-1.00-dm365/device.json",
+    "devices/vth/VTH5241D/hw-1.10-dm365/device.json"
+  ]
+}

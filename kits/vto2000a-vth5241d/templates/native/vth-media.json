@@ -1,0 +1,305 @@
+{
+  "Language": "English",
+  "AudioInputVolume": [
+    95
+  ],
+  "AudioOutputVolume": [
+    75
+  ],
+  "Talkback": [
+    {
+      "Compression": "G.711A",
+      "Depth": 16,
+      "Frequency": 8000,
+      "Mode": 0,
+      "Pack": "DHAV",
+      "PacketPeriod": 40
+    }
+  ],
+  "TalkbackDevice": [
+    {
+      "AudioChannel": 0,
+      "AudioEnable": true,
+      "AudioStream": "Extra1",
+      "VideoChannel": 0,
+      "VideoEnable": true,
+      "VideoStream": "Main"
+    }
+  ],
+  "Sound": {
+    "AlarmSound": "/mnt/data/Sounds/alarm/alarm1.mp3",
+    "AlarmSoundEnable": true,
+    "AlarmSoundVolume": 70,
+    "TouchScreenSound": false
+  },
+  "VideoTalkPhoneBasic": {
+    "AlarmOutputEnable": false,
+    "EachCallEnable": true
+  },
+  "VideoTalkPhoneGeneral": {
+    "AlarmVolume": 70,
+    "AutoSnapshot": false,
+    "DisableRingEndTime": "1970-01-01 00:00:00",
+    "DisableRingStartTime": "1970-01-01 00:00:00",
+    "LeaveMessageUpload": false,
+    "LocalVideoEnable": false,
+    "MaxMonitorTime": 300,
+    "MaxRecordTime": 300,
+    "ReviseTime": 0,
+    "RingFile": "/mnt/data/Sounds/phoneRing/phone_ring1.mp3",
+    "RingVolume": 70,
+    "SilenceEnable": false,
+    "SnapEnable": false,
+    "TalkInterface": "eth0",
+    "TalkVolume": 70,
+    "TimeLimit": [
+      {
+        "MaxConnectingTime": 600,
+        "MaxLeaveWordTime": 30,
+        "MaxRingingTime": 30
+      },
+      {
+        "MaxConnectingTime": 120,
+        "MaxLeaveWordTime": 90,
+        "MaxRingingTime": 30
+      },
+      {
+        "MaxConnectingTime": 120,
+        "MaxLeaveWordTime": 30,
+        "MaxRingingTime": 60
+      }
+    ],
+    "VthRingFile": "/mnt/data/Sounds/phoneRing/01_Jarvis_Chime.mp3",
+    "VthRingVolume": 70
+  },
+  "SIPKeepAlive": {
+    "FailTimes": 2,
+    "KeepAliveTime": 300
+  },
+  "Encode": [
+    {
+      "ExtraFormat": [
+        {
+          "Audio": {
+            "Bitrate": 64,
+            "Compression": "G.711Mu",
+            "Depth": 16,
+            "Frequency": 8000,
+            "Mode": 0,
+            "Pack": "DHAV"
+          },
+          "AudioEnable": true,
+          "Video": {
+            "BitRate": 1024,
+            "BitRateControl": "CBR",
+            "Compression": "H.264",
+            "FPS": 13.0,
+            "GOP": 50,
+            "Height": 240,
+            "Pack": "DHAV",
+            "Profile": "Baseline",
+            "Quality": 4,
+            "Width": 320
+          },
+          "VideoEnable": true
+        },
+        {
+          "Audio": {
+            "Bitrate": 64,
+            "Compression": "G.711Mu",
+            "Depth": 16,
+            "Frequency": 8000,
+            "Mode": 0,
+            "Pack": "DHAV"
+          },
+          "AudioEnable": false,
+          "Video": {
+            "BitRate": 256,
+            "BitRateControl": "CBR",
+            "Compression": "H.264",
+            "FPS": 25,
+            "GOP": 50,
+            "Height": 144,
+            "Pack": "DHAV",
+            "Quality": 4,
+            "Width": 176
+          },
+          "VideoEnable": true
+        },
+        {
+          "Audio": {
+            "Bitrate": 64,
+            "Compression": "G.711Mu",
+            "Depth": 16,
+            "Frequency": 8000,
+            "Mode": 0,
+            "Pack": "DHAV"
+          },
+          "AudioEnable": false,
+          "Video": {
+            "BitRate": 256,
+            "BitRateControl": "CBR",
+            "Compression": "H.264",
+            "FPS": 25,
+            "GOP": 50,
+            "Height": 144,
+            "Pack": "DHAV",
+            "Quality": 4,
+            "Width": 176
+          },
+          "VideoEnable": true
+        }
+      ],
+      "MainFormat": [
+        {
+          "Audio": {
+            "Bitrate": 64,
+            "Compression": "G.711Mu",
+            "Depth": 16,
+            "Frequency": 8000,
+            "Mode": 0,
+            "Pack": "DHAV",
+            "PacketPeriod": 40
+          },
+          "AudioEnable": true,
+          "Video": {
+            "BitRate": 2048,
+            "BitRateControl": "CBR",
+            "Compression": "H.264",
+            "FPS": 25,
+            "GOP": 50,
+            "Height": 600,
+            "Pack": "DHAV",
+            "Quality": 4,
+            "Width": 1024
+          },
+          "VideoEnable": true
+        },
+        {
+          "Audio": {
+            "Bitrate": 64,
+            "Compression": "G.711Mu",
+            "Depth": 16,
+            "Frequency": 8000,
+            "Mode": 0,
+            "Pack": "DHAV",
+            "PacketPeriod": 40
+          },
+          "AudioEnable": true,
+          "Video": {
+            "BitRate": 2048,
+            "BitRateControl": "CBR",
+            "Compression": "H.264",
+            "FPS": 25,
+            "GOP": 50,
+            "Height": 600,
+            "Pack": "DHAV",
+            "Quality": 4,
+            "Width": 1024
+          },
+          "VideoEnable": true
+        },
+        {
+          "Audio": {
+            "Bitrate": 64,
+            "Compression": "G.711Mu",
+            "Depth": 16,
+            "Frequency": 8000,
+            "Mode": 0,
+            "Pack": "DHAV",
+            "PacketPeriod": 40
+          },
+          "AudioEnable": true,
+          "Video": {
+            "BitRate": 2048,
+            "BitRateControl": "CBR",
+            "Compression": "H.264",
+            "FPS": 25,
+            "GOP": 50,
+            "Height": 600,
+            "Pack": "DHAV",
+            "Quality": 4,
+            "Width": 1024
+          },
+          "VideoEnable": true
+        }
+      ],
+      "SnapFormat": [
+        {
+          "Audio": {
+            "Bitrate": 64,
+            "Compression": "PCM",
+            "Depth": 16,
+            "Frequency": 16000,
+            "Mode": 0,
+            "Pack": "DHAV"
+          },
+          "AudioEnable": false,
+          "Video": {
+            "BitRate": 5120,
+            "BitRateControl": "CBR",
+            "Compression": "H.264",
+            "FPS": 25,
+            "GOP": 50,
+            "Height": 600,
+            "Pack": "DHAV",
+            "Quality": 5,
+            "Width": 1024
+          },
+          "VideoEnable": true
+        },
+        {
+          "Audio": {
+            "Bitrate": 64,
+            "Compression": "PCM",
+            "Depth": 16,
+            "Frequency": 16000,
+            "Mode": 0,
+            "Pack": "DHAV"
+          },
+          "AudioEnable": false,
+          "Video": {
+            "BitRate": 5120,
+            "BitRateControl": "CBR",
+            "Compression": "H.264",
+            "FPS": 25,
+            "GOP": 50,
+            "Height": 480,
+            "Pack": "DHAV",
+            "Quality": 5,
+            "Width": 640
+          },
+          "VideoEnable": true
+        },
+        {
+          "Audio": {
+            "Bitrate": 64,
+            "Compression": "PCM",
+            "Depth": 16,
+            "Frequency": 16000,
+            "Mode": 0,
+            "Pack": "DHAV"
+          },
+          "AudioEnable": false,
+          "Video": {
+            "BitRate": 5120,
+            "BitRateControl": "CBR",
+            "Compression": "H.264",
+            "FPS": 25,
+            "GOP": 50,
+            "Height": 480,
+            "Pack": "DHAV",
+            "Quality": 5,
+            "Width": 640
+          },
+          "VideoEnable": true
+        }
+      ]
+    }
+  ],
+  "Registar": [
+    {
+      "ServerType": "VTO"
+    }
+  ]
+}

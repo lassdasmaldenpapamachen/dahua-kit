@@ -1,0 +1,34 @@
+Datenschutz-Nachprüfung — Paket 1.0.1
+
+Ergebnis: Ein verbliebenes privates Ortslabel wurde entfernt. Nach der
+erweiterten Nachprüfung bestehen keine ungeklärten persönlichen Datenfunde.
+Der alte Wert wird in diesem öffentlichen Bericht nicht wiederholt.
+
+Geprüft wurde die tatsächlich erzeugte ZIP mit 812 Dateien.
+Abgleich: 1.645 private Quelldokumente, sieben SOPS-Stände, 1.537 Vergleichswerte
+und 8777 kodierte Varianten. Entpackte Firmware, frühere
+komprimierte Blöcke, Unicode/UTF-16, Base64/Hex, Source-Maps, dekodierte JSON-
+und JavaScript-Zeichenfolgen, URLs sowie Archiv-/Bild-/Audio-Metadaten gehören
+zum Prüfungsumfang. 8151 unterschiedliche Datenobjekte wurden geprüft.
+
+507 geänderte Grafiken wurden per OCR und Sichtkontrolle untersucht.
+85 unterschiedliche Audiodateien wurden anhand ihrer Herkunft und Hashes
+zugeordnet: Herstellerdateien, allgemeine synthetische Ansagen und Klingeltöne.
+Keine persönlichen Fotos oder Gesprächsaufnahmen wurden festgestellt.
+
+Die Ortsbezeichnung kommt jetzt ausschließlich aus dem Profil. Ein zusätzlicher
+Test prüft beide Eingangsnamen in zwei Profilen. Öffentliche Herkunftsdateien
+enthalten nur noch Hashes bereinigter Dateien, keine privaten Vorstufen-Hashes.
+13 Python-Tests und die Browserprüfung bestanden. Alle Firmware- und Mediendateien
+sind byteidentisch mit dem vollständig untersuchten Bestand. ZIP-CRC, sämtliche
+Dateiprüfsummen und Dokumentationslinks sind gültig.
+
+Bewusst enthalten bleiben öffentliche Beispiele und Standardkennwörter,
+Hersteller-Standardwerte, generische Projektnamen sowie Autoren-/Lizenzhinweise
+und öffentliche Dokumentationslinks. Mitgelieferte SSH-Schlüssel stammen
+byteidentisch aus den Herstelleroriginalen, nicht aus eurem Haushalt.
+Eine mathematische Garantie über beliebige unbekannte Inhalte ist damit
+nicht verbunden; der konkrete Prüfungsumfang ist oben und in der JSON-Datei dokumentiert.
+
+Archiv: intercom-rebuild-kit-1.0.1.zip
+SHA256: 665bd0ec86e839539c2e7090473e95193e5e7e34ac0faacfa4b574865c0b5458

@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "id": "vto2000a-hw1.00-dm365",
+  "type": "vto",
+  "model": "VTO2000A",
+  "hardware": "1.00",
+  "platform": "dm365",
+  "status": "reference_deployed",
+  "public_build_status": "offline_verified",
+  "public_physical_acceptance": "pending",
+  "readme": "devices/vto/VTO2000A/hw-1.00-dm365/README.md",
+  "firmware_catalog": "devices/vto/VTO2000A/hw-1.00-dm365/firmware.json",
+  "kits": [
+    "kits/vto2000a-vth5241d"
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "revision": "1.0.1",
+  "date": "2026-12-09",
+  "scope": "Public package and its nested firmware, source maps, metadata and media assets.",
+  "comparison": {
+    "private_source_documents": 1645,
+    "encrypted_vault_snapshots_read_in_memory": 7,
+    "comparison_values": 1537,
+    "encoded_variants": 8777
+  },
+  "expanded_payloads": 7839,
+  "expanded_unique_bytes": 315979343,
+  "retained_compressed_blocks": 8351,
+  "decoded_pem_objects": 8,
+  "media": {
+    "changed_images_ocr": 507,
+    "changed_images_visually_reviewed": 507,
+    "contact_sheets": 7,
+    "ocr_private_hits": 0,
+    "ocr_reviewed_generic_project_label_matches": 1,
+    "audio_unique": 85,
+    "audio_categories": {
+      "unchanged_vendor_audio": 43,
+      "generic_synthetic_speech": 28,
+      "synthesized_instrumental_ringtone": 10,
+      "non_speech_tone": 2,
+      "unmodified_upstream_sip_tone": 2
+    },
+    "audio_unclassified": 0
+  },
+  "correction": {
+    "confirmed_private_findings_in_previous_revision": 1,
+    "file": "templates/ha/jarvis-sip-pilot/browser-config.json",
+    "description": "A site-specific entrance display label remained as a JSON Unicode escape. It is now the profile token @D2_TITLE@. The old label is intentionally not repeated in this public report.",
+    "regression": "Both rendered entrance names must equal the corresponding profile titles for both tested profiles."
+  },
+  "reviewed_non_private_matches": [
+    "Unchanged manufacturer binaries and default literals",
+    "Documented public bootstrap credentials and manufacturer project PIN",
+    "Generic software/component labels and translation strings",
+    "Maximum operators, protocol status names and other programming terms",
+    "SHA256 substrings and example UUID alphabets",
+    "Short accidental sequences in compressed bytes",
+    "Upstream authors, licenses, documentation URLs and protocol examples"
+  ],
+  "key_material": "Packaged SSH host keys are byte-identical to the supplied vendor originals. No household-generated SSH/TLS key was identified. Kernel occurrences of key headers were distinguished from actual keys.",
+  "validation": {
+    "python_tests": 13,
+    "python_tests_passed": true,
+    "browser_fixture_passed": true,
+    "firmware_bytes_changed": false,
+    "individual_secret_values_in_this_report": false
+  },
+  "archive_attestation": "The final archive SHA256 and completed final check are recorded in the accompanying PRIVACY-REVIEW.json outside the ZIP.",
+  "limits": "A finite audit against known private data and inspected artifacts is not a mathematical guarantee about all unknown information. Public defaults, manufacturer material and required third-party attribution remain intentional.",
+  "metadata_minimization": "Public source provenance contains only sanitized release hashes; private predecessor fingerprints are omitted."
+}

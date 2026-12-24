@@ -1,0 +1,4689 @@
+{
+  "vth": [
+    {
+      "partition": "romfs",
+      "path": "/etc/init.d/rcS",
+      "before_sha256": "a646a46b506636956a1e21fc77a8b26e2d23266611ec5320ef2574630f89293f",
+      "after_sha256": "7103e735d1335a9d7355e492735a6a631cab17c93b00fece3733799aef819093",
+      "bytes": 2656
+    },
+    {
+      "partition": "gui",
+      "path": "/GuiCtrl/bmp_frame.png",
+      "before_sha256": "368bcfa843ea58d379c3fb3b853574c2ad992885d3f01d3a25f0e5c3819b6a18",
+      "after_sha256": "9c7e8123ac46a787b02fc8a5df9ad7f010573999e2a9f74610d4283a0ee8e651",
+      "bytes": 1328
+    },
+    {
+      "partition": "gui",
+      "path": "/GuiCtrl/button/button_normal.png",
+      "before_sha256": "b55aac75bd7704335928f42a1638e0647e71bdbaabbceb66b55d1c0b8f6ada57",
+      "after_sha256": "9ffe3e03ba6173e2ad3ccd822be3d08faa706c3ab2f2c28f17d96086de20655a",
+      "bytes": 121
+    },
+    {
+      "partition": "gui",
+      "path": "/GuiCtrl/button/button_select.png",
+      "before_sha256": "7b0bffd7aed6a94e5d560ba796fec99ed65622309dfe51af555c25eb15ebfb7c",
+      "after_sha256": "8cea1faf59fb47022493c24a012f3b4cfde0cde4d04a5862818e107d33d1be3a",
+      "bytes": 288
+    },
+    {
+      "partition": "gui",
+      "path": "/GuiCtrl/default.theme",
+      "before_sha256": "2ad3dd9411fc6b613fdba5dfc7dc81c8da3025d944c48a3f27652835ce2c9c77",
+      "after_sha256": "2e01826c94c5dc487f13cca0762863924d2473441b633af709442b1953e5f271",
+      "bytes": 2308
+    },
+    {
+      "partition": "gui",
+      "path": "/GuiCtrl/edit_focus.png",
+      "before_sha256": "4a5cdc46ebcd6a8f30510450adc896209b0f5f7c08822a82d4c8729ff5b6689b",
+      "after_sha256": "580d8eda23a1487841a95e5cd1b25a6bb7fb86d8bd1da756b38df19c790b5bf1",
+      "bytes": 201
+    },
+    {
+      "partition": "gui",
+      "path": "/GuiCtrl/edit_normal.png",
+      "before_sha256": "4a5cdc46ebcd6a8f30510450adc896209b0f5f7c08822a82d4c8729ff5b6689b",
+      "after_sha256": "9ce826b59af032aaee1c5c46936603777417c20f93057b06c9a1ef0da31442b6",
+      "bytes": 201
+    },
+    {
+      "partition": "gui",
+      "path": "/GuiCtrl/edit_select.png",
+      "before_sha256": "4a5cdc46ebcd6a8f30510450adc896209b0f5f7c08822a82d4c8729ff5b6689b",
+      "after_sha256": "580d8eda23a1487841a95e5cd1b25a6bb7fb86d8bd1da756b38df19c790b5bf1",
+      "bytes": 201
+    },
+    {
+      "partition": "gui",
+      "path": "/GuiCtrl/inputtray/0_hover.png",
+      "before_sha256": "792584a0e4b1e311a28b7866aea486a3396b934db055bdaa0f51e871f7c148ec",
+      "after_sha256": "42b6d0c2138e43cb7ada5994018c22afd1a0386359882add0a48d9321cb0c3f4",
+      "bytes": 1266
+    },
+    {
+      "partition": "gui",
+      "path": "/GuiCtrl/inputtray/0_normal.png",
+      "before_sha256": "7b5a309869afc647454c82aa7c7bb03ca81ccd189c458a1f8faa5f7b872712c7",
+      "after_sha256": "42e98a267ea8fa8d82bb0249781367fef3475342f9e34bed3e6e1866503f1612",
+      "bytes": 1265
+    },
+    {
+      "partition": "gui",
+      "path": "/GuiCtrl/inputtray/1_hover.png",
+      "before_sha256": "9daa13204b1112fe7c3c2b55bb69d8640bf50e4030ae31aaf140fb655f0c7a9d",
+      "after_sha256": "891560478df69fe35a6272b787c4a6e6cba90db60f68953353582be4fd74f243",
+      "bytes": 1199
+    },
+    {
+      "partition": "gui",
+      "path": "/GuiCtrl/inputtray/1_normal.png",
+      "before_sha256": "9ecf59fe3118829fb85c3a7bc921410b66a99bb21c626790278ea4d66caf3e3f",
+      "after_sha256": "71ee23778b34457280fc9ac9a6f9a988f924e02751adca82ffaa7a13a9f7e842",
+      "bytes": 1200
+    },
+    {
+      "partition": "gui",
+      "path": "/GuiCtrl/inputtray/2_hover.png",
+      "before_sha256": "d9fb7adda09a86757d7336f609f858d0b07eb804952235331ce122b1eca09c72",
+      "after_sha256": "9dcca67de5b251cd44d8ec9971b8fd9b4031b38844a80b24db0064a4046d6185",
+      "bytes": 1294
+    },
+    {
+      "partition": "gui",
+      "path": "/GuiCtrl/inputtray/2_normal.png",
+      "before_sha256": "aacb8ef8febaa6674bc94ee7ece2c2d0e3e6db733ad36f3206205f8e1a9af6d5",
+      "after_sha256": "f1e23b1e13a2fc7683549d12a3d3fedc743500adb4fef26f345964995b3cc50e",
+      "bytes": 1277
+    },
+    {
+      "partition": "gui",
+      "path": "/GuiCtrl/inputtray/3_hover.png",
+      "before_sha256": "452916fe8fcee8719c77416e0cdeeecc48c31aa44726143bd2217e4acaac98f4",
+      "after_sha256": "60565997b512bee3de774fc1585fdbc33810edfde5b251a37091e6ed3d980664",
+      "bytes": 1289
+    },
+    {
+      "partition": "gui",
+      "path": "/GuiCtrl/inputtray/3_normal.png",
+      "before_sha256": "9d1bc9bf50287797a56a19ff34c2a0443e1d8671404f681f7ce7ab316f929763",
+      "after_sha256": "db7917bf5793a15903de826266833f404fee20aba2b900c97c7068aff6842778",
+      "bytes": 1284
+    },
+    {
+      "partition": "gui",
+      "path": "/GuiCtrl/inputtray/4_hover.png",
+      "before_sha256": "dc54f9920e47251cb80ec2fa45eefb0d7c6be58ce756e3021cb6ae8eee087479",
+      "after_sha256": "cfb7ce6dc4672706e839ef78d6e3dbb5fa2e4dc358290dac88bbe7e54162857a",
+      "bytes": 1271
+    },
+    {
+      "partition": "gui",
+      "path": "/GuiCtrl/inputtray/4_normal.png",
+      "before_sha256": "782cd9d96db3e8d067e9c75057d8c7520dbb77a7cb0fb4d8b377b088f4728efb",
+      "after_sha256": "2ebf5ae8ed2d8aa1472e4a65181d50d69e1b6a1a6989dd9cada11783b0626ccf",
+      "bytes": 1272
+    },
+    {
+      "partition": "gui",
+      "path": "/GuiCtrl/inputtray/5_hover.png",
+      "before_sha256": "da4070814d7c9c1ad9e66e8b4ba599e5fd5057cb4f0130ccae4443c1a6805346",
+      "after_sha256": "57110a320ea465d530b324071e0538ede58ac91a45e1231216b6e07879be6e18",
+      "bytes": 1301
+    },
+    {
+      "partition": "gui",
+      "path": "/GuiCtrl/inputtray/5_normal.png",
+      "before_sha256": "5c5323df67d560f401589668c7c24b34112d008e7f1169eee6c81d44aaed9995",
+      "after_sha256": "ea790dee765ee020a6a0e0cc0708e93ac8583b0267b011ab216cc0f97c1faeb0",
+      "bytes": 1295
+    },
+    {
+      "partition": "gui",
+      "path": "/GuiCtrl/inputtray/6_hover.png",
+      "before_sha256": "72bdec0ce0a0fbcfab748bdbf72379253a785faea632acab2354985d3432a2a7",
+      "after_sha256": "cb527305a69170e079ad5f558702ad99032fef773548d02c13e6c4f81f729f86",
+      "bytes": 1316
+    },
+    {
+      "partition": "gui",
+      "path": "/GuiCtrl/inputtray/6_normal.png",
+      "before_sha256": "70dba0f9860a303d108c1278fd9c6f95c9063f2d8eda4479754d68619c130644",
+      "after_sha256": "d93354eb2dcec7238ab980948d2fba5e4d85769c252b3ea9687384a4cb35f7fa",
+      "bytes": 1311
+    },
+    {
+      "partition": "gui",
+      "path": "/GuiCtrl/inputtray/7_hover.png",
+      "before_sha256": "74dd9f2a7600baefeecb3ae167d600daee067bcbebdcdace7f9bac13ad744e81",
+      "after_sha256": "6d95b5f631c867cb3e4a78cd447bc4235db5ea726865662b84d7cf2267ed28cb",
+      "bytes": 1248
+    },
+    {
+      "partition": "gui",
+      "path": "/GuiCtrl/inputtray/7_normal.png",
+      "before_sha256": "46a878913f5e1e3326561200747aa3d2b7c8aa454184206b57770f9b0b96fb99",
+      "after_sha256": "a2eab8e1d3c5e10f3c756aa8f29ff0f9ed14be64c5c62c0fab4241ac3711440a",
+      "bytes": 1250
+    },
+    {
+      "partition": "gui",
+      "path": "/GuiCtrl/inputtray/8_hover.png",
+      "before_sha256": "8e260fd3dc0c62db5074b21715c8ccc89d0bcde5a406b95c9f660cd3fd466825",
+      "after_sha256": "465e40d827270b805d2f99d6e582e6b3b77576c7f11d5d6b27e50bd32395509b",
+      "bytes": 1316
+    },
+    {
+      "partition": "gui",
+      "path": "/GuiCtrl/inputtray/8_normal.png",
+      "before_sha256": "5331c31651bbcc85bbf364eaea11df48a0faf964a6a9027939481d9a2567b5da",
+      "after_sha256": "99e55d16f9605a933d90ad1510d6c01b885309b6267ee5087e9b155786ba5260",
+      "bytes": 1308
+    },
+    {
+      "partition": "gui",
+      "path": "/GuiCtrl/inputtray/9_hover.png",
+      "before_sha256": "d6e36c353d018650b9c21eb4c1ae9a2d508514926e6c930aae10b97742364db7",
+      "after_sha256": "61d3bb833cb672b4f7ea546f9bd16eb08b4ee257c6f6142d071ddd335f755a8e",
+      "bytes": 1321
+    },
+    {
+      "partition": "gui",
+      "path": "/GuiCtrl/inputtray/9_normal.png",
+      "before_sha256": "7c4ead53f462f5f61b365454acb030a6ab95f7b3d22b6d7efab7ee58046d605b",
+      "after_sha256": "7bcb470afd1007ed1363ec7c23979b95dfb6cdad6d31c24a6d8d590b4aa14fab",
+      "bytes": 1315
+    },
+    {
+      "partition": "gui",
+      "path": "/GuiCtrl/inputtray/button_bg.png",
+      "before_sha256": "cce54eeab794ed512c45cdd546b8e0e31d72b2609922f1428752a6d8324cc511",
+      "after_sha256": "c201587dcc8adbd4ade7cb8c6c193419febee330ac9e7adcabe68158462b8170",
+      "bytes": 1184
+    },
+    {
+      "partition": "gui",
+      "path": "/GuiCtrl/inputtray/charlist_background.png",
+      "before_sha256": "8d8e394bf4211eae2bfa8a3ac0ecab4062c9536ded811312f9d0c4c24709ee56",
+      "after_sha256": "947d93269076efa2c72c0f1ceef77cbb7c21f74fdf3a47b99102fe8eba47951e",
+      "bytes": 1160
+    },
+    {
+      "partition": "gui",
+      "path": "/GuiCtrl/inputtray/keyboard_background.png",
+      "before_sha256": "108631e8bcab029bfcb7d4113807abe5b3186173362ffd79c137c284ece587d7",
+      "after_sha256": "8cfab70637fc9f6e3cafde59fc426829383682a70345d133d3c947f630ee4d2c",
+      "bytes": 1257
+    },
+    {
+      "partition": "gui",
+      "path": "/GuiCtrl/inputtray/number_keyboard_background.png",
+      "before_sha256": "cce54eeab794ed512c45cdd546b8e0e31d72b2609922f1428752a6d8324cc511",
+      "after_sha256": "c201587dcc8adbd4ade7cb8c6c193419febee330ac9e7adcabe68158462b8170",
+      "bytes": 1184
+    },
+    {
+      "partition": "gui",
+      "path": "/GuiCtrl/inputtray/number_sbutton_normal.png",
+      "before_sha256": "c576a3f968f07d6f9756009352ff3b676ed9d6e5416fcedda683118fcf62d660",
+      "after_sha256": "71cc6884a2ec5a65e67f2283e0d0b5edc8a1875ec564b6b29aff515a9a1e2a5b",
+      "bytes": 1132
+    },
+    {
+      "partition": "gui",
+      "path": "/GuiCtrl/inputtray/number_sbutton_select.png",
+      "before_sha256": "55039541730a6fd1f25ab5d93ca4191a7cd6f71f46e9e5710a75bd092ccd71b8",
+      "after_sha256": "b5b19a8981c0dc58ed71edde6c79766a672a4de64e2b26a9d627e3e81e88f1d0",
+      "bytes": 1132
+    },
+    {
+      "partition": "gui",
+      "path": "/GuiCtrl/inputtray/sbutton_normal.png",
+      "before_sha256": "028cde16bdb28663dcad3803c9c4a782e7dbcaa9c06774c4ad7e753f405c31d4",
+      "after_sha256": "cccdb43d57f3b3c835e05c0fd9918812fda7c98e74d644c629c8f421b9ccb38d",
+      "bytes": 1125
+    },
+    {
+      "partition": "gui",
+      "path": "/GuiCtrl/inputtray/sbutton_select.png",
+      "before_sha256": "c74f817fcfaa74682644848884913f372883f331177a5ba4577160adae86aec5",
+      "after_sha256": "4a0fe565d786df8090106f96fd6a39e5e505597fe6a70611702e02375f657d9f",
+      "bytes": 1125
+    },
+    {
+      "partition": "gui",
+      "path": "/GuiCtrl/main_frame.png",
+      "before_sha256": "939a028b5e87b414db404ece8403ade3fe228496f3dd5d5d16f8908349cb0d07",
+      "after_sha256": "7b5f55e3d8205035f28ab38aae88fa83dcfdb85f3cef809c6a3046a87999200f",
+      "bytes": 1138
+    },
+    {
+      "partition": "gui",
+      "path": "/GuiCtrl/main_frame_title.png",
+      "before_sha256": "1526c04586b2971e1b00ca617d66c3669bf521aa41d9f0c236ec0cd5904edde6",
+      "after_sha256": "227ce8b67832dec8b265a9150e076332a79a1b7b2dc1d76dac0790a59bb19718",
+      "bytes": 399
+    },
+    {
+      "partition": "gui",
+      "path": "/GuiCtrl/pagebase/button_close_normal.png",
+      "before_sha256": "4a924e60bb73052a31ad20fc141c55df0498551fa5cfaf8f8fa215eac9d70100",
+      "after_sha256": "597c1c8cb4757b8d67baa72839f59f13247376ca5d8a2b663643da8aec036acc",
+      "bytes": 230
+    },
+    {
+      "partition": "gui",
+      "path": "/GuiCtrl/pagebase/button_close_select.png",
+      "before_sha256": "44f1f78f07710d74ffb11d3ad6fd3b77cd92ecba253ddd98d46b5d88e67995bb",
+      "after_sha256": "597c1c8cb4757b8d67baa72839f59f13247376ca5d8a2b663643da8aec036acc",
+      "bytes": 230
+    },
+    {
+      "partition": "gui",
+      "path": "/SIPGuiCtrl/VTH1510/videotalk/eng_#_hover.png",
+      "before_sha256": "597861594c280fb5cae616e238cdd2531e1f86f4dc4704fc7077e142254dff87",
+      "after_sha256": "087a75c39b9088dee3d7f6e6856c80d5993cfb645af3319c5e5e1cbb4fafa06f",
+      "bytes": 1351
+    },
+    {
+      "partition": "gui",
+      "path": "/SIPGuiCtrl/VTH1510/videotalk/eng_#_normal.png",
+      "before_sha256": "e31c61ac87e8b43174b6f17cfa6b931e181b4b2f56627398591d3e2c3d613a21",
+      "after_sha256": "24f164149b9de0c171111d6ca59176286319250983cbd7460a037cecbb597b99",
+      "bytes": 1358
+    },
+    {
+      "partition": "gui",
+      "path": "/SIPGuiCtrl/VTH1510/videotalk/eng_0_hover.png",
+      "before_sha256": "983dbb15986500280a16c9d63a6454ff309066ef23bd3afa3af066711f08f183",
+      "after_sha256": "955c4edd894ce3a733de88f2d61b74cfdff957ff6cbb785af06d86cd7434ffdc",
+      "bytes": 1302
+    },
+    {
+      "partition": "gui",
+      "path": "/SIPGuiCtrl/VTH1510/videotalk/eng_0_normal.png",
+      "before_sha256": "7c8450530af6dc7bea23eebbf74e8d040ba96e849407c879dd8f75a3c83d5e2d",
+      "after_sha256": "5df97032b45c5eb5ddd65694bbd263dffd8353b83ef11e006e03405b157194aa",
+      "bytes": 1297
+    },
+    {
+      "partition": "gui",
+      "path": "/SIPGuiCtrl/VTH1510/videotalk/eng_123_hover.png",
+      "before_sha256": "3c9b841c5ce8b21aa74397651ab37f404cbbb23b6284e847c0503d91c1971c35",
+      "after_sha256": "765c4e5ba3f3d62bd6f1ddf2c9a1768b51d04118eb9fe2c1c6b385938ebd94e2",
+      "bytes": 1549
+    },
+    {
+      "partition": "gui",
+      "path": "/SIPGuiCtrl/VTH1510/videotalk/eng_123_normal.png",
+      "before_sha256": "132444bb60038bdfabccd18cce2980c829abd3728b6b3f74aa960156ef3d5046",
+      "after_sha256": "6a5ba2542dacf67140bfd76a2bac54bb030efd23be90fdeeb7089937ecab8632",
+      "bytes": 1525
+    },
+    {
+      "partition": "gui",
+      "path": "/SIPGuiCtrl/VTH1510/videotalk/eng_1_hover.png",
+      "before_sha256": "fa377924d5141e890bf1d0da841253a4ad203344a8e129505ef6895123734a89",
+      "after_sha256": "eced6924170b697265d2c1b22742b38eab1fb30b8e07e40fbe7098f6eaa5eb37",
+      "bytes": 1219
+    },
+    {
+      "partition": "gui",
+      "path": "/SIPGuiCtrl/VTH1510/videotalk/eng_1_normal.png",
+      "before_sha256": "e9475bdfd2c01e94ae4c6817879fc618a2b398c3d1ba2684b1f5ce7661e693bd",
+      "after_sha256": "d7e3a3369e44b81917b0e83a35136ac76bc6a6436ca1f76726df518964203a01",
+      "bytes": 1213
+    },
+    {
+      "partition": "gui",
+      "path": "/SIPGuiCtrl/VTH1510/videotalk/eng_2_hover.png",
+      "before_sha256": "530f3153dac09b6ec2ae301d8cb1a7ebaebef69022ece9e7d44f68e3574221c3",
+      "after_sha256": "b59ab56122eec5faecc9a192cc0794ca51bb589abc06f6c4bec95ced4778485f",
+      "bytes": 1321
+    },
+    {
+      "partition": "gui",
+      "path": "/SIPGuiCtrl/VTH1510/videotalk/eng_2_normal.png",
+      "before_sha256": "8ed4ee7bc35ff29a14299db4eb4bd0c69b21b1151a42bd1220eb7241f8a17210",
+      "after_sha256": "872be8d1b11c74c72e2227cd6e00b6201f0deda99e4c7ed38758189ca369f7bc",
+      "bytes": 1314
+    },
+    {
+      "partition": "gui",
+      "path": "/SIPGuiCtrl/VTH1510/videotalk/eng_3_hover.png",
+      "before_sha256": "f2d8623f3a33607d339e2ac4a94c1c5c61b35bb431eedebd0b3530cfaba2e113",
+      "after_sha256": "3aad31ccc7d10cb26d94a524e963dcb6d4f3516cf3404a15773b5e0237ecece0",
+      "bytes": 1318
+    },
+    {
+      "partition": "gui",
+      "path": "/SIPGuiCtrl/VTH1510/videotalk/eng_3_normal.png",
+      "before_sha256": "f1292436243c321386181d16e9906a3d5884554f61509f168cde34e8bac321c1",
+      "after_sha256": "b093340315ddf9b5b5945b1c58f7c4c516a6de1afa4eb117bfa095693da1a3e7",
+      "bytes": 1316
+    },
+    {
+      "partition": "gui",
+      "path": "/SIPGuiCtrl/VTH1510/videotalk/eng_4_hover.png",
+      "before_sha256": "d29fc56be8a0a2d71e80b1b2af3546b0b9fa17993bb998a9876b690fddd02448",
+      "after_sha256": "b2c310d4762bb6d10f2b03bf2e877b3dba977c8f5d45e927eea6365c2e4f5293",
+      "bytes": 1300
+    },
+    {
+      "partition": "gui",
+      "path": "/SIPGuiCtrl/VTH1510/videotalk/eng_4_normal.png",
+      "before_sha256": "c2f0b226e8dd7dd94a38755ab96e72aa2d1ccdea9c8eb48e079bc8d89f3315c9",
+      "after_sha256": "8251af5c53cdcd4f5d5bc1ad8dd21c1fc9d7929ea28b9625bd9cabcb1eb8ce20",
+      "bytes": 1299
+    },
+    {
+      "partition": "gui",
+      "path": "/SIPGuiCtrl/VTH1510/videotalk/eng_5_hover.png",
+      "before_sha256": "92a628a07f922121b6879a1d52cb30e1f3d912469d625b1060e090e89c3ad37a",
+      "after_sha256": "a284024c539338a05bb67c91794e577eb3e0ede0fa08f1a94391d128335b1a85",
+      "bytes": 1318
+    },
+    {
+      "partition": "gui",
+      "path": "/SIPGuiCtrl/VTH1510/videotalk/eng_5_normal.png",
+      "before_sha256": "c405f4b3f83a598cb0f0f539a00876422c536083eb49b5d2e76145210ac8fe5f",
+      "after_sha256": "655363508bc5620372aeb0ed6ac1b3ce79c62b8b53059a7da4f2c0a411d44a4f",
+      "bytes": 1316
+    },
+    {
+      "partition": "gui",
+      "path": "/SIPGuiCtrl/VTH1510/videotalk/eng_6_hover.png",
+      "before_sha256": "6bffac826a10b1abd1704b408754d223d76f3cce00996651cfb548acb28b1bb1",
+      "after_sha256": "073e5f9f90937199350605e0d682c89c6b227114097b2d3733df24dc36a57f74",
+      "bytes": 1346
+    },
+    {
+      "partition": "gui",
+      "path": "/SIPGuiCtrl/VTH1510/videotalk/eng_6_normal.png",
+      "before_sha256": "b0e2ccb186748b7eb67535cf621b497b2b5c4cc1f7722b845976dbc2da78310c",
+      "after_sha256": "e6b3636ace32bc4cf811827fccff0537547888bc723c3c68557f8eb55de1d897",
+      "bytes": 1342
+    },
+    {
+      "partition": "gui",
+      "path": "/SIPGuiCtrl/VTH1510/videotalk/eng_7_hover.png",
+      "before_sha256": "87f9626af3af1572de0408a69060aa4de1fb561ae045f262bbec00d7942f3ece",
+      "after_sha256": "b4753ec15fd9f588faee77cdd364ba21aa4072376180510149436d79e5364c64",
+      "bytes": 1281
+    },
+    {
+      "partition": "gui",
+      "path": "/SIPGuiCtrl/VTH1510/videotalk/eng_7_normal.png",
+      "before_sha256": "f7b4500bf8898f2d8aaa5a4df49738cf9c2326a5b35464472fdb3b07b27f31ef",
+      "after_sha256": "24c551110ecf09d0d37499e85c423e462bfb61c479acf8102ad4704622388720",
+      "bytes": 1276
+    },
+    {
+      "partition": "gui",
+      "path": "/SIPGuiCtrl/VTH1510/videotalk/eng_8_hover.png",
+      "before_sha256": "2838429c0c540fa4e63ba9b05e4904ccde6a3811903ef9876bbe10857d4b6e1e",
+      "after_sha256": "a85a9ab1e767d79cfdfb0d061abf5bd2503ea355715204de21b23ac13e153198",
+      "bytes": 1341
+    },
+    {
+      "partition": "gui",
+      "path": "/SIPGuiCtrl/VTH1510/videotalk/eng_8_normal.png",
+      "before_sha256": "d651aeac491d1fb3afd59016e8d11b60ca5e30b18dab5fdcaeeb4e5a0545bbc5",
+      "after_sha256": "dc7aeeff7ec95ba87670eee8e1b7da95861bcee404b3cd07d7e353ded05d5b3f",
+      "bytes": 1349
+    },
+    {
+      "partition": "gui",
+      "path": "/SIPGuiCtrl/VTH1510/videotalk/eng_9_hover.png",
+      "before_sha256": "87a1d828e86afed7a87ddf7148710efb912ec87e419d3e0a89f7e4d2586ef8d0",
+      "after_sha256": "3147f2eeb1b5022638e1a129967b5412701a6b71e98e7c7b3ad156200231302c",
+      "bytes": 1356
+    },
+    {
+      "partition": "gui",
+      "path": "/SIPGuiCtrl/VTH1510/videotalk/eng_9_normal.png",
+      "before_sha256": "5a68164a5ddeb0fd1de296e8abf9866972bc91ac665c024967a806048b467691",
+      "after_sha256": "f48b6a4a606a7b10f669f289579c7d8061354a7a4b97bb326ab99eadbcbfa9d8",
+      "bytes": 1346
+    },
+    {
+      "partition": "gui",
+      "path": "/SIPGuiCtrl/VTH1510/videotalk/eng_A_hover.png",
+      "before_sha256": "b9ea3bc900d4eb37368d64b72090dfb8e68fceb111d666046b24cf598d077e7c",
+      "after_sha256": "fbd696fe842e86196d03609c40f2622d216377bddccf6895972cc2dcde551f65",
+      "bytes": 1322
+    },
+    {
+      "partition": "gui",
+      "path": "/SIPGuiCtrl/VTH1510/videotalk/eng_A_normal.png",
+      "before_sha256": "c6ca9a1b1abae594054aec24cca6c1b726d3180c4a4889f1de4cf1dff3c113d6",
+      "after_sha256": "a2b49aeba5cfe0fdc88eaf41693bc37f1469b11a677fd8bf961702585d58a5ea",
+      "bytes": 1317
+    },
+    {
+      "partition": "gui",
+      "path": "/SIPGuiCtrl/VTH1510/videotalk/eng_B_hover.png",
+      "before_sha256": "c3c4f0870069f40ef596b07eb31a0fe09432626704381fe7d4a4446b950ceace",
+      "after_sha256": "bfddafe12ea2dc1a068b6dd2dc4044a43d4bd4ade6cc0d7c685ddd51cb35881a",
+      "bytes": 1313
+    },
+    {
+      "partition": "gui",
+      "path": "/SIPGuiCtrl/VTH1510/videotalk/eng_B_normal.png",
+      "before_sha256": "edd27fbd8f0017e0761627b20ef13620f69d7cfc3f4868a70490fddde1b502e6",
+      "after_sha256": "21d42e413188df6ac4fa36a3b7cbaacf893ff92710ddcd52353df3d58c952605",
+      "bytes": 1318
+    },
+    {
+      "partition": "gui",
+      "path": "/SIPGuiCtrl/VTH1510/videotalk/eng_C_hover.png",
+      "before_sha256": "2ead97f0c326c3f0051868b236c0260954d06d51abc8ff8dc7d004fff2cbde04",
+      "after_sha256": "8e3ebcc52cb52e7ae33b6556b20bfe67bc473f453c57d7a96e83ee28dda0fbf6",
+      "bytes": 1356
+    },
+    {
+      "partition": "gui",
+      "path": "/SIPGuiCtrl/VTH1510/videotalk/eng_C_normal.png",
+      "before_sha256": "f9c5f88b679d3cc2a54b9baa7eb66ef2f08b86d01e1882f0afd88ca03aa07c2f",
+      "after_sha256": "681510f3a05335a48e9098ff7ae5327ef94b686e6e67d17e999a27f7742041b1",
+      "bytes": 1355
+    },
+    {
+      "partition": "gui",
+      "path": "/SIPGuiCtrl/VTH1510/videotalk/eng_D_hover.png",
+      "before_sha256": "b525032ac58ecfadd38e0c2e88dc8e5ba24e2bf137fbbfd76077d96fd14b08f6",
+      "after_sha256": "f1873ea9124c3b595a5866f5e99bdf917c2d38f66fbde9c4e83e633aced4bac8",
+      "bytes": 1306
+    },
+    {
+      "partition": "gui",
+      "path": "/SIPGuiCtrl/VTH1510/videotalk/eng_D_normal.png",
+      "before_sha256": "19d4d9bf0bf11b1d0a75011eb4a0011d154b4e76114636ecd468d8f2eea06dfc",
+      "after_sha256": "9665043ac012c63460d194e0f632f8e6ecbe040402678bfb5f55abbfb46d070d",
+      "bytes": 1301
+    },
+    {
+      "partition": "gui",
+      "path": "/SIPGuiCtrl/VTH1510/videotalk/eng_E_hover.png",
+      "before_sha256": "003cfccf3fa7cf52803cf24039d294188f033e1cb1c0f2151d33e63ebf70362e",
+      "after_sha256": "6f8591cf1b4f6426605ce1b1cf48dd8df11685b4ea1c0a04abf5ef8bbdef26d2",
+      "bytes": 1251
+    },
+    {
+      "partition": "gui",
+      "path": "/SIPGuiCtrl/VTH1510/videotalk/eng_E_normal.png",
+      "before_sha256": "8f24b14900f7d40d372a8791bceb28d390c4b2283f6d9aa850e6ae2daaa04666",
+      "after_sha256": "23b8feed48a25f1db2b631068c00270b488b9fdf0f0fa86a0d4976ff5c007757",
+      "bytes": 1245
+    },
+    {
+      "partition": "gui",
+      "path": "/SIPGuiCtrl/VTH1510/videotalk/eng_F_hover.png",
+      "before_sha256": "fbad4a4eb2e2df99dd1d9f7e67091bd8a33bc692783d61aa3fb1dc40dfb86268",
+      "after_sha256": "711dbf67f84d201e805c0a90cd08d000eaef1cd2e19b0990cf8fad19844159df",
+      "bytes": 1239
+    },
+    {
+      "partition": "gui",
+      "path": "/SIPGuiCtrl/VTH1510/videotalk/eng_F_normal.png",
+      "before_sha256": "950df63bc9a76c1f200b1fed6020d3653d620642f72b58b7cd28ddc29973c332",
+      "after_sha256": "5ae3134d7f9cd7229392407ada8c1a3bbca13cdffe77ae6972a51cc5fce73a03",
+      "bytes": 1227
+    },
+    {
+      "partition": "gui",
+      "path": "/SIPGuiCtrl/VTH1510/videotalk/eng_G_hover.png",
+      "before_sha256": "806c51f05304950e6657094d5d1307bf1e32324f579464be02727586b041d82b",
+      "after_sha256": "a6245afa619c48c4eff0ee29251b3779f1ab752db4739a5005e0af0da08730ce",
+      "bytes": 1381
+    },
+    {
+      "partition": "gui",
+      "path": "/SIPGuiCtrl/VTH1510/videotalk/eng_G_normal.png",
+      "before_sha256": "8138cb470a0eb164b548c350962e6f2206beafdf9ecf16998de1136b2e7d4eac",
+      "after_sha256": "8bead6f8e9b74a2a62767609c75e1dab5fbbb184a83d4aab4811e1d5b9f19ab2",
+      "bytes": 1379
+    },
+    {
+      "partition": "gui",
+      "path": "/SIPGuiCtrl/VTH1510/videotalk/eng_H_hover.png",
+      "before_sha256": "d4e7a0a4eabec55a30bd9014d6984a8f56e2f4cee74b028606ba0561e475bb29",
+      "after_sha256": "ebff66f2df1b7e100cd599c9911d7eb689ba37130d60e2cbcfd56944eabb0ac8",
+      "bytes": 1225
+    },
+    {
+      "partition": "gui",
+      "path": "/SIPGuiCtrl/VTH1510/videotalk/eng_H_normal.png",
+      "before_sha256": "6cb40311f0eeed1ff421717d8fda77f341db67123f7e952e48db3091ce6066e2",
+      "after_sha256": "6558d1a5d52f32ef6200fc3d078a43961344e815511a54d9ab3ca4da20432263",
+      "bytes": 1219
+    },
+    {
+      "partition": "gui",
+      "path": "/SIPGuiCtrl/VTH1510/videotalk/eng_I_hover.png",
+      "before_sha256": "1e58e739ff54cb0133c59eb68aaaa26a564aa0934cc2230a89c50f7b7d524253",
+      "after_sha256": "2eacfacf616290df7fb9b0d78c4eb33ea82c2b6283dc01cc8aa17a228df451c4",
+      "bytes": 1163
+    },
+    {
+      "partition": "gui",
+      "path": "/SIPGuiCtrl/VTH1510/videotalk/eng_I_normal.png",
+      "before_sha256": "dd544048e7a5f77cf7c3be615e19acdd1524110d26dba8725e06686dd589f6ee",
+      "after_sha256": "716eccb4123ef5aa31b9057f2b672e39a50a00b423cb1ef703b8caf0933f6357",
+      "bytes": 1163
+    },
+    {
+      "partition": "gui",
+      "path": "/SIPGuiCtrl/VTH1510/videotalk/eng_J_hover.png",
+      "before_sha256": "6e6a0a24dec0fcfab72d8ef5308ed8bde174d5ef40cff9df533f92f45bf8ffc2",
+      "after_sha256": "396fe84268c9748f6d6d58acf78f8d72d7792bbb4bb58971a95b2cd7d023fe9b",
+      "bytes": 1236
+    },
+    {
+      "partition": "gui",
+      "path": "/SIPGuiCtrl/VTH1510/videotalk/eng_J_normal.png",
+      "before_sha256": "2022c84f46b80468de4b1d16a553ac6745a557fd9b859b2ae413fd060a63e9fe",
+      "after_sha256": "3894c1289ca19ebac24750f898aa11c2c67f46f90f01dbebc444eccded1beb12",
+      "bytes": 1226
+    },
+    {
+      "partition": "gui",
+      "path": "/SIPGuiCtrl/VTH1510/videotalk/eng_K_hover.png",
+      "before_sha256": "f856794489809a30eeffb657971a47d6d56e1d13db7f69cd8345a29749189e03",
+      "after_sha256": "7969e21976dc6d4b2b07c686b2043ea30f8380e590c68ae1fa976d9e19681e92",
+      "bytes": 1293
+    },
+    {
+      "partition": "gui",
+      "path": "/SIPGuiCtrl/VTH1510/videotalk/eng_K_normal.png",
+      "before_sha256": "623ac58b6dee05f91e1c4053123da1f83f747149a158fc4072239fc773f2b3b8",
+      "after_sha256": "8e48c83680de41b0bd3ddf4699e926b69b602b37b80dc7c541c27c8de4845349",
+      "bytes": 1303
+    },
+    {
+      "partition": "gui",
+      "path": "/SIPGuiCtrl/VTH1510/videotalk/eng_L_#_hover.png",
+      "before_sha256": "6b691593ad39738c244c7b688bc5f92b0bbc5b9b2727e7f8c29d578caed5021f",
+      "after_sha256": "c9d7cd020966d06d32dd1185860d6076d3a44a44680cdd1c6c3877fa61ad679b",
+      "bytes": 1380
+    },
+    {
+      "partition": "gui",
+      "path": "/SIPGuiCtrl/VTH1510/videotalk/eng_L_#_normal.png",
+      "before_sha256": "5702a9dc1668db4a677642d94d66fa1f9fb470aceb5be5d9ef25d2c98ea478ed",
+      "after_sha256": "9edb6fafa41d8af253df2456a38c811fcfd0645684374ea0738fdd15e0bcb7f1",
+      "bytes": 1376
+    },
+    {
+      "partition": "gui",
+      "path": "/SIPGuiCtrl/VTH1510/videotalk/eng_L_Asterisk_hover.png",
+      "before_sha256": "84a64c13145b8cd25632f0a5527b4278c44bfaa8062c9fbe409f65e466fbf426",
+      "after_sha256": "fb606b7060e2709f2b4dc94d1eff774af7d7b08decfa7a0f2be7133eb8e6204f",
+      "bytes": 1227
+    },
+    {
+      "partition": "gui",
+      "path": "/SIPGuiCtrl/VTH1510/videotalk/eng_L_Asterisk_normal.png",
+      "before_sha256": "523ea22aa2cc51c2b0f396fc8ae7518979f2e13aec24cc6047a3f483c59c4472",
+      "after_sha256": "79ecc46b4607b7d9878328934f1c21e12ac4c00ac80e1380f08d60e34fd16621",
+      "bytes": 1225
+    },
+    {
+      "partition": "gui",
+      "path": "/SIPGuiCtrl/VTH1510/videotalk/eng_L_hover.png",
+      "before_sha256": "06da5106f0e7da0ea4d9b6e0d18d3c9b370ce47c9eb897ffa41d9e6af352af8a",
+      "after_sha256": "6507a9ce2931a979c1388c960f90c0638d7b1b361ae84fd1b6b90d22b46e25a6",
+      "bytes": 1187
+    },
+    {
+      "partition": "gui",
+      "path": "/SIPGuiCtrl/VTH1510/videotalk/eng_L_normal.png",
+      "before_sha256": "2b8fe542fa538775f9840e1137ed710f406ccac9e984278b306414b793e7c624",
+      "after_sha256": "30b8d06a2a90e916caf535316478e6662170043020c35a1bc135eea320409299",
+      "bytes": 1182
+    },
+    {
+      "partition": "gui",
+      "path": "/SIPGuiCtrl/VTH1510/videotalk/eng_M_hover.png",
+      "before_sha256": "0683026282f125a7d74824ac5b9cfb01a537b94f53d19bef5f511b66521a54cc",
+      "after_sha256": "e9825eded543f4eb3b30a8183287da79d727f70a9e59a26e6eb6d96f31001b4b",
+      "bytes": 1354
+    },
+    {
+      "partition": "gui",
+      "path": "/SIPGuiCtrl/VTH1510/videotalk/eng_M_normal.png",
+      "before_sha256": "0ae733aa3b51828fd33524f2ae398aefb8f98a5edeb26bf964980b14139fb64b",
+      "after_sha256": "3e61778b0fd954408bdf6b7ef5d250ba01bd3bc770930cb1e0d7fafec63ab19a",
+      "bytes": 1351
+    },
+    {
+      "partition": "gui",
+      "path": "/SIPGuiCtrl/VTH1510/videotalk/eng_N_hover.png",
+      "before_sha256": "c3e8f5f13def025a74ce8387c613607a2b06ff3bbe810d44ef7b5f0e6b87dec6",
+      "after_sha256": "551f6127f9bb34b97f3a6a9c3fba9f8a3050857b884c41df8fbb33ee5e0072fd",
+      "bytes": 1287
+    },
+    {
+      "partition": "gui",
+      "path": "/SIPGuiCtrl/VTH1510/videotalk/eng_N_normal.png",
+      "before_sha256": "f41cf660dfb45f3defdeca289fa61d2a08911ae563b40335774631241c22ba7c",
+      "after_sha256": "28bc9b13bb61ceeb00a8b8695cf1546389bbc64d09dae5e7abea9fb146d99820",
+      "bytes": 1279
+    },
+    {
+      "partition": "gui",
+      "path": "/SIPGuiCtrl/VTH1510/videotalk/eng_O_hover.png",
+      "before_sha256": "9feeacca35abbceaa0ae6ea0138b4d627c03f88118761081962e3158d0ea50fc",
+      "after_sha256": "be5382166ac5214ae751f6d006f4c9232e95291a9e84b915384d9fb633eb1366",
+      "bytes": 1374
+    },
+    {
+      "partition": "gui",
+      "path": "/SIPGuiCtrl/VTH1510/videotalk/eng_O_normal.png",
+      "before_sha256": "b76a23ac194b8ad65db92b641b66bfb2aa4fc2cb23512031f20e5b951c766a09",
+      "after_sha256": "4bf1039983c31710693c29b46861fbe66b1833cb9ccd946978f633c09a8fcea7",
+      "bytes": 1368
+    },
+    {
+      "partition": "gui",
+      "path": "/SIPGuiCtrl/VTH1510/videotalk/eng_P_hover.png",
+      "before_sha256": "30cac052b2ded9bb27bcb268faf5f8729f5deace99f741da66d09526608da109",
+      "after_sha256": "373b368a301478f378245d92efd4049466a73a0e59f191a086a92b153dfd16e7",
+      "bytes": 1286
+    },
+    {
+      "partition": "gui",
+      "path": "/SIPGuiCtrl/VTH1510/videotalk/eng_P_normal.png",
+      "before_sha256": "faac476ad01a4ce7d0d8f576bc5f65179a9b25e3fbea51ae91c37ee55bcefa90",
+      "after_sha256": "4ed90a43e7b46ca860fc79459af091e883966a39e9a2dec2d112105baa7d7c0d",
+      "bytes": 1284
+    },
+    {
+      "partition": "gui",
+      "path": "/SIPGuiCtrl/VTH1510/videotalk/eng_Q_hover.png",
+      "before_sha256": "32bc3eddf7f9f84a2c19b058a1e4c97be27afd160ea2b1889e80a19dcc243d06",
+      "after_sha256": "d9705d11feb7c7f10d1568c8f9d0e31287de8bc3e02ef1beffb37da6cbaadb2e",
+      "bytes": 1390
+    },
+    {
+      "partition": "gui",
+      "path": "/SIPGuiCtrl/VTH1510/videotalk/eng_Q_normal.png",
+      "before_sha256": "7c1bcde5dbfa784f25270f364f03ab50f08f34b1de9b1fea9cee9a03021c0dcc",
+      "after_sha256": "b47814cdcb794813a8a64ba1158d66438d59cf7687ee14039421457de905f206",
+      "bytes": 1387
+    },
+    {
+      "partition": "gui",
+      "path": "/SIPGuiCtrl/VTH1510/videotalk/eng_R_hover.png",
+      "before_sha256": "9b89a8df0f65d40d405b1e06d4bebc23fbc200bf692d342be29277fd9e01102d",
+      "after_sha256": "cc9a03d6b6265cde55c260f06e7ef25952d288a0976e5bff8251ca900c039334",
+      "bytes": 1318
+    },
+    {
+      "partition": "gui",
+      "path": "/SIPGuiCtrl/VTH1510/videotalk/eng_R_normal.png",
+      "before_sha256": "5aea5f6e9c138ad83d40c6d28c91e8966c048e02122b46779ac0be8e912def8b",
+      "after_sha256": "56389615e6e7a44ec4c27fbead55dd059d29728f36a02227a27efc9e55fc7925",
+      "bytes": 1310
+    },
+    {
+      "partition": "gui",
+      "path": "/SIPGuiCtrl/VTH1510/videotalk/eng_S_hover.png",
+      "before_sha256": "45fd316fd8225dc973826066dda3d3bef755a825bd9e1436eb055977a317d6cb",
+      "after_sha256": "555e96800116bc8e8f744bd2d34ad3479aa68123a0463a6a1053341d8620e17b",
+      "bytes": 1370
+    },
+    {
+      "partition": "gui",
+      "path": "/SIPGuiCtrl/VTH1510/videotalk/eng_S_normal.png",
+      "before_sha256": "6eab2f641ca82e3958eb11184c25ceebe3ab03b79384f7eebb2f0f48f5b49ba5",
+      "after_sha256": "6c545ebb6de5d772c55efed23d73e443a4d17a8a48184dfb132191fa02be54fd",
+      "bytes": 1355
+    },
+    {
+      "partition": "gui",
+      "path": "/SIPGuiCtrl/VTH1510/videotalk/eng_T_hover.png",
+      "before_sha256": "cae3e55f8130bd88d7c341a737af9b308c43ffec8513a8f313a416c43c01ddbd",
+      "after_sha256": "e5d83d684f2b29bde3cabb0e0c83cb94f600601278c952c1195a688c148cba64",
+      "bytes": 1214
+    },
+    {
+      "partition": "gui",
+      "path": "/SIPGuiCtrl/VTH1510/videotalk/eng_T_normal.png",
+      "before_sha256": "3e27142920ae2abed3fdf2683fc47f15f626ce60224f7dc8cae48a53f9e84f39",
+      "after_sha256": "aca82dfa0840aab0f507e18df92b6278429740dc05f76d5320e3f5df21fa3fed",
+      "bytes": 1210
+    },
+    {
+      "partition": "gui",
+      "path": "/SIPGuiCtrl/VTH1510/videotalk/eng_U_hover.png",
+      "before_sha256": "0da1163d9444d0198a3c8abca6b40c97a76400ff64450488e13c67773129702b",
+      "after_sha256": "a911eeb50926cab95fd7795df44631cf53f53d6e94dc1fd7565af7563998613a",
+      "bytes": 1276
+    },
+    {
+      "partition": "gui",
+      "path": "/SIPGuiCtrl/VTH1510/videotalk/eng_U_normal.png",
+      "before_sha256": "55d31322c9a4bc45ab857a78333217875569114b66286dcf4fbf2d9325fce2b6",
+      "after_sha256": "170b54cd5f174c54618143483f96783e342fdec5fcd98c5d5b1f5f74a0db1777",
+      "bytes": 1269
+    },
+    {
+      "partition": "gui",
+      "path": "/SIPGuiCtrl/VTH1510/videotalk/eng_V_hover.png",
+      "before_sha256": "babbe14491f0f19f2a9b82023273a8bd2a5779a5b5235ac7047b5cd247036188",
+      "after_sha256": "353e76ef5674d8c1fccfac80031a45a216949d131036fa75e18ea3b2a2fc307e",
+      "bytes": 1339
+    },
+    {
+      "partition": "gui",
+      "path": "/SIPGuiCtrl/VTH1510/videotalk/eng_V_normal.png",
+      "before_sha256": "6d14754eae512a86b0aac44549c0c03bffceb3ea3fa9d5625a9290e357a3475f",
+      "after_sha256": "af59129045e4b90597f1052b858e773d5b60795ece9f5472a2892d44c165e345",
+      "bytes": 1324
+    },
+    {
+      "partition": "gui",
+      "path": "/SIPGuiCtrl/VTH1510/videotalk/eng_W_hover.png",
+      "before_sha256": "402a0d38ccbb41172e7ce24a8a7a28e55b4f5a8d8b710e6578fb4df5baa3b278",
+      "after_sha256": "62923d02ca3c8edb41bb480eb6de92850e97900efcd202b545a467932df6f005",
+      "bytes": 1431
+    },
+    {
+      "partition": "gui",
+      "path": "/SIPGuiCtrl/VTH1510/videotalk/eng_W_normal.png",
+      "before_sha256": "ab6af021acbcc29712e0c56df7bda954d601af3fc9936be2d5c60a6ce54fe4e1",
+      "after_sha256": "caa5b70bb6e4935d666ee77cbdd8f49ce0d9a8254623431675868fd83683ee7c",
+      "bytes": 1425
+    },
+    {
+      "partition": "gui",
+      "path": "/SIPGuiCtrl/VTH1510/videotalk/eng_X_hover.png",
+      "before_sha256": "cd039a0d9be6df305b830d5737fea1dfecdab42266dc4d6d66476d3f20dfbea6",
+      "after_sha256": "b8d57a5a685f79e4ffe2ef7305a005adafb1a62173feba2ade4623840637ea02",
+      "bytes": 1342
+    },
+    {
+      "partition": "gui",
+      "path": "/SIPGuiCtrl/VTH1510/videotalk/eng_X_normal.png",
+      "before_sha256": "c0c48d9bcb601d61a3091a51d4047637a41e9517dc85b0978a588026e3f26f10",
+      "after_sha256": "70e2d69da1c7910e86e29ad3af187f4459df9f978e9895afeddcbeb7e46cfbbe",
+      "bytes": 1336
+    },
+    {
+      "partition": "gui",
+      "path": "/SIPGuiCtrl/VTH1510/videotalk/eng_Y_hover.png",
+      "before_sha256": "4f79b7ff6c3691ec4306fa95b6e4d6903b1eb758142375d8247288ac4cf447b2",
+      "after_sha256": "f264496972d8eacace2ff89eeeaa075a202c3d00b42bbfc3912f9da7c148f108",
+      "bytes": 1288
+    },
+    {
+      "partition": "gui",
+      "path": "/SIPGuiCtrl/VTH1510/videotalk/eng_Y_normal.png",
+      "before_sha256": "dab9208caee34575665daf4bed97e2a3de8c790be28692b5bb7cb0bb62871e4d",
+      "after_sha256": "fbba154a0d35cce8ce7d70060f6a16077f8434bd228074b18013e3a23c7cbcee",
+      "bytes": 1285
+    },
+    {
+      "partition": "gui",
+      "path": "/SIPGuiCtrl/VTH1510/videotalk/eng_Z_hover.png",
+      "before_sha256": "941022a8e606237dd943bddfe4183ec4171011776c05df68b0b632a3a432db90",
+      "after_sha256": "c9fce50f417ef064e5e53030429fcc4b02d664f11602801de8895d439384e7d6",
+      "bytes": 1283
+    },
+    {
+      "partition": "gui",
+      "path": "/SIPGuiCtrl/VTH1510/videotalk/eng_Z_normal.png",
+      "before_sha256": "e29e0446a03af3f880c48fb1e045003158168809544c398f98f598a3a494944b",
+      "after_sha256": "0555ac6348cc54c02b2895c8e055278e33a9bcf70685ee780e28e8661f3df555",
+      "bytes": 1286
+    },
+    {
+      "partition": "gui",
+      "path": "/SIPGuiCtrl/VTH1510/videotalk/eng_abc_hover.png",
+      "before_sha256": "085e2de3d0a621f53b5cd0009985850e77c688ccc469788ad3a1dd39ffbda228",
+      "after_sha256": "5081ea6dc545517d037e76d6399499c2c726cfdd951cbd8ec3a9fb4fae732076",
+      "bytes": 1617
+    },
+    {
+      "partition": "gui",
+      "path": "/SIPGuiCtrl/VTH1510/videotalk/eng_abc_normal.png",
+      "before_sha256": "fc2a052dc5f2135accbc640e894807b2069f412e310ba07f0fb79022fe5b832b",
+      "after_sha256": "096bc943dc9b50a91e8ee9a9db7e8b46dca0ed9110da166b2ff6e912349d85b1",
+      "bytes": 1621
+    },
+    {
+      "partition": "gui",
+      "path": "/SIPGuiCtrl/VTH1510/videotalk/eng_asterisk_hover.png",
+      "before_sha256": "03aaf7390716aea57d5183bd282bcdb0de7e9e5749895d0af1ade8be9a17327b",
+      "after_sha256": "e6b09ff98991f6c5e25432f948a77b7434daa9e9e155b995e19ac9624015b079",
+      "bytes": 1225
+    },
+    {
+      "partition": "gui",
+      "path": "/SIPGuiCtrl/VTH1510/videotalk/eng_asterisk_normal.png",
+      "before_sha256": "d05f30699c0dac853f6e21cd0b375b1a4775f981b019a07e7a3ad18ee4ed7007",
+      "after_sha256": "99b510eb253ae8a6427b9df45d1c6d1d04bce2332a9337fb57086544d43582b2",
+      "bytes": 1228
+    },
+    {
+      "partition": "gui",
+      "path": "/SIPGuiCtrl/VTH1510/videotalk/eng_call_hover.png",
+      "before_sha256": "afb52ce4906e8873bc2f935818ebcc7bdc6939fbf3530706db8453078a9dc3f0",
+      "after_sha256": "0645887dc50d91953eea88c2e0288e48abb92e8977321e2e80b48a6d76aac46a",
+      "bytes": 774
+    },
+    {
+      "partition": "gui",
+      "path": "/SIPGuiCtrl/VTH1510/videotalk/eng_call_normal.png",
+      "before_sha256": "54c591a3ff3f17bfbf5f0c1ecc41d0b205f590e6fe6ddbe78a4c7fc28c3e7b20",
+      "after_sha256": "2cb912ce836dbd7f85ff04052314483a5a78a64f009afc9ca71d8a28de938690",
+      "bytes": 775
+    },
+    {
+      "partition": "gui",
+      "path": "/SIPGuiCtrl/VTH1510/videotalk/eng_edit.png",
+      "before_sha256": "dcef4852a9bd346521617b19e6ce18a6ee9a27d06b232cf4537c9ab8c2dd9204",
+      "after_sha256": "edfe580faf65903bc5d78f11faf8f399628f7f9497353d50d2bf09cee2885079",
+      "bytes": 271
+    },
+    {
+      "partition": "gui",
+      "path": "/SIPGuiCtrl/VTH5221D/videotalk/eng_#_hover.png",
+      "before_sha256": "c2c25bd2fc34c115c005f60c950cb07cd09afb0b0cb298e0df6126352273e345",
+      "after_sha256": "5cfad90c97a70dd122745a42b8fa1261878e2c334a44ab11e1e94b88d50e5f6c",
+      "bytes": 1394
+    },
+    {
+      "partition": "gui",
+      "path": "/SIPGuiCtrl/VTH5221D/videotalk/eng_#_normal.png",
+      "before_sha256": "339204a7a5ff24cff86baabee7ee452eacac00cd434565c593e4bfbe2c018df6",
+      "after_sha256": "c9068cd2f7d73ab27f79a2ba96123ef24843536ac9b8b15d1309425f3321cf05",
+      "bytes": 1392
+    },
+    {
+      "partition": "gui",
+      "path": "/SIPGuiCtrl/VTH5221D/videotalk/eng_0_hover.png",
+      "before_sha256": "77e0816d12d979b2c2bfa5ee17aad6f67b798de8a36ab371db8a13e1c54f1194",
+      "after_sha256": "9f34166989c9965630c208bf0e0d3e2f96aa31dda3cb27c100bd9697b8b763ed",
+      "bytes": 1337
+    },
+    {
+      "partition": "gui",
+      "path": "/SIPGuiCtrl/VTH5221D/videotalk/eng_0_normal.png",
+      "before_sha256": "b7f10cc9762a590dee4d66722bc8cca634c835a2fae0eaafcf233f3abb3ac1e2",
+      "after_sha256": "eb1c110a9d67cfa3afc35ef775bc414c8298d6fc19a8737bfcb7a099548ec8d5",
+      "bytes": 1337
+    },
+    {
+      "partition": "gui",
+      "path": "/SIPGuiCtrl/VTH5221D/videotalk/eng_123_hover.png",
+      "before_sha256": "9c9b6f3322c34fb307a224ad70271e5e16c5ac411cfe143c30cdf30b82819b08",
+      "after_sha256": "a49ff0fef33df5632dd09257212e8a3fd55cfcdff4ace38ecb4703f23a5fb943",
+      "bytes": 1556
+    },
+    {
+      "partition": "gui",
+      "path": "/SIPGuiCtrl/VTH5221D/videotalk/eng_123_normal.png",
+      "before_sha256": "f763a57069d8f426eb70bf5888eaf09a8995c14f2dec5b8053661ca1e07f46e8",
+      "after_sha256": "e3642901dad946907a911cf4844d5208f25a6037834241e9e0d0102bec074d14",
+      "bytes": 1530
+    },
+    {
+      "partition": "gui",
+      "path": "/SIPGuiCtrl/VTH5221D/videotalk/eng_1_hover.png",
+      "before_sha256": "6c23974854528278c12022b121e5177739621ef63b6ff3b5c6b5fa28c4161126",
+      "after_sha256": "6ee53df7ab4037fa49aa1186c6a92e98acb89a0bc7afc812de83e0dda6308c41",
+      "bytes": 1244
+    },
+    {
+      "partition": "gui",
+      "path": "/SIPGuiCtrl/VTH5221D/videotalk/eng_1_normal.png",
+      "before_sha256": "fca16cfc8096f36ff36ec08d1abf1ee93942aecec54400da673d516736ec6752",
+      "after_sha256": "eb77fa2f496d4264dee64790688a693b4f6b5e28c6757721b27872ac14090dcc",
+      "bytes": 1247
+    },
+    {
+      "partition": "gui",
+      "path": "/SIPGuiCtrl/VTH5221D/videotalk/eng_2_hover.png",
+      "before_sha256": "af51270d4efd284f502af96d995080c57b8fc87a95c9701045bf64c0697cbc35",
+      "after_sha256": "a0ca05597130e3234fb56e204f72eed4560633b2534be864272f7f46bd26cff3",
+      "bytes": 1361
+    },
+    {
+      "partition": "gui",
+      "path": "/SIPGuiCtrl/VTH5221D/videotalk/eng_2_normal.png",
+      "before_sha256": "07cccdabba5d1f3d9b7e0d7f125b6bdb4613427ff097e7a4c16c8f11d089d892",
+      "after_sha256": "916e4c51f4d7a873a3812de66caf56c3b4e5385c6ca74c765e8de3669efd39ed",
+      "bytes": 1358
+    },
+    {
+      "partition": "gui",
+      "path": "/SIPGuiCtrl/VTH5221D/videotalk/eng_3_hover.png",
+      "before_sha256": "f683dd287d694dace73c50abb5b3f9d4fd056c548b6a0255e551e38996c0e082",
+      "after_sha256": "ef933f4c2aefa1a7a80656cf06cf912c176675498a6e831e81b20012eb419786",
+      "bytes": 1381
+    },
+    {
+      "partition": "gui",
+      "path": "/SIPGuiCtrl/VTH5221D/videotalk/eng_3_normal.png",
+      "before_sha256": "53326cea0adb7f524bb78d2df5567f8246f09f31782ece982532afda3c6822c6",
+      "after_sha256": "64caaab99d281dc0f2c8a8efa9138705e5033e9cf48fbb21e52e7de49cc8194d",
+      "bytes": 1358
+    },
+    {
+      "partition": "gui",
+      "path": "/SIPGuiCtrl/VTH5221D/videotalk/eng_4_hover.png",
+      "before_sha256": "882395771e8ea8787391ebe9a044f1a0c93cfd4b5756ed4c40b6fec3c42c51e2",
+      "after_sha256": "ec1aadc08f1a7658a87ca3315cac85cc3843bf1ca65418555d865c63ff40cd72",
+      "bytes": 1349
+    },
+    {
+      "partition": "gui",
+      "path": "/SIPGuiCtrl/VTH5221D/videotalk/eng_4_normal.png",
+      "before_sha256": "ae497d9fb28152c402d50a78210bdc84d9a73231c59aa07db30fab4380c76feb",
+      "after_sha256": "bf5a3f8de02f6e165ca6829c2ab91027b64e312a72f3ff77dc0ff245deb5a47f",
+      "bytes": 1336
+    },
+    {
+      "partition": "gui",
+      "path": "/SIPGuiCtrl/VTH5221D/videotalk/eng_5_hover.png",
+      "before_sha256": "125b2d85292b68e9d86a3a466ee3aad02429d8d9e32e50a24c049b4111a81e59",
+      "after_sha256": "b5cea0b6c08074916933b1ccd196341bffbc9076098ddcdcdd6d247b09416929",
+      "bytes": 1385
+    },
+    {
+      "partition": "gui",
+      "path": "/SIPGuiCtrl/VTH5221D/videotalk/eng_5_normal.png",
+      "before_sha256": "9260f86ea7b51832d0aac8cd201e06e1cdcaecfde50d49c33b87977cc6e94cf7",
+      "after_sha256": "bde2f72276f1fab5f9a4c16fb8c0fd744e22ff69fd15c09818eeeeae98279abf",
+      "bytes": 1379
+    },
+    {
+      "partition": "gui",
+      "path": "/SIPGuiCtrl/VTH5221D/videotalk/eng_6_hover.png",
+      "before_sha256": "93e2c971b5634ad779c6e8c643f670bd661432682151584ee17a6efbb9b9c5b2",
+      "after_sha256": "cb00f11bcccca0e6a1cda3523164b0eee003047fb43d528ccb5ecf72521158a2",
+      "bytes": 1410
+    },
+    {
+      "partition": "gui",
+      "path": "/SIPGuiCtrl/VTH5221D/videotalk/eng_6_normal.png",
+      "before_sha256": "6dcc7e8c15cf0e0dcee29c9585de37182c7196325ca8a48982b27833803d76d2",
+      "after_sha256": "1aa9aaa34e4cc6c2fad63aac57ce0cd1f705d8ba4832f4e6463ed1e72f63a883",
+      "bytes": 1404
+    },
+    {
+      "partition": "gui",
+      "path": "/SIPGuiCtrl/VTH5221D/videotalk/eng_7_hover.png",
+      "before_sha256": "878289f6efafa37dbd451efcb716edd29ba7e2bc55a57a340b91664b9bc01645",
+      "after_sha256": "7a4560c25ec8c643e36389113fc0814c13836ee6fa83b5f44050c9a0ae11c49e",
+      "bytes": 1304
+    },
+    {
+      "partition": "gui",
+      "path": "/SIPGuiCtrl/VTH5221D/videotalk/eng_7_normal.png",
+      "before_sha256": "b482688f678c7243818236fda160f7a66bc85b33949a259f29d71f5512b1b55c",
+      "after_sha256": "8cbd8688897f06b556122107cffeb35e228d53e11848934ac7495e39dd5385ca",
+      "bytes": 1311
+    },
+    {
+      "partition": "gui",
+      "path": "/SIPGuiCtrl/VTH5221D/videotalk/eng_8_hover.png",
+      "before_sha256": "85139d9b18598a9659b45e6185f4abd12a43d868ea4cc09ce8a9813713a4c11e",
+      "after_sha256": "c5a86810566bee770b3997a52823ebffd8e994db6340cf64a08152cdc41e66d6",
+      "bytes": 1413
+    },
+    {
+      "partition": "gui",
+      "path": "/SIPGuiCtrl/VTH5221D/videotalk/eng_8_normal.png",
+      "before_sha256": "c82e40048f5dd6f85d53f1cc9860e9e2dd800fda997e37f9d573aa07e2b0e90d",
+      "after_sha256": "765d979025811bf8f2146588adb0976a49245fd6a158a21befbaa66051a037c7",
+      "bytes": 1413
+    },
+    {
+      "partition": "gui",
+      "path": "/SIPGuiCtrl/VTH5221D/videotalk/eng_9_hover.png",
+      "before_sha256": "4d3783e4e5646acc85749b2ffcaefc3b8d43437314cbfdb8e034ccfb22f4b05c",
+      "after_sha256": "30efb471c113220320c637092201e07ddfb4f6f02a55d8349046580435866631",
+      "bytes": 1410
+    },
+    {
+      "partition": "gui",
+      "path": "/SIPGuiCtrl/VTH5221D/videotalk/eng_9_normal.png",
+      "before_sha256": "e4308b5ba1356bb86b68dfb8b5e1e735c277dcf64c28c7184ad22838f69b1cc5",
+      "after_sha256": "afab35850465f48f4326de795a880cccfbab58b619bf4d6f9ce1b309792c3b31",
+      "bytes": 1402
+    },
+    {
+      "partition": "gui",
+      "path": "/SIPGuiCtrl/VTH5221D/videotalk/eng_A_hover.png",
+      "before_sha256": "751f4f3d0eec66d750efe0436de010ea371ed89102433e9df813e9a870c2dfcb",
+      "after_sha256": "a97cfd716527413e7fe0c61b90f9ebeb771f91fbbaaa47b429ec0f24575077d1",
+      "bytes": 1341
+    },
+    {
+      "partition": "gui",
+      "path": "/SIPGuiCtrl/VTH5221D/videotalk/eng_A_normal.png",
+      "before_sha256": "4a5dc5e7378b1530ae02cf24f06cbaf81609995c466b20c0123e0b3142a25688",
+      "after_sha256": "aba9679d21a6aa8c740fa232469d86ac6baf82722d028e55d907fe06c7538b9a",
+      "bytes": 1328
+    },
+    {
+      "partition": "gui",
+      "path": "/SIPGuiCtrl/VTH5221D/videotalk/eng_B_hover.png",
+      "before_sha256": "959f3bec8f93027811092d486e4fe71f915c217bc57427f3d2f838d87f43f25c",
+      "after_sha256": "2b5255f83d7cb5a4d3d898e3edcb18a9edca27b56066af553092f1a31f845c8f",
+      "bytes": 1340
+    },
+    {
+      "partition": "gui",
+      "path": "/SIPGuiCtrl/VTH5221D/videotalk/eng_B_normal.png",
+      "before_sha256": "2121d3102a06218fbf60b9c452f71ecd75784c2b977efb3c718ed78512207b34",
+      "after_sha256": "df3b0a6463e51ac6689a5bd50d6585673b99ce383a571ad954a2e1581c074840",
+      "bytes": 1327
+    },
+    {
+      "partition": "gui",
+      "path": "/SIPGuiCtrl/VTH5221D/videotalk/eng_C_hover.png",
+      "before_sha256": "44c1f2648ee1ffc89cc931234632aa99fe8727008cad6adcd75f7d0376a1b1aa",
+      "after_sha256": "610bde82864ee47d7ddb5f7c7645f35196923e1edf2d35bc843ab8c58e930c46",
+      "bytes": 1368
+    },
+    {
+      "partition": "gui",
+      "path": "/SIPGuiCtrl/VTH5221D/videotalk/eng_C_normal.png",
+      "before_sha256": "e689dd95759c9d4cccb37a26794ae6879da55b14b1efc453cc45e9c213734a0c",
+      "after_sha256": "c233350879c6a815051bc6fb1c0e703429403dbcbdd9674cf6d62eb84460c31d",
+      "bytes": 1363
+    },
+    {
+      "partition": "gui",
+      "path": "/SIPGuiCtrl/VTH5221D/videotalk/eng_D_hover.png",
+      "before_sha256": "c03d9d453d0e730ee1367f4fc4032a700cbfc7a1b4af65f123717b17a40a2f2a",
+      "after_sha256": "e1e61029cced5c4c7d719a9bd51b1919118d7d4a73b07eab974efe7e995c3735",
+      "bytes": 1323
+    },
+    {
+      "partition": "gui",
+      "path": "/SIPGuiCtrl/VTH5221D/videotalk/eng_D_normal.png",
+      "before_sha256": "c9d3e5241a6253e0d54e0e498910dadda3bcf349be115250de05aa077415df1e",
+      "after_sha256": "fe1920fe975f0aeb8395ba8e37620b92a9768923a5b15f84e85a1dd07a3d70ef",
+      "bytes": 1308
+    },
+    {
+      "partition": "gui",
+      "path": "/SIPGuiCtrl/VTH5221D/videotalk/eng_E_hover.png",
+      "before_sha256": "7f3d121d99ba10eb5d62901c8e8bcbe365b62a9bf17b2379273fef5106902423",
+      "after_sha256": "16c4f941baac31441189720eb8598a79b5b1f1db7bf995cf785e9ef3b77c06a8",
+      "bytes": 1251
+    },
+    {
+      "partition": "gui",
+      "path": "/SIPGuiCtrl/VTH5221D/videotalk/eng_E_normal.png",
+      "before_sha256": "eb394955152d1be0c3e869c519c4128c169a202b67a7482e9c3b0f05f2bcabc5",
+      "after_sha256": "e8ed558ef816d85dfe40b9b20d1ee279f1ce830460b56a1dbc6d2c2041bfdf46",
+      "bytes": 1243
+    },
+    {
+      "partition": "gui",
+      "path": "/SIPGuiCtrl/VTH5221D/videotalk/eng_F_hover.png",
+      "before_sha256": "e81134f7cc7f13a23895892a49e45970ac509c8c1b08b32ac93073ff7379ffd7",
+      "after_sha256": "b63726966322117c6e2377c8b0e2a0e3bcdb7e7c38568925cd5f611088d25d35",
+      "bytes": 1237
+    },
+    {
+      "partition": "gui",
+      "path": "/SIPGuiCtrl/VTH5221D/videotalk/eng_F_normal.png",
+      "before_sha256": "ec15a4ae190c4b11b96c759605114d1f9fb1105e900f6b73aa133cdeae6fa1a9",
+      "after_sha256": "194e2f02ba6b4293d77f6068caf96104f7c3e0e178e3aa3e5e8a19056182f575",
+      "bytes": 1228
+    },
+    {
+      "partition": "gui",
+      "path": "/SIPGuiCtrl/VTH5221D/videotalk/eng_G_hover.png",
+      "before_sha256": "c326b4c04760e9d1b7d028949c13f7523f16a15c77f47e91e6d1d1788d288651",
+      "after_sha256": "67b83277616e789beb9b83a7c157bf7895f8b6eba4e91b1b9fdbd0f42b9f2ea2",
+      "bytes": 1390
+    },
+    {
+      "partition": "gui",
+      "path": "/SIPGuiCtrl/VTH5221D/videotalk/eng_G_normal.png",
+      "before_sha256": "082ca29b0fa8557bcbedd0e43e4d03bc45b91358063ffc2efabf406570619e46",
+      "after_sha256": "c54a5eba842c9b4eeb92d63c55088f70c5caeb20582a565f4148bd85a203c344",
+      "bytes": 1385
+    },
+    {
+      "partition": "gui",
+      "path": "/SIPGuiCtrl/VTH5221D/videotalk/eng_H_hover.png",
+      "before_sha256": "8bcf63331aa3e00e47dc9c814ae75e76c0cae8f6e3476a7c9ab1c5330452fe46",
+      "after_sha256": "5b41ac921fb784eb618f33317aa2c4733329ade0229c716555ecaec39767cb8c",
+      "bytes": 1237
+    },
+    {
+      "partition": "gui",
+      "path": "/SIPGuiCtrl/VTH5221D/videotalk/eng_H_normal.png",
+      "before_sha256": "abe853d20fd81e4eb59b0ea82f4e9b1724abad91628a49b26e7268f89da92111",
+      "after_sha256": "8cda2fd840ad19b97efd8bf761d5724e13ad0e2eb7e65ff50f872646313a890d",
+      "bytes": 1247
+    },
+    {
+      "partition": "gui",
+      "path": "/SIPGuiCtrl/VTH5221D/videotalk/eng_I_hover.png",
+      "before_sha256": "433557e4324cf5bc2be896df77770168a5800f480e7e084f3282e3105f9810d5",
+      "after_sha256": "6ddd888f087254c4a0dd73cd136470cd6ffaaea765f39a073bbdf69ac8d77cdd",
+      "bytes": 1176
+    },
+    {
+      "partition": "gui",
+      "path": "/SIPGuiCtrl/VTH5221D/videotalk/eng_I_normal.png",
+      "before_sha256": "ff73f863683cac862ec405f84d01c6f65a0cf4d95d60052512147004861401cc",
+      "after_sha256": "8b094ca94dcdcba79364e6829faaca20cf93b6aa070242f667f2b3d504760cdf",
+      "bytes": 1174
+    },
+    {
+      "partition": "gui",
+      "path": "/SIPGuiCtrl/VTH5221D/videotalk/eng_J_hover.png",
+      "before_sha256": "aa8367070d4c7f682cf643eece53ed420a95edd888873eac8c477565860bb62e",
+      "after_sha256": "7e45a53bf09707ee90acbc4726996e9d04655deafb655400310a17de3805500a",
+      "bytes": 1241
+    },
+    {
+      "partition": "gui",
+      "path": "/SIPGuiCtrl/VTH5221D/videotalk/eng_J_normal.png",
+      "before_sha256": "dc0040dd49ba661775f764c71c09adf912ffd6318dcd15937e493a66bf191204",
+      "after_sha256": "02bc5b7fc3d28274f70e448a9c8d7fc3304372c1937f5251e8b8c8b45a1c2f7c",
+      "bytes": 1229
+    },
+    {
+      "partition": "gui",
+      "path": "/SIPGuiCtrl/VTH5221D/videotalk/eng_K_hover.png",
+      "before_sha256": "ca29b0ee89606c960e94056bdaa59fed7a61c8cd7b5c66508a7ac19355f3f994",
+      "after_sha256": "7a17d5d2c0763b9556aef79cfb0ec030988fb7f597300ab46510dbb9a23d7966",
+      "bytes": 1300
+    },
+    {
+      "partition": "gui",
+      "path": "/SIPGuiCtrl/VTH5221D/videotalk/eng_K_normal.png",
+      "before_sha256": "049c3eeca11345e233cf03562ebc5ed50db02d10f14d53113f0fe98bc5166009",
+      "after_sha256": "169dc701d0040f45e53ff1b2bbea6ea932483798cda1905dc23b96be50760675",
+      "bytes": 1308
+    },
+    {
+      "partition": "gui",
+      "path": "/SIPGuiCtrl/VTH5221D/videotalk/eng_L_#_hover.png",
+      "before_sha256": "2129e16324c02c3fdea505aee063062ebb9ed6abaf1eaf761c2f5acc04a56e14",
+      "after_sha256": "c095ef98a2c16276d4ea6b65c5ce4dc5dec8fb5011895d0b8671b5ddca26176f",
+      "bytes": 1387
+    },
+    {
+      "partition": "gui",
+      "path": "/SIPGuiCtrl/VTH5221D/videotalk/eng_L_#_normal.png",
+      "before_sha256": "07ec748a72eb048b1130a5f4df81a636cc44dadaf0d3465055852e0d6914320a",
+      "after_sha256": "bacbf7e2bb0b7265274d5de35be90e5f78851f79f08db0c6a23d0d68937c4259",
+      "bytes": 1387
+    },
+    {
+      "partition": "gui",
+      "path": "/SIPGuiCtrl/VTH5221D/videotalk/eng_L_Asterisk_hover.png",
+      "before_sha256": "43e0be330998eb94d366431345107566ef0aa0ab7c2158d8a74041defb9977a1",
+      "after_sha256": "7386fc5fe776d5dfddf19739a578a825e321b851687e77942fddded741e83581",
+      "bytes": 1236
+    },
+    {
+      "partition": "gui",
+      "path": "/SIPGuiCtrl/VTH5221D/videotalk/eng_L_Asterisk_normal.png",
+      "before_sha256": "ada3e36ce4b8eef81118c5619dae4a31350419c97a39d6299a5376fdbcdd2808",
+      "after_sha256": "39401e607e0d88b6db0bc2fba4c52826660fd16aa8e946d21556af1d06b31918",
+      "bytes": 1229
+    },
+    {
+      "partition": "gui",
+      "path": "/SIPGuiCtrl/VTH5221D/videotalk/eng_L_hover.png",
+      "before_sha256": "6528ebe9558ac6e2a845925d23bbf48c53918ab7e675affd13fca75573a2b827",
+      "after_sha256": "9f4c0fa3ba7d0855adcf5d1c1e785f0e11d37950fcea22e86032bf08e8f0ef01",
+      "bytes": 1197
+    },
+    {
+      "partition": "gui",
+      "path": "/SIPGuiCtrl/VTH5221D/videotalk/eng_L_normal.png",
+      "before_sha256": "31155ff99c7272285956cb11c38c6e9b16ab1f01b1f0497fe2a9602ebebf108e",
+      "after_sha256": "72ecc7354b98737e05f8f4004ab0858ae2b2d3d3e972e2a1976759b0c86da458",
+      "bytes": 1193
+    },
+    {
+      "partition": "gui",
+      "path": "/SIPGuiCtrl/VTH5221D/videotalk/eng_M_hover.png",
+      "before_sha256": "62a5192c761bc97ad721bf64b8c071c97f0253529da2518781d37e15d16ff7c7",
+      "after_sha256": "05e5a031d5dd36ddac872b1a7540c0bc9cc94c87c40e8ffc7cebc09f8a4f5ff6",
+      "bytes": 1368
+    },
+    {
+      "partition": "gui",
+      "path": "/SIPGuiCtrl/VTH5221D/videotalk/eng_M_normal.png",
+      "before_sha256": "e7acfdaab7cba83b444cfc73759c256a3f56f93459dcf35941f186e4389b90fa",
+      "after_sha256": "a5ce3fcdb2f47badd85fbd7f1540f3eacd18dae830a686df683cec9166a37a41",
+      "bytes": 1356
+    },
+    {
+      "partition": "gui",
+      "path": "/SIPGuiCtrl/VTH5221D/videotalk/eng_N_hover.png",
+      "before_sha256": "cc652a965f886c28e59fa92335c9264ce29a69386211a404276205b3975aa76c",
+      "after_sha256": "a2b5b3ae842812c8f8280ecdcb3a17131e940ea798baf7121d7e171f7f240dcd",
+      "bytes": 1306
+    },
+    {
+      "partition": "gui",
+      "path": "/SIPGuiCtrl/VTH5221D/videotalk/eng_N_normal.png",
+      "before_sha256": "a9760aa204250516eb3aa62878cf50ba7d728ea6c44655002553393ed79675f9",
+      "after_sha256": "ae3cfd77512cf046449ea355722432fa0b169eb223418f95b00e64035427dc8b",
+      "bytes": 1288
+    },
+    {
+      "partition": "gui",
+      "path": "/SIPGuiCtrl/VTH5221D/videotalk/eng_O_hover.png",
+      "before_sha256": "134e68c19907a7b99f2ec12a906f7e0ed7de031a82653a36654ce96dfac1cfe5",
+      "after_sha256": "9c3850edfe665014052e51ea4c13d4cf7591839247ed6e4ae11a6b50db4eddee",
+      "bytes": 1381
+    },
+    {
+      "partition": "gui",
+      "path": "/SIPGuiCtrl/VTH5221D/videotalk/eng_O_normal.png",
+      "before_sha256": "a8b86bca8be51b807956c35c3fd530e5e9017bba9cd5deb9fc4e95111505d34c",
+      "after_sha256": "ed1bb6d469921bbd70b5d2c3de8bdbb37b66f6dd0fed47637bf529fbe213ada5",
+      "bytes": 1384
+    },
+    {
+      "partition": "gui",
+      "path": "/SIPGuiCtrl/VTH5221D/videotalk/eng_P_hover.png",
+      "before_sha256": "afc4e647911b90c8c0e3f105776d35cc39d5f0921dfc3f0c6b7532db392cf198",
+      "after_sha256": "49cb4e586e171254f6361789793dba78318ed15a1188775a68b5fe5e5a5ad7e0",
+      "bytes": 1293
+    },
+    {
+      "partition": "gui",
+      "path": "/SIPGuiCtrl/VTH5221D/videotalk/eng_P_normal.png",
+      "before_sha256": "f1a657cb1670058ba3942b3c78975c88ea69dccc93ba994da6ac0f08ca14c2bf",
+      "after_sha256": "397ebfeff7f764c8bbdb1faf29e531bbaa41e7490c1c40969b228190935293cf",
+      "bytes": 1284
+    },
+    {
+      "partition": "gui",
+      "path": "/SIPGuiCtrl/VTH5221D/videotalk/eng_Q_hover.png",
+      "before_sha256": "d0e407390da394821b93b9dac10fe19666cdd5a1020118d73aa0ec7b8fdcf07f",
+      "after_sha256": "04aefdd4c10da7b5679e83c194667f21d60feb6975844986069f8fd5cb961d19",
+      "bytes": 1395
+    },
+    {
+      "partition": "gui",
+      "path": "/SIPGuiCtrl/VTH5221D/videotalk/eng_Q_normal.png",
+      "before_sha256": "43b13d946dc1e34f593139955fbdb00f52e9a2a0c433b3993b1f7f0b31be9f21",
+      "after_sha256": "bcebc0799ca39d02bb16ff0b5f53439e01698b19f34ffeea63d40c2ddceba8e2",
+      "bytes": 1396
+    },
+    {
+      "partition": "gui",
+      "path": "/SIPGuiCtrl/VTH5221D/videotalk/eng_R_hover.png",
+      "before_sha256": "a88b943edcf3b9d9c7f6884db6fa6a4515be9811cd9459e42ff0aa792da68512",
+      "after_sha256": "fbcaa685974b86945e705ae23427a87375f6eedbc9022a2c46a4371a9ff6d6d0",
+      "bytes": 1331
+    },
+    {
+      "partition": "gui",
+      "path": "/SIPGuiCtrl/VTH5221D/videotalk/eng_R_normal.png",
+      "before_sha256": "12f8c0902e3887033961030eb93ca7a2ed804778e98a7a1982412d6ee5f9068f",
+      "after_sha256": "31d8c0097f224cd156eecb50ffbe1c5c3715189ec830b7356fb93530ed58d849",
+      "bytes": 1319
+    },
+    {
+      "partition": "gui",
+      "path": "/SIPGuiCtrl/VTH5221D/videotalk/eng_S_hover.png",
+      "before_sha256": "81ddff54fcab9746c32f4f9cd22ea20b255e969bb7711e170fc4892a87de165b",
+      "after_sha256": "0e86e3ee68899d69b45c72e170bc70ccebad317ab33586c08b9bd47cd5301960",
+      "bytes": 1379
+    },
+    {
+      "partition": "gui",
+      "path": "/SIPGuiCtrl/VTH5221D/videotalk/eng_S_normal.png",
+      "before_sha256": "7956fac2cc6884fc9a1d71d0cebf4c7dded41855fd0e765ca191c3a371ddff82",
+      "after_sha256": "0cd53328f5a2165dc55b6732c626c722efa212254126c5062ea680373e7d3456",
+      "bytes": 1366
+    },
+    {
+      "partition": "gui",
+      "path": "/SIPGuiCtrl/VTH5221D/videotalk/eng_T_hover.png",
+      "before_sha256": "4ede359e0720013c4b408b931ec1fd269857a139204ed16aee336043c212fc17",
+      "after_sha256": "3aece4781f58d664f9d6bc3894f1b6f7fcfbcb4673e5beb9f9a94c6bfdbd02bc",
+      "bytes": 1224
+    },
+    {
+      "partition": "gui",
+      "path": "/SIPGuiCtrl/VTH5221D/videotalk/eng_T_normal.png",
+      "before_sha256": "ac3625f3c18972cd84b24b780d32d57b8e5ecdaecd5454cfdc47b27eff72763b",
+      "after_sha256": "ad47b3d60cb4a53e23a9951321a4412b3397d7850846f3df41380ebf14c05fee",
+      "bytes": 1205
+    },
+    {
+      "partition": "gui",
+      "path": "/SIPGuiCtrl/VTH5221D/videotalk/eng_U_hover.png",
+      "before_sha256": "6355eb52b1147997e3f5fa532bd133fde9dae538f82b5669483f3bebf4fe46a3",
+      "after_sha256": "3da72937adb2efbcf651cd5a19ed4ffb76c5feadae59f84c1c1c9adc260b0a7e",
+      "bytes": 1293
+    },
+    {
+      "partition": "gui",
+      "path": "/SIPGuiCtrl/VTH5221D/videotalk/eng_U_normal.png",
+      "before_sha256": "6ca484095e45fa5838b831d63136f9150e6ac09b6cdeb66be56c65222736df2d",
+      "after_sha256": "f37c51c8c7a1a30b5f08967dd58f8e164a9e5106d6d14a77873fb953eb06aa72",
+      "bytes": 1289
+    },
+    {
+      "partition": "gui",
+      "path": "/SIPGuiCtrl/VTH5221D/videotalk/eng_V_hover.png",
+      "before_sha256": "e6cd4bc060eee109aec392194a8774f555195852ccf088b38f00c8d58098bb6a",
+      "after_sha256": "2721979cc154a19dd41ea6dc4704f2472e8d1d90a93bc66edb4cc68aabfe5054",
+      "bytes": 1339
+    },
+    {
+      "partition": "gui",
+      "path": "/SIPGuiCtrl/VTH5221D/videotalk/eng_V_normal.png",
+      "before_sha256": "caaa6761a88a47fa3aa6a4007c590ab49e47d3a55127c3e76a40037eff134ce1",
+      "after_sha256": "dbdc45b8149c440ca975ddb5b6f21f40d3079348eef5a86a6500295e78967747",
+      "bytes": 1341
+    },
+    {
+      "partition": "gui",
+      "path": "/SIPGuiCtrl/VTH5221D/videotalk/eng_W_hover.png",
+      "before_sha256": "b5c731283a9220daf6f5d9ee5b1fec403a4e2874337a71fae15a00c433cb8b34",
+      "after_sha256": "043bc5cce3af51050a0da1cc25008dfe2c48441ff40f7c7da3c10158645e2840",
+      "bytes": 1442
+    },
+    {
+      "partition": "gui",
+      "path": "/SIPGuiCtrl/VTH5221D/videotalk/eng_W_normal.png",
+      "before_sha256": "58a73e76e3c8db86a79a30eec8743265837e67d1702eb7947096f9629ea946bb",
+      "after_sha256": "e0a33ab1992dca2af9d87e443d258c7152ad80cf9fa0c96bd6fe9204dae05f8b",
+      "bytes": 1438
+    },
+    {
+      "partition": "gui",
+      "path": "/SIPGuiCtrl/VTH5221D/videotalk/eng_X_hover.png",
+      "before_sha256": "03b9801912a7f6f8ac6a6158e931f2c31fcfe2ccedb20673d6c6104ca8e3b95f",
+      "after_sha256": "d8fcbab03abd826dd7bd60b468f4c0777c4ba9f4570b15d86051f1bf7d0b1912",
+      "bytes": 1355
+    },
+    {
+      "partition": "gui",
+      "path": "/SIPGuiCtrl/VTH5221D/videotalk/eng_X_normal.png",
+      "before_sha256": "53ddcbeb9e846ebe71431be5b2891110a56ad0a5a8ff005907a81701aba51dc5",
+      "after_sha256": "a505a2fb6cb60c0ec052a00986346a73788fe068faa365c451feb4ff865e17c9",
+      "bytes": 1343
+    },
+    {
+      "partition": "gui",
+      "path": "/SIPGuiCtrl/VTH5221D/videotalk/eng_Y_hover.png",
+      "before_sha256": "535548e52c912e665024083eeca9cd80d85757fb716653e2db5c7f59ba5a6a56",
+      "after_sha256": "276faa696005eb3077e80119f3b072ff11c7be4bdee5bc4d946b5504d9149826",
+      "bytes": 1295
+    },
+    {
+      "partition": "gui",
+      "path": "/SIPGuiCtrl/VTH5221D/videotalk/eng_Y_normal.png",
+      "before_sha256": "d55060b4188ba91e2bede9062a0c24a1fd21fcdee7dacd35142bfd06490cd41f",
+      "after_sha256": "488c7eb6c2b12da1273e567333489c26c0b5a95f4837259bd649b3ca92474825",
+      "bytes": 1288
+    },
+    {
+      "partition": "gui",
+      "path": "/SIPGuiCtrl/VTH5221D/videotalk/eng_Z_hover.png",
+      "before_sha256": "c8046156682a333385fea13619f640af9b1c95d005815445b7cd14acaecd8a6b",
+      "after_sha256": "0e0cb06784d8355f52b0dd6d1ef5bdee6ab3616cd419d16bbc3357e5cb21750f",
+      "bytes": 1293
+    },
+    {
+      "partition": "gui",
+      "path": "/SIPGuiCtrl/VTH5221D/videotalk/eng_Z_normal.png",
+      "before_sha256": "13651fa34045d60c0df76a10a8cd05f2cb9ab1be7d6274c774501f6fee05e542",
+      "after_sha256": "33d7054000c6f34ba739bfeb8fc8a281a3545284aa1a48f06d0b974c0038ee9c",
+      "bytes": 1285
+    },
+    {
+      "partition": "gui",
+      "path": "/SIPGuiCtrl/VTH5221D/videotalk/eng_abc_hover.png",
+      "before_sha256": "24fbb7ea0ec71ed0d05ea7d2c86cd9e38b07d4d3d84b0fd3ed5d3a0382485d70",
+      "after_sha256": "91181ab84d9875cc59f34c4cea6250457cddf086e9016486f7fd92860993d05e",
+      "bytes": 1742
+    },
+    {
+      "partition": "gui",
+      "path": "/SIPGuiCtrl/VTH5221D/videotalk/eng_abc_normal.png",
+      "before_sha256": "e68f56330ca570e67fd99eb2903a21e26524fd6e7e79210f93aa997c12be36e1",
+      "after_sha256": "dbaac286ccbc277cfd3d813f6200278e720dd51e82f81c810371212a5b8e9480",
+      "bytes": 1743
+    },
+    {
+      "partition": "gui",
+      "path": "/SIPGuiCtrl/VTH5221D/videotalk/eng_asterisk_hover.png",
+      "before_sha256": "de9c9e2186786b853bca3754ee5651d90f0d9739d51e68cb4d3b6353afca0071",
+      "after_sha256": "c935a3504cbb051ed480d77c0751682d79b0df0398303bd5f8313903d946dcb7",
+      "bytes": 1238
+    },
+    {
+      "partition": "gui",
+      "path": "/SIPGuiCtrl/VTH5221D/videotalk/eng_asterisk_normal.png",
+      "before_sha256": "a743f06920ca70a51b5bb5cd403fb71b23b64a87802fffc6a1c43ff681bef7f4",
+      "after_sha256": "bd3edb7d0f8018d316d301ff2af8ad1bf7190c04763e5a51f5d468f3c21a7bc2",
+      "bytes": 1238
+    },
+    {
+      "partition": "gui",
+      "path": "/SIPGuiCtrl/VTH5221D/videotalk/eng_call_hover.png",
+      "before_sha256": "47405ad351ad2708d845cfa1eaca7ca621d8d6055d62c403fc21840cffc33280",
+      "after_sha256": "8b3aee8ce45c6a752a457675c3f6a1ee61df4dd5ce8000850cbb6e85aecb9fa1",
+      "bytes": 833
+    },
+    {
+      "partition": "gui",
+      "path": "/SIPGuiCtrl/VTH5221D/videotalk/eng_call_normal.png",
+      "before_sha256": "7bbb3c3a8a65eb7ffd0a0c74d28aef33840bb33d45253b775d6d61976dfa7018",
+      "after_sha256": "1fe84a9ad2cec48a5acd506611c82bc964342af69b8a1806b5a1c15c1b9c075a",
+      "bytes": 835
+    },
+    {
+      "partition": "gui",
+      "path": "/SIPGuiCtrl/VTH5221D/videotalk/eng_edit.png",
+      "before_sha256": "39f56fb4ea0a97637ae1fe39c0a92d30935c89f08eff8ea219a45b77412e12bd",
+      "after_sha256": "a84c3628cc4cb6e5f016481ff964650168d3bc0c487eafe7f3ef7441754994f5",
+      "bytes": 320
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/alarm/alarm.png",
+      "before_sha256": "7b01c62462482236bebfc0540d4185da6aad1498b9fb1d5d82ca311a55ddd959",
+      "after_sha256": "b729e0a1b9767b58a53ea2f9ffd0135ecaae748e38c3b0457ea1ed8b838c2839",
+      "bytes": 206
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/alarm/alarmTip.png",
+      "before_sha256": "ff66ad059baf00e9959a65728d8a3436c35912af3a2d31b7fbf776848ea1d7c7",
+      "after_sha256": "af6ca65df6ebf15f172df377b9e959b2c3bf1313ab3b2f314b97b1d582ce620b",
+      "bytes": 689
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/alarm/alarm_defence_h.png",
+      "before_sha256": "50978644e5a68f0b036ef8ce31553eb2f19f0ee65c0b0ef7ce9d42aa35b7db85",
+      "after_sha256": "9812ca8f3d8efe0c00285a27faa2541dcc3e87174606bfb59d4ba5d142cb50d2",
+      "bytes": 124
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/alarm/alarm_defence_n.png",
+      "before_sha256": "1761f006803d767bc41cc40dff9703c0999653c422efffa5a113c1e63d835795",
+      "after_sha256": "1b12677bd28e83f605c9d49d404e26e9d3483ae83596398ae2535448417dcab5",
+      "bytes": 124
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/alarm/alarm_mode_set.png",
+      "before_sha256": "48068fd90923c3e7494ebbdf117a3fa52b80bf1a15d6e7662341cc27ecdf2558",
+      "after_sha256": "22faa9a483111b9310dc060eddae77cf7d8d47632583247955ed0703f428079f",
+      "bytes": 140
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/alarm/alarm_title.png",
+      "before_sha256": "ce931d9324683c01998aedadf19df5a4dd9e00406039a3ff998ff180ff7177eb",
+      "after_sha256": "16ec45f94841b54f0cee076f10082684773f18d0070b46d129da2bd139682faa",
+      "bytes": 127
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/alarm/commbox_alarm.png",
+      "before_sha256": "1761f006803d767bc41cc40dff9703c0999653c422efffa5a113c1e63d835795",
+      "after_sha256": "1b12677bd28e83f605c9d49d404e26e9d3483ae83596398ae2535448417dcab5",
+      "bytes": 124
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/alarm/drop_down.png",
+      "before_sha256": "d088d1aeacc1383855bc26f97db5f99976da11c47114bf5a01ea970892de8a25",
+      "after_sha256": "e8c0522edd0146d9211eb6ad777274f5b0fe6f4103e201893d6666c31554d9b3",
+      "bytes": 210
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/alarm/in_out.png",
+      "before_sha256": "892e794312c4d36bc1ea32ce83b145674a61ff20d8be20e9d36afb0535e5c9a3",
+      "after_sha256": "e3871a440fee7b2eb65883a8e2f6b88897b4c647b517a9d43327e44c4a69f35c",
+      "bytes": 198
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/alarm/in_out_title.png",
+      "before_sha256": "7519a6f175b07cb50a76a7535e789c2038b1c7c1706547bcaf3fa5307df50a62",
+      "after_sha256": "a22f9bc29e542a7700f8d5c7d783c6a8c84ba412c04143a99e7abc6bd35a1666",
+      "bytes": 121
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/alarm/mode_set_h.png",
+      "before_sha256": "9a9a2a6cd7e9352ca0440ca35b5fdb469737cd7bf76772a1a762d02a2a015715",
+      "after_sha256": "9de0cc0134248e3de3e7401af9242b7df189ee807e5326d3fae8a744f6ad23d3",
+      "bytes": 123
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/alarm/mode_set_n.png",
+      "before_sha256": "5786c26486cb68fd9ce569589675da98e89bc83f0fcd732d584482fea8cb0a81",
+      "after_sha256": "ccd8563eb64ff95453e23c08780bba9558fb06ebd3ed08ded7be236fe7e0ba34",
+      "bytes": 123
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/alarm/number.png",
+      "before_sha256": "2c04af78402c1d2bd1e4465a5426a1267a952b8dd777cbb9388b99c57d03fcab",
+      "after_sha256": "b619cc9b68929814bb810155a211fb50191334c710f0e7a7959546d20da3ec38",
+      "bytes": 120
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/auxfunc/DNDTable_n.png",
+      "before_sha256": "f9de9b6b2ce4788dba44a518f6b1f88fb6c0c141c6e5fdde23298d58f2526e8e",
+      "after_sha256": "74d2203693e6e28e35b50389cbd30a5a5c362c8cf3af48d4f387c80caccc4e46",
+      "bytes": 1168
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/auxfunc/DNDTimeSection.png",
+      "before_sha256": "89fac38883c94cedbaa926e1214091e994734b7f47c9a26e8d83fcaca3e31641",
+      "after_sha256": "5d0d00df5b28d20240fbdbacd4f216f55f474cd018f10674c62f392a0e23cb7c",
+      "bytes": 1298
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/auxfunc/DNDWeekSelect.png",
+      "before_sha256": "b975d9286e8257dfbc73c2d4977628e9421f1778d49ac1c5f80c9e11644c529f",
+      "after_sha256": "80bfd60f00837d9d10f107150cb538d47e54e00ba64adcb3bad7ba0743bd49cd",
+      "bytes": 1161
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/auxfunc/DSTSelectWeek.png",
+      "before_sha256": "2f594e10a179afe014a5a88ebc91650d02c98047b830f3d017b03d8ca79d4c2a",
+      "after_sha256": "13b3084e64ba0fbb98b77d1a0ee1ac8a98719f4148457b92efe5ea632d1756c2",
+      "bytes": 1174
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/auxfunc/DSTTimeSection.png",
+      "before_sha256": "f87895ea934d31bca7e851a83ba199ee7e87e2f454d8f82112f0a260ad4c1251",
+      "after_sha256": "231b613a22a4888e0bb7bde1351fbd0753ec446a7b21ce56eea9d1c0ff7f2c2b",
+      "bytes": 1324
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/auxfunc/DSTbackground.png",
+      "before_sha256": "a2ac9747197a84eed2ed9ab04dbe8df63e455162e8b9065ff6e7aa8115fffba1",
+      "after_sha256": "adf87f924cb99881bf88d2a6deba9b678288a22350cb212612d3be69bf79584f",
+      "bytes": 1265
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/auxfunc/combobox_n.png",
+      "before_sha256": "3b6c3a54bd67997eb2d0e717d2fd75deedbf1020536833f4599e0df8d1ba386f",
+      "after_sha256": "d308f00957d0900c337742976357643fef8fd28fae4ec25c0fedbe74fd85fd86",
+      "bytes": 1133
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/auxfunc/combobox_p.png",
+      "before_sha256": "212f704bbde9f16a9ef86f5b2a3226b04421c0968fdfb113180285c7ad057326",
+      "after_sha256": "2254d8208da41ffb12c6207fc57df9fdf387de159970ba832c6ad5e2b8aa01f3",
+      "bytes": 1133
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/auxfunc/date_background.png",
+      "before_sha256": "23127eda2e2c2268991b874adcc963b76b3ecc93e4765b4d9662a38bd17e4c7d",
+      "after_sha256": "34e63c5faeddc2eb30faa7daa904b9a537ad5c6e296e22d44563b08c3b23ce3d",
+      "bytes": 1197
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/auxfunc/edit_title.png",
+      "before_sha256": "e6f42e12d02627d0ae66343c28ace904726850868c0288ab3e49103861b50123",
+      "after_sha256": "3684c41a17c2764fb80342ab3d0cc9bdd29e8419cf50b7066f8775a3fdd8187f",
+      "bytes": 1238
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/auxfunc/edit_value.png",
+      "before_sha256": "d5a6692c529f925b56d44856cbb7d125bc6d55e7c19c5a4e6d5e9cd544bd3bcb",
+      "after_sha256": "ba03c57f43d16aaa83b2bd8da2ed8c6052a023464b1a84824b51ae3c26b2eaaf",
+      "bytes": 1316
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/auxfunc/edit_year_n.png",
+      "before_sha256": "c3a4843dfd96ea5aaa5afb77322e1bfc1cc858cb9e4147e3f62293c315124789",
+      "after_sha256": "5c7c4a054d7bf475efa14e1c98a5e5d2c2b22e9e9a8bb0c572246b31423d9926",
+      "bytes": 366
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/auxfunc/edit_year_p.png",
+      "before_sha256": "7fb8dc1933956e8f5ffb9ccefb787fd91206a5db866416d92b14cd263eb7c2b8",
+      "after_sha256": "9907c1e288ede4a2cd6ce86e53387ee1056efc08c8f8ef7ab9e82c9ff20f3394",
+      "bytes": 1183
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/auxfunc/extension_h.png",
+      "before_sha256": "4c2d306202a3b15bf0226f3d996c79dedd9339af58d85964962b4a4837caf288",
+      "after_sha256": "0ceb2d3293afa9b348bc1dac16ef528b2fcfbe63163b57b71fe50d2484b11197",
+      "bytes": 1137
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/auxfunc/extension_n.png",
+      "before_sha256": "a4823f32dd19a7a104cd787a524865c96476909d116b39c53a644d8c72176694",
+      "after_sha256": "d66aa2d3ca12da1976a12730be7090a36614ea8ae0cc3ff11d7f6111775515f5",
+      "bytes": 1137
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/auxfunc/forward_h.png",
+      "before_sha256": "3b8e13247fc9f3c7bd1d4399832bde2572d71ae91a6ac4f5e7d6e067b44e58ee",
+      "after_sha256": "7bbcdfb1be8ea746c409ffe6e16323e3fa4d73f7fb90f8d756f54be9e405233b",
+      "bytes": 400
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/auxfunc/forward_n.png",
+      "before_sha256": "b4a026e5fa9cb77ec5e3a98894be8bf57a6d82f296a1fb16a3a978d5c2dd5616",
+      "after_sha256": "5938b510d72dbb8fa96bf69a623cb2fce843ba809da219ddfb03536bc8ee97b9",
+      "bytes": 400
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/auxfunc/frame.png",
+      "before_sha256": "2c5252cede5c4a5cb20cd4a9135dd3c82bbd19fd11b3af0ca75e659a9e42d597",
+      "after_sha256": "f56cb1bc51330ba5d54bf1c8e3024fbfc33e840eec0c85f25b52d773462a9286",
+      "bytes": 1145
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/auxfunc/frame_volume.png",
+      "before_sha256": "5b6186919756bd9976b41f36147b2500f84b64145859760fdbe6f0f30774f18a",
+      "after_sha256": "bd693edba30647b510be2d4d9b0b592320775589be9fb2a38bcd8056fe188c31",
+      "bytes": 1135
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/auxfunc/leftbutton_h.png",
+      "before_sha256": "13addaa1cb6cd33b709d7381c4121cce2ca321ec2fc5e37a898248b88e1d2759",
+      "after_sha256": "2ec75a820b73d3cce20263d8f1c96ce13634c1bb324a59603595ead71160c337",
+      "bytes": 130
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/auxfunc/leftbutton_n.png",
+      "before_sha256": "2f557f35f999fad490e3604b28391f25359c43aac839a239bc27029dd7aa11aa",
+      "after_sha256": "df00b24ed51c6134f933cc2c6b4fc2deae82675b353742a4b785f1a9c8e3f623",
+      "bytes": 130
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/auxfunc/netset_title.png",
+      "before_sha256": "09eb23b31f3146963db1de7217f72ed87821bb1c081593427dd7ad96172b2311",
+      "after_sha256": "5e8429d771344216fcd3a300eab63da7595622c4474087c051bdbf01987768a0",
+      "bytes": 1136
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/auxfunc/netset_value.png",
+      "before_sha256": "f41f61cedd6dfa9a510e689423743359b087f5b67106736ddbddacdcd7db14c0",
+      "after_sha256": "f66366390ebfd56d14f4493c565512337ee1693db8be77c38255761f7fda4281",
+      "bytes": 1292
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/auxfunc/netsetoff.png",
+      "before_sha256": "6a51c9c5ca971364b3183bba091792cb0b18022afdb76bb6223bb6df80ddb2ad",
+      "after_sha256": "552ce77bc9b71e3f779ed4c143086fd6bbdc40430be7fb8ca820259384e80171",
+      "bytes": 1460
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/auxfunc/netseton.png",
+      "before_sha256": "f4f4a5da18837e201f5a26b77f34c2dd99be22653c628458b6daf2a09771b99a",
+      "after_sha256": "26e4204509eb3dcb071dd44f950bc4a4a5ae0d663c0d982e57f9d932a566b202",
+      "bytes": 1387
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/auxfunc/plus.png",
+      "before_sha256": "b27dbdb7ba888d783c7ef0aba9c0fce71b8260e8500c15983137029fa9f3e8b0",
+      "after_sha256": "4ae3a2d5db19d61aa8279ee082dd9f8d396436136a71a8d73304c096c186f656",
+      "bytes": 176
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/auxfunc/plus_push.png",
+      "before_sha256": "5fc9dd47b41de571a3b48504af033c365dc766e9e7402b914413054beef8f1dd",
+      "after_sha256": "330afba754c35943e2c2062c0753960b9df24b3c48d7bb3a2add977e44bc6d02",
+      "bytes": 176
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/auxfunc/radio_DND_n.png",
+      "before_sha256": "9bfbd778a846eeb9bf47ad0fcacf75064ce3b2979c1a3102f2bda512ad0f8028",
+      "after_sha256": "df2859c3deb88b84a742f1dbf3c343ee1d704be8259e9f5b5ebb2e0b520c34d7",
+      "bytes": 727
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/auxfunc/radio_DND_p.png",
+      "before_sha256": "87fdb36889528bf6f182e0b6057c5ebd1343be5e6bd49608c13f769b576ccf56",
+      "after_sha256": "8cc8233ba132e8e845ca582426b67b4ec2e6f676798729851f128a46ec9a35e9",
+      "bytes": 718
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/auxfunc/radio_alarm_n.png",
+      "before_sha256": "2f02ffc6fa5d0972c07a89ded2dcb2c90f96bfbbe1e442c235b5034a95b0c092",
+      "after_sha256": "92f7df28c7a39ebc632142840f464a86a30e16337acf94adc2f74549c07e589d",
+      "bytes": 619
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/auxfunc/radio_alarm_p.png",
+      "before_sha256": "0d7ad970ee75cf68315dac3b6315d196fc995f9bd07710c22cae3628e13839ad",
+      "after_sha256": "e99b37f168e187d83e9eda14e1b337b60ca05d08e8b4ed4bb668ea57d3d04706",
+      "bytes": 619
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/auxfunc/radio_common_n.png",
+      "before_sha256": "6c3e3c4227dc3282e253b41c313c3154dc6ad7c8b89dd70f7cb6c99f2444791c",
+      "after_sha256": "d0b309e936d244944e05886280246f9d4c9eae2915455cc2793a1d6fbb6694fe",
+      "bytes": 837
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/auxfunc/radio_common_p.png",
+      "before_sha256": "e817eef9d22023b89ca88f1bbf88617820b27251bab6e06e279e06103ef5b7d1",
+      "after_sha256": "c90f9322574453363386a76f762fa8a268ceec31a778bf002bd1244ec772cdfc",
+      "bytes": 824
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/auxfunc/radio_local_n.png",
+      "before_sha256": "494772b1dd737fe0be68968fbb8185d65a4d018d8e947a3c2d45a039351e7248",
+      "after_sha256": "375d816867a7b6722ed43cefb0322c300cc7f7b1c0edcb87b370ef0b5e3b227d",
+      "bytes": 623
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/auxfunc/radio_local_p.png",
+      "before_sha256": "21dfce4c1cc4072d94545764b267db487eadcba26ec4c129543d3edf190395e2",
+      "after_sha256": "3686a41be8deeef455c5b11be468f79b79abb1c0f92b8b92f66d44b6bc412136",
+      "bytes": 613
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/auxfunc/radio_mode_n.png",
+      "before_sha256": "8347b885c4e2299db1b8ec3515a19d544d114e10a7b4c8e7afe6e53213b6692c",
+      "after_sha256": "55e09d2127788045cad62050d275f5ab4115c88f4576b7e7229107f5e4089a20",
+      "bytes": 502
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/auxfunc/radio_mode_p.png",
+      "before_sha256": "6caa7bc8e2005054fd743259c2a5fb0c76dd2b4b6e5af6c13cc92215dd5342fd",
+      "after_sha256": "562990087a036225fa619317ac7267e8764f3104d89bb1af5f7188312f336c27",
+      "bytes": 495
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/auxfunc/radio_ring_n.png",
+      "before_sha256": "2f31d24bd398667c423c2109b6c4d51ff9511990f9ea76f4060bac1e0d0ed391",
+      "after_sha256": "99db342400aed789c65dc0f05fc196560316ad4971558750de7bda66a87a37f2",
+      "bytes": 652
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/auxfunc/radio_ring_p.png",
+      "before_sha256": "c9c50e07fe9ed61fa8560d5f80a1d2c2958cf506a5d6643fefe9b627378e3ba1",
+      "after_sha256": "3c43b54f66c01dd6296de02bdbf75527b0e6dfc75d78eccf1b015d8e4f7c798f",
+      "bytes": 649
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/auxfunc/reduce.png",
+      "before_sha256": "6a239c274c5ab0b54f4840cff66e2dcfe62f7ad3cc7cb1b619b435fa8bba611f",
+      "after_sha256": "0a4e8556e735a1858257c35ce1ba3203ff0b7b49a51ffee97e59dfabde7b3cba",
+      "bytes": 140
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/auxfunc/reduce_push.png",
+      "before_sha256": "416fc1b641a821c076220b83bd5150cfe5da5b735b6f40395a28abd8a8ba1dcf",
+      "after_sha256": "06a7bc98b970ff82f000551ec76e1797f817583bf5365a433c68cacface8305c",
+      "bytes": 140
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/auxfunc/ring_file_h.png",
+      "before_sha256": "749bbd1c52d9a91cbcc9f2bde6e5ff0e553cd5f766bded6ab352e0b8acf4fcb2",
+      "after_sha256": "bbd92922953a5afc00f5dcc3d4803eedd9c5e1796ee3acfa9182a060b6e25939",
+      "bytes": 1140
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/auxfunc/ring_file_n.png",
+      "before_sha256": "56dd95dad4928eb652c4af54ee529241230e4e22d7669ae76169f9c53fcbf69b",
+      "after_sha256": "a5af6af7411fead806eea92131a8b0e9c9e739f09c86d96ef96a464949688714",
+      "bytes": 1140
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/auxfunc/signal0.png",
+      "before_sha256": "c6728eff4a12ec155810913b7e07dfcf4a7f120f4e241b14bdaea76f2cce5c1c",
+      "after_sha256": "a0780a4d7ce970b897cfcd71a1fcf21b9826639c3bfbddfac4c71265b81e952a",
+      "bytes": 575
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/auxfunc/signal1.png",
+      "before_sha256": "7cf844658c5a30a5b4327fcdf48845a3cccb465168c2213aef657f7d3b81330d",
+      "after_sha256": "bd7abad251a3c3f450ab74693f272f6ddfd91048c5ec7796d362dff2111ff8d6",
+      "bytes": 598
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/auxfunc/signal2.png",
+      "before_sha256": "a1ef91571fcb1c3ec622ffa9496c21e3c9b5b1669f34767733b04d70c1bea6cc",
+      "after_sha256": "64d86960ad1b7fc99771441b50e2f75db86e77a753f23704866ff4d090dbf2ee",
+      "bytes": 608
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/auxfunc/signal3.png",
+      "before_sha256": "14de2e6aa96f7bab4ba7ccb6e0613b396bcd0987af3d24bf3d390b3c17cd3e4e",
+      "after_sha256": "783e2d0902ee125de9614599ac979b5dd36c2b4f9b16b441b56fdf2804dcfacf",
+      "bytes": 571
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/auxfunc/small_comboBox.png",
+      "before_sha256": "f97acf3d51153d8fa94c2d6d6fc0618cca34b28324252ae3f5a1ceb7667fd876",
+      "after_sha256": "1003718bba2d5902d40ac0147dbf85e24b7931ebbc1d34cc679c7d286cb50c00",
+      "bytes": 1132
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/auxfunc/time_format_table_n.png",
+      "before_sha256": "2debce7a9eae725cd97051d702257e8ad6aff2a59bee4ca4ac6c65bcd1035348",
+      "after_sha256": "17483ed7eb713e259eaff55152d24f97e43bebee1e297f07a447b58bb71be15e",
+      "bytes": 1137
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/auxfunc/time_section.png",
+      "before_sha256": "4bb66923998ad831d3a66421c044ef1308571021fb7c3b4f9b8542543c5054f5",
+      "after_sha256": "1b97378be3eead432440152ed874ad78fc2fc211472f097de5ee16a809e76bd3",
+      "bytes": 1317
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/auxfunc/time_zone_background.png",
+      "before_sha256": "df3e7fb61d4bd64b6b798f4835504cf21b69f87bc32cbdd17d1b5d716d904821",
+      "after_sha256": "dfb02b3eec040cf620e90f65a8b81dc5edcd1585a74faab3becd55c434bc299d",
+      "bytes": 1143
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/auxfunc/time_zone_table_h.png",
+      "before_sha256": "58753ca8fc139019552acd876a696f53a8ef908a8447b1b0d20364433b2c990f",
+      "after_sha256": "de427a6dfe170935b8b8e6b2a61f6fb7e815f0b6ed94bee1c1443cbc93b968c7",
+      "bytes": 1141
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/auxfunc/time_zone_table_n.png",
+      "before_sha256": "774015fd3a19680b42f131b4c7fcafd1d10511d3a4cbf6b59fa7ad3951329e73",
+      "after_sha256": "6a04216c001ae54e77e08fc579cab7a02e02964f847e14eeb716c96dcf6c9378",
+      "bytes": 1141
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/auxfunc/up_menue_normal.png",
+      "before_sha256": "547102308b544b3a80d89fd7574e989c3eafa1bbc7bd0bfc897742bf5e8d21c1",
+      "after_sha256": "8ad46dac0640925354bf8001fe9b6007188d2a2062a21f1958f0617fe0057ae6",
+      "bytes": 1136
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/auxfunc/up_menue_push.png",
+      "before_sha256": "12b6b84c6f15246c7373eadf67f72c82c2444cd8467b95ecadfeb1dc1ae5eee7",
+      "after_sha256": "0cb6b3ba8b4f9a006e0d7e58ff37b9bbb8353ad5c4914be7422d4301f6b22e6e",
+      "bytes": 1136
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/auxfunc/wifi_edit.png",
+      "before_sha256": "0eab3ad48ec99c486eca80bb0fc01471b7d99cf03243f1be39c986222665aeb3",
+      "after_sha256": "e6298bc8fbbfda905f1fae8c9e1c1cba462a1a4bd8fc4437d9492b0111300ec3",
+      "bytes": 1243
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/auxfunc/wifi_info_list_item_n.png",
+      "before_sha256": "4f23fce54aeaf8e0056d1d95d38dc2f2344815af9b198920ac94606a1d47ea33",
+      "after_sha256": "cac3bba45e7363979b308ae2b27ae9177c83767bae86969ed7e96c2165d44eed",
+      "bytes": 1169
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/auxfunc/wifilist_bg.png",
+      "before_sha256": "1ebdd2770d9a03c09409acd2b591d3912bcc67696e3f632787c4ac5a7c830c28",
+      "after_sha256": "375ac502aa5a6cfc2b128040e61dff4e9b3cf933662f1cfcbb35db3708a15bc8",
+      "bytes": 1376
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/common/#.png",
+      "before_sha256": "ea2cc8603e81e9c548e87502c5587481a9533709db6f6dd231f96b3d20000380",
+      "after_sha256": "34ca114ef4829fd943867e3c28457fc4f1cf7e0388d4ea4ee2f292879c40bcfd",
+      "bytes": 1218
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/common/-.png",
+      "before_sha256": "f122212e6b9b3ad12b1492289ede4ea61087376bd010d028f4d62079ef653fa2",
+      "after_sha256": "a9c9e130c19f41bbf7dcabf6282cf9c1145366248f0c7e988b48815667c5d653",
+      "bytes": 1134
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/common/0.png",
+      "before_sha256": "7051939d611038f74a19bf135b7522235f4d9cfd329b0c1e02249de847d445b1",
+      "after_sha256": "031294dff2ad08e821ff700c32fa2c18b83f1d23a9499864092135c5d8f16fd8",
+      "bytes": 1328
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/common/1.png",
+      "before_sha256": "fe408f740be424366e24cedcb5127fa18077aed05333a66d39b92be8cb727c05",
+      "after_sha256": "94580ca26ebd44ead84219aa20a9f2eb69d2eaba6e702a3f28d38dfa3ebfd3b8",
+      "bytes": 1190
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/common/2.png",
+      "before_sha256": "1b0578999321883e06f2f7de7fa1258eb0def2bbd0784155a711390f1f2d9cc6",
+      "after_sha256": "46655f0c12ac2dac4205098db4bbc6453512c9ec089185f28dfffabc851f7b41",
+      "bytes": 1301
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/common/3.png",
+      "before_sha256": "0a6eac4905ad4c3b0b8bbf4343da831f3d1de0cd7d7a5fe33a510dc99def57d5",
+      "after_sha256": "9ec1d7768511b58e05e66bcd65a6ba5d5fb7cdcc283cfc9ec1df418a605502b2",
+      "bytes": 1336
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/common/4.png",
+      "before_sha256": "bde7210bd96658da7ced6df8d3013439313907c9ee451c0f7d39c5983c4352ee",
+      "after_sha256": "6a3ad73e0d569f468ce51c7c7a3af6ffab7cd436875fb2efd9285acba1ab32bc",
+      "bytes": 1244
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/common/5.png",
+      "before_sha256": "c7cfd4f36895f17db00ef4bf3beaee0ac8232558b91c8bbdf4cb9798a5a9a8ab",
+      "after_sha256": "b737c644e9baeacdb897109eda2ddde0ccc4842525490cf1faac61972a1352a9",
+      "bytes": 1309
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/common/6.png",
+      "before_sha256": "add80eae90974da99494152f4abaee729f4f2c25a12e7118646856025c235e13",
+      "after_sha256": "fff51509410ee0328686324ac7dd86ea8390ca6e85eea63f0e85218b0ad1416f",
+      "bytes": 1357
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/common/7.png",
+      "before_sha256": "a80c41646c7cc8f7bdc7f3cdbe543c3fd4fe0c694a737ff904f6de27781ecc68",
+      "after_sha256": "1d84884961f273cfb791ba4e46796c6fa35c086c8f622ddf8e161b9be81a6494",
+      "bytes": 1229
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/common/8.png",
+      "before_sha256": "416e70b4cbf6169df3573a6f9ca6b9d8718b768df38e86f506a6b2c1d821bc78",
+      "after_sha256": "afdccce6e8032d2d8a95c65946b2e9af73ea289ebffb9c51fa70c88ab7351804",
+      "bytes": 1353
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/common/9.png",
+      "before_sha256": "8b4e37437ebd932296891fb20dee0a9fc33390ae612a106adf10d29b8b16c100",
+      "after_sha256": "609bde6540a7d597e0938c520efa59cc659fe9ee85063ff0546d3deced0556a1",
+      "bytes": 1355
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/common/back_disable.png",
+      "before_sha256": "3ca4884e4c1abaca8381f854576b0ec081d2af1b9d91f901b29f873e8aefa6d0",
+      "after_sha256": "948d7d7f7cc93b75fbe72a62c84d852d94d9f5942967937e60285f315074cab6",
+      "bytes": 259
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/common/back_normal.png",
+      "before_sha256": "5c84e5ee9cab9434375e68bb224369c483c1dfb5e19f5581456118755a7cf7a1",
+      "after_sha256": "1a529ad3d2dd47fdb00969b362e77d99b0023a73db2573791e1048eb84707a4b",
+      "bytes": 267
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/common/back_push.png",
+      "before_sha256": "7c4893c4933addc634702842296be4a9dd27c3eb2d63fd5dd060a5b4cf427146",
+      "after_sha256": "50b8a3e74bf4efc73f29423579be7f1cc2db743028e36f522c2764547fed1bf2",
+      "bytes": 264
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/common/check_box.png",
+      "before_sha256": "d518ce249c32ddc5991cd62c24d815bcd5a4227e493be37fff34e3bd44948dba",
+      "after_sha256": "bd786aac816119b2831ce369239dfa2d566b1089abbe1d8edf47dedd3eb20d4c",
+      "bytes": 290
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/common/check_box_push.png",
+      "before_sha256": "c5840eed6ecc72a69d8c8857a9af369d0f9bc56a7f2614f9d33905fed406e20e",
+      "after_sha256": "e3abb5ab0eb457bd57a841d0420f5a202d5b8065bd4bd25669d41eebec738af2",
+      "bytes": 650
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/common/checkbox_h.png",
+      "before_sha256": "4fe927d3ab1dc1e48eacc53d6bc50cc2435bbfceb92b53fe5b58cabb17e9dbca",
+      "after_sha256": "d2efa289c4d2ef745a1385bc19e20a77b41dcf1fe4407f7103648e92ae6a6a1c",
+      "bytes": 514
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/common/checkbox_n.png",
+      "before_sha256": "017374f27cd357f855e63377e7cce81670169b64b306afa585b2060a6152855e",
+      "after_sha256": "dab5f4db1d413e0a47c8a812c9a743c6fe9a102e50fd9220534a1194becceb18",
+      "bytes": 279
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/common/confirm_h.png",
+      "before_sha256": "1b0b3a10a09e5bdfcdf30f2c231cf2f5c82b7da9cf86f4f84e0f0e16a1bccf27",
+      "after_sha256": "d92d855ec8741bedf6b721211a54620f3c35e8e9dd39c50ba646dd4eb36a4a21",
+      "bytes": 124
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/common/confirm_n.png",
+      "before_sha256": "f2734e4c3b62575d15d33210f49b91f90a6aa88a22760b5d4870f8af2a7c8d1b",
+      "after_sha256": "bb14d66f8beacb79a74313248eaf6c59082ea3516091b944e4fba088b241f50a",
+      "bytes": 124
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/common/dialog_cancel_h.png",
+      "before_sha256": "33ab7d448948e902de7740bb8e58ffdde9e61480d1de7cfc5c3a18429ea43a0c",
+      "after_sha256": "2e6063285445474f78bb2e1f544a660b225611ce6316f2d2c026b6481d35e9ef",
+      "bytes": 147
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/common/dialog_cancel_n.png",
+      "before_sha256": "df2f3046a99c3e73130598383e829fc531d5fec7bf057dd757fec7b3cfe7600a",
+      "after_sha256": "bac83a0a3b912a37dfe0db2b763d54b59035a0ca52a81c13103f8a642388d346",
+      "bytes": 147
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/common/dialog_ok_h.png",
+      "before_sha256": "de5845c20c03032787babb184f7a943d9f032e5358d47d1f872f417c37247856",
+      "after_sha256": "33213dfe63d38265a9b8fa1ca8fd6b187bd1d03c430dbbe88b87deb99b342e17",
+      "bytes": 147
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/common/dialog_ok_n.png",
+      "before_sha256": "b9d21732e8fcebd2ff1a2c8b8ea92ee12d9bcf7bc71a9bd44c977ea0af9cfd48",
+      "after_sha256": "6324e3f995f715ed33aeba20f9bd2921a06fab4b91d0ef8946413a1a11174249",
+      "bytes": 147
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/common/off.png",
+      "before_sha256": "73cf1f04d2fa3fa392893238f29ca863b17f1765726cb65cd5916c02ab7e7d1f",
+      "after_sha256": "234ae3ce043e3712004e3a2b7fc3d5a5816633eeb9d0863cbaadd1f491a63e3d",
+      "bytes": 1587
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/common/on.png",
+      "before_sha256": "8315f95747bd204502582feeea62e5cdb4bb5957568f497174e4702846f7776c",
+      "after_sha256": "c83c0e221f1df5e8e567b2b7adc4df08133334d2a166eecfcff1805edbf44765",
+      "bytes": 1484
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/common/pageNumBack.png",
+      "before_sha256": "672a27272ed354a7614d4a443eb13c229dbfbd1db63c7bf57e732820b40d1536",
+      "after_sha256": "7344c94b4b581c2776c8084b3914db80aa53c9c406440c2f4a8baeb3cc02e5f3",
+      "bytes": 120
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/common/pop_background.png",
+      "before_sha256": "df7f03c13de2302c101e275e75494c310db85b633cd3f34f67e39002c7f40195",
+      "after_sha256": "41538a234d4882fac849e9ac5c85b0211bc384eb6fefdef319d7ad8aa579e5bd",
+      "bytes": 1508
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/common/right_bar.png",
+      "before_sha256": "4b3dbc498fe2cb5c2396b9fcc189d8ffef841e67728d927d240622e30761c0bd",
+      "after_sha256": "3b4f3781e8ae9c4f11106f58aa95aeeac09cb18de2e75df9ae75858de8ad4fb2",
+      "bytes": 243
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/common/s#.png",
+      "before_sha256": "0bae5c326adc430f80e968b9ffba4bdd1bd832d9f3a3cce7694f19e773403f44",
+      "after_sha256": "4260e95eed85f7d8c93a447572721d2c7094737462b459a23fb4b3fce0bfb5e2",
+      "bytes": 1214
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/common/s-.png",
+      "before_sha256": "11dee703fb0bd09a3fc7ad246eb6811ac06e8f79a358b2d17cd18d5135074da2",
+      "after_sha256": "2a515d28c24d2edc3fba505ee763df993df06e893f5062a60d23d08aa3903cfe",
+      "bytes": 1130
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/common/s0.png",
+      "before_sha256": "a903237c2a7239babf6194452b4b85b2ecff138ee2f1207bd76f2bed4685b796",
+      "after_sha256": "d3ba1f29d0234f3ce7e5bbb4cedf02d1579a0fb04b12225a5ad97d5b44de8d1f",
+      "bytes": 1289
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/common/s1.png",
+      "before_sha256": "a8fad2a75c415a55b450475ba986248fe7c3cc76320cb1d0c9b4c77b11a30a3b",
+      "after_sha256": "e60502303cd513b827d089a4add3abefd79d10bd14127f1b078ad944dad25f0b",
+      "bytes": 1171
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/common/s2.png",
+      "before_sha256": "c3787a1a156515572f73e5514e71b213c5da7dbb2e7e625dc7e4c3fc5e401eba",
+      "after_sha256": "1bfd3ba76b70f45a5e19a096f879a85d820f6b5c36922cf5480be2a96f847a31",
+      "bytes": 1262
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/common/s3.png",
+      "before_sha256": "1dfc086dafaeea122b2db83c2b908d474d00062a4fd555115d66c21eb6c27ea9",
+      "after_sha256": "ebfc2e810433869e9da270e9dd3c09acc94a983ad278051c0564d08150d184ae",
+      "bytes": 1293
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/common/s4.png",
+      "before_sha256": "ff522b3f3d21f76aea1eca65f132947d29249b02642f2a657925576756bca31e",
+      "after_sha256": "1815823dcb7e90b778b017a1f9e0807a83b6ce68056fb3fb91ac2966d7f61a03",
+      "bytes": 1230
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/common/s5.png",
+      "before_sha256": "bc00ad1af6d43fdd6297e9994021a2efe5ff7c5be5f9bcb3b4e78e86413e209c",
+      "after_sha256": "4b94b8d87e4466316b206281d201bb06095da546ee0f6bbaa72f3167a424a141",
+      "bytes": 1275
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/common/s6.png",
+      "before_sha256": "6b832d15a2f7e5bfec68197fa03e0b214e437f2d7d61097f6895d4e6f3599d0c",
+      "after_sha256": "b2cba210de6a57cae65f1edc7d37a31d731745e3a7d454bd66dbd09c4f584ae4",
+      "bytes": 1312
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/common/s7.png",
+      "before_sha256": "89eace7542f5770a9fe82cf052cbfb1640293122b7fbf6b66838157d2ef1fdef",
+      "after_sha256": "96e778df5fd9cf1b109c7fa28cb2a136b8390ecfc20fe50716c20f3e26296d74",
+      "bytes": 1221
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/common/s8.png",
+      "before_sha256": "418b78918f88dff747d555774f7ec8a5b0869ccdbfbdb22eddf8e26be0f1cbc5",
+      "after_sha256": "cd6b83885abc472e6e6dd74451f4672755df5d43cff407b5aa85d5ea5d2101d6",
+      "bytes": 1304
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/common/s9.png",
+      "before_sha256": "1237dae5139474b766e29e0425f5d236c685f5dbbf5bf77a725b31ecd623f1eb",
+      "after_sha256": "1451efb85112f3c0404ad93410fc7fd916fdfa6ca58879bace6a3820d4f6bb41",
+      "bytes": 1311
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/jarvis_gate_tile.png",
+      "before_sha256": null,
+      "after_sha256": "71ddccf1404716d99f85842b1fa69409c881165f66c43c32253c400caf9e79a1",
+      "bytes": 579
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/loading.png",
+      "before_sha256": "bd9409716670c84effa6ec34573ea82baa207dc4153cd5d2783f6064bb5a796d",
+      "after_sha256": "16c49106669767ac01c1533f7669cfefb820dde4e5a98454ac5b379fec381dce",
+      "bytes": 5624
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/mainback_ground.png",
+      "before_sha256": "a4932d07f51930e973e859352f6968b7a41fe47c3fb0d4cc375dd18038b00c8e",
+      "after_sha256": "06059da13cb45420a5306486035567ea87446db0ca21be6b03712e2f265e1473",
+      "bytes": 9455
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/mainmenu/0.png",
+      "before_sha256": "0ace8820d20a61322a559375354d08cbe297536c083319ed34ecc94a40b638dc",
+      "after_sha256": "5cfd33f72ccdb81cccd0f031cbed3a1d33fbf36b26abddd67d2a2a4a65cd7e86",
+      "bytes": 1417
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/mainmenu/1.png",
+      "before_sha256": "12b1513423553e652856e9a3b89029b9e808273a5847f84bd902302997a860fc",
+      "after_sha256": "3422c70100d22273692be712777550cf031df538c9d3d993b9f5d59bcd08d4db",
+      "bytes": 1219
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/mainmenu/2.png",
+      "before_sha256": "bcb781eedd4adebcb7ba7ceefc1a06597658052893326f3021b20144097980c9",
+      "after_sha256": "aa04ad0cf406bf54a3013f5af1bf5fbb84a8cca8596724e498526dedcae6097a",
+      "bytes": 1450
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/mainmenu/3.png",
+      "before_sha256": "2e4cc5fdacc64185b90afd5951be4bb21eaea8d56c3b8e89c7a786108e60fef6",
+      "after_sha256": "6b0123f5d97fc7c5725ec83f81e9370f4221e85f1b328e6bf148eb7810d855ec",
+      "bytes": 1454
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/mainmenu/4.png",
+      "before_sha256": "c73365fb9f72defc84a8253b9be8a7f17d0469d4d0494c945647f6dad2775b69",
+      "after_sha256": "28af51f3498a414040596c8f24dd6603cadb4fa75e96134fd79a2e6df91eb82a",
+      "bytes": 1370
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/mainmenu/5.png",
+      "before_sha256": "1e5329562cd13a420ec239e79fbb5de01c39667457e42791402809d04fc99e4c",
+      "after_sha256": "d8bdd3998bf2495fafdcc2f4b7ef252198e0c4059b6a162a8a08a8a72ef2f0ee",
+      "bytes": 1507
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/mainmenu/6.png",
+      "before_sha256": "0edf1a64ca9d7550577725f5fee9df35a7f26f72b153e40350d88e0d68e17f61",
+      "after_sha256": "36c1c014671ea6da54b02ac35384fe77acdf41fa8fff5793f5dbf18f54620be9",
+      "bytes": 1557
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/mainmenu/7.png",
+      "before_sha256": "af916ca3adec332ae7e84b60514411205bbe23105343d5fcd4daa81be4ea4e5a",
+      "after_sha256": "b9d1721dccbbe675620e70d2b005248a3535c87ad36c7323c90cfd8e71780b08",
+      "bytes": 1339
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/mainmenu/8.png",
+      "before_sha256": "699f3f03c56476e8d0e7cb87bf6e33245a7b606229c30c9cd7a9b34974f6c92f",
+      "after_sha256": "188fe3f05041404f4a0b7a9cbf48eba1b6c2151e2aefd449e12ad05870552dec",
+      "bytes": 1575
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/mainmenu/9.png",
+      "before_sha256": "808bdd7c02f5d692b269e911c7da1c4b043d69d9eba308636aac5630e560918c",
+      "after_sha256": "5546a13c4d71c72fdc81239a3fc0aa8dccba660e69b9d00c1afd00e695945880",
+      "bytes": 1562
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/mainmenu/athome.png",
+      "before_sha256": "5534fd180f39409c4e684d6c3ae98858c45bed82235453e5acb1fa7701687f05",
+      "after_sha256": "aec3216960524118887e3d84679d925173e5d841ad1885e3216c3fe65a8e7a3d",
+      "bytes": 6874
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/mainmenu/calllift.png",
+      "before_sha256": "6d733ee75f17b674de91bc9179cb2d8d98f8600de1e68690a75505dc01de1d8a",
+      "after_sha256": "7c354681ca4fa3dbd54599865693d9db8d787c036bf4b9103c654b5fb0514a6a",
+      "bytes": 755
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/mainmenu/calllift_select.png",
+      "before_sha256": "1f8cbf6e8ab26c2e668e029363f9e2cd057ad35222c631270a46767e3625905d",
+      "after_sha256": "915e43be086307171d4d47a3dda7470cca9c11e254024475661495170750312d",
+      "bytes": 759
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/mainmenu/cf_h.png",
+      "before_sha256": "bb9153af8744316b03e4412962650f9a8ccd3c1107c0ffa77b2aeb02c5596119",
+      "after_sha256": "55aefb9bd35771dd4f963974ca3a50ce5c4160ae2e7cf7b8e8aad4d670b2a672",
+      "bytes": 912
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/mainmenu/cf_n.png",
+      "before_sha256": "96c83cad6397b18010940e4f00b50f461e515db84a054b312c7ef17cd4f717bf",
+      "after_sha256": "7936824cef91a64ee8d0f0719c21788a2e9ae7e42458974283eebb7bd6f2542c",
+      "bytes": 909
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/mainmenu/colon.png",
+      "before_sha256": "0237cff02cc5604314b2ebd579f9e8720c55f7dbc47e62558090aef17ee3b0f5",
+      "after_sha256": "e60d509fd7368bbd43a5e58486eb169d39ecc348c167e83e29bb28ffd4453da4",
+      "bytes": 1214
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/mainmenu/custom.png",
+      "before_sha256": "18d0359bf69bba8d8ebe366d9d2bef907f747d52b5993c4a9487f5504c643fec",
+      "after_sha256": "9f02ec44c8a0d26d8f127c63e2aad6bf5d2c7b79f7944a4539a232ccc245ff19",
+      "bytes": 6140
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/mainmenu/custom_h.png",
+      "before_sha256": "e1a2a6143976e2ecfd8491056a452770201575486aeafb84e9dff449b6d7ae27",
+      "after_sha256": "42a84153a10cee91f617162d140217ce5a43fd1e69731d247b703939a928be47",
+      "bytes": 263
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/mainmenu/custom_n.png",
+      "before_sha256": "8d4b047eaa3188209f5a0c5ffbc9c8802a02bffe111fb05cd9f76a1a67c5152c",
+      "after_sha256": "b46d2751ba29b9bb37f900030170f2a50da8f56453235ac4fe9e6a15ada3fbdd",
+      "bytes": 263
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/mainmenu/in_h.png",
+      "before_sha256": "b9205157501b2157ee69a0ba2e4db4e08eabe71615d101d2eaf44c558632ddb4",
+      "after_sha256": "7d067bf832daf3c33231eb5e5fd384f4a6921887ac87a4b30e38cb5cea819f27",
+      "bytes": 614
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/mainmenu/in_n.png",
+      "before_sha256": "876a01b5e5a903eeba1c3482ea691f233af49a8c015fef4427517434b0fb93a0",
+      "after_sha256": "aa4bceb83481f6d21e7374c4a3c16f09c93872d65f5e181efe802d1685a6fd40",
+      "bytes": 614
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/mainmenu/mainRightback.png",
+      "before_sha256": "5053bc8239c7a9ea8bde6280632013b908553bd700a0a2123079a70056891849",
+      "after_sha256": "fd622eb0f7a4519d267f10afcd279c7f7cbce6238027dec4366fdf0e074f6d53",
+      "bytes": 2141
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/mainmenu/mainRightback1.png",
+      "before_sha256": "f1862e2907e4f162c2e4e8bc3cdeaf8c1094636b6b2e7974f55ace17bca299c9",
+      "after_sha256": "fd622eb0f7a4519d267f10afcd279c7f7cbce6238027dec4366fdf0e074f6d53",
+      "bytes": 2141
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/mainmenu/message.png",
+      "before_sha256": "f64abee7d42506724d4cc1d2ada43e748f3ee171f582de619e07577387647365",
+      "after_sha256": "a2e134d32ac60b47912f90f736870ef7d2b4c325f4edb800b27bdc375d57cb88",
+      "bytes": 842
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/mainmenu/message_select.png",
+      "before_sha256": "8ffbdc82b0aa5f319e5d579b92ebca5d335817216e23f53d2ab474893832616c",
+      "after_sha256": "8a9febe48de2507ba22651b1de096062fdc82f0a81c2e996d280ba513e3820fb",
+      "bytes": 826
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/mainmenu/monitor.png",
+      "before_sha256": "5ba51c5bc523b97b5c51bd0caa45d1441529b3a81617607346dc467466db7dc5",
+      "after_sha256": "5409b7cf16eca95bdbf0d775d281b7c202687f862a589d5f14feff34b1fd19bb",
+      "bytes": 514
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/mainmenu/monitor_select.png",
+      "before_sha256": "2558048dc9329d9462cba040f8ea5566875d9d58767fea6b6653d46bed2fc9bb",
+      "after_sha256": "51694e8fae6fef248de1bdd74941f2e2e43ad3833111660fe1d25b7ffe23de59",
+      "bytes": 514
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/mainmenu/normal.png",
+      "before_sha256": "f9694088c88324f193e6ed5f418adeb8fe171ffe06413110d1841648cca4f515",
+      "after_sha256": "9f02ec44c8a0d26d8f127c63e2aad6bf5d2c7b79f7944a4539a232ccc245ff19",
+      "bytes": 6140
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/mainmenu/out_h.png",
+      "before_sha256": "5e841e9661019cff32943f06947945660913d6c68216700bce3612dd59c24e06",
+      "after_sha256": "f866059b57d9808312a2fb59a0affaffd56857634fd9f1233cb7e8f4f3c95f9e",
+      "bytes": 811
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/mainmenu/out_n.png",
+      "before_sha256": "56b4f7d5b7610dccc127e74026844f979b70c32eb05f1bde43a776db08bd2995",
+      "after_sha256": "f59b14d410afe1753c778849b9e09baa0d5c86b98208e9506867a5911efb6f13",
+      "bytes": 811
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/mainmenu/sleep.png",
+      "before_sha256": "579b159ccce5937c0401f0cda0eecef7e5e26edbf5e9682fc1b0bec345bb4cb0",
+      "after_sha256": "cfe87bb244f039a8884463531b7d862c5f13f57f9f3e8dea253515aaace43f06",
+      "bytes": 6858
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/mainmenu/sleep_h.png",
+      "before_sha256": "938410967c23c4d308e597e547e9dbd29504ad8c814ca9d4e01c1220c0b3ca8e",
+      "after_sha256": "505a46ebe21607687bda33a358a7ed31a08eea6aaff2ff05587eb023a45950b6",
+      "bytes": 1049
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/mainmenu/sleep_n.png",
+      "before_sha256": "414cc9facaeb504e87d0f67f9b97e784ff7d8dd53e70fb32ec3255c9ec6add8a",
+      "after_sha256": "4fe43de357bf18d08586a092c8de17be6eddde67978112b6b3ad65670383f064",
+      "bytes": 1049
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/mainmenu/sos.png",
+      "before_sha256": "e9d7a39a15dd2b4b8304fb269afc474c07329823c0f17c86adb066aa345351ee",
+      "after_sha256": "940d8863eb9187dcefd071d19303cd53d47ab8391501c9f1cdc11507cb9cd920",
+      "bytes": 764
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/mainmenu/sos_select.png",
+      "before_sha256": "3a77669de5486ef6cf4664ecac2bb89619ac8367f91425eb6514888983a20d87",
+      "after_sha256": "2decd63af24a0cd47f9aad631b3c0acf221e9fc3a1cc7036401a5d4f770c249b",
+      "bytes": 759
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/mainmenu/stayout.png",
+      "before_sha256": "78ee81cf7221baa41be3bd1fffa0d4275af3fb7f137d4b68bf9ca915529854d4",
+      "after_sha256": "c67813f7b521e3dd1aa7963552970b95cd44b44e2572040dbf32f86c279d405d",
+      "bytes": 6918
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/mainmenu/talk_back.png",
+      "before_sha256": "433df9e8b5a71dfbce5366d0f4cd8b0bd6e376855e664d9ea6c43fcad7496d19",
+      "after_sha256": "7b6f251794036b82a56b647792d255b48e442ea7e879178ea83cc6cf36286b9f",
+      "bytes": 1321
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/mainmenu/talk_back_select.png",
+      "before_sha256": "c6b8440393f571bff641df2b2a927356052cd509d00f4a2d290aeafe3946cb4f",
+      "after_sha256": "0d4784202cb9938c7570686c31c7b7aa812c47804f63af25287c72f4fa258901",
+      "bytes": 1310
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/mainmenu/userset.png",
+      "before_sha256": "619a4edee1e81d72aa4be688fe45fc6d955fab9380bcf44b492ee50ceaf06dfe",
+      "after_sha256": "35529d9bfe220815b75432cb7a8ab13b13146224dde63bbecc0659e07826e086",
+      "bytes": 1482
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/mainmenu/userset_select.png",
+      "before_sha256": "bf2c6f2f6173eeeb2950cdeff8ec23b4bc4f2e02bc0422d58931ce09954878dd",
+      "after_sha256": "7bf604813cbd6b7713aa266bb8ea281ab5ad36cf6a65353a4429704cd89a7119",
+      "bytes": 1452
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/monitor/IPC_h.png",
+      "before_sha256": "269364d3eb27fe1ceb9b3569e5d3c547e7062f2b9edab18876f24ba5d06e0d2b",
+      "after_sha256": "0c8dc9883343723f0abccdaa4f3dd592c47eadfc6f73083a03c3b35f82409bb5",
+      "bytes": 419
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/monitor/IPC_n.png",
+      "before_sha256": "6e9a8bfa49364469b61e1fbfdea5ddbbcaa6cf390356f9f8fef0fe02b514780b",
+      "after_sha256": "29f16cbd3ebfbfffca2b5a247a7dd22b298a3d1c0a52279642375beff930bb51",
+      "bytes": 419
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/monitor/VTO_h.png",
+      "before_sha256": "ee4f83d5ca1c06311653c83d8011ac06b0268ae005347d4cb6d158937e4e6af3",
+      "after_sha256": "1303364bbc566a86e99c2541153ba033de9d43d6079d76d486efda20bdfec074",
+      "bytes": 264
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/monitor/VTO_n.png",
+      "before_sha256": "74c1320345ba2815f0ace5e4d4535ff21555fbbfe732377c185f4c807803b22e",
+      "after_sha256": "0c45421f1364f49ebbdc144a9268b93e767e20a90af43c623eebc433498dd277",
+      "bytes": 264
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/monitor/collect_h.png",
+      "before_sha256": "c34d472623393318a6dd251158260f93da64ae4da4dbe2e2a94f839e14064b5e",
+      "after_sha256": "f58859311309a8d0dd686ca26b2fc72468671932e55c143afa45cfee333c2355",
+      "bytes": 609
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/monitor/collect_n.png",
+      "before_sha256": "864b02ea5f53155897ce7487d4bcef35864da8bf3ff4390ab09c2e535b18c484",
+      "after_sha256": "2d0321d70cf531832271492a5eab18696fff6547e68b8b385cfa89311bc9b2d6",
+      "bytes": 609
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/monitor/ipc_edit_d.png",
+      "before_sha256": "b84ab3b9ee81ce0bb9019f24c75ffb5110c1c7cf56891cb4623e88c0452b732b",
+      "after_sha256": "a40909e3c3152334265226790783589167ac3b20d771ba5af5df40d3385affcc",
+      "bytes": 311
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/monitor/ipc_edit_h.png",
+      "before_sha256": "0dfd517e57b80882898ee7c15baea78f2144b5a4bf56b06de334efec363bcf11",
+      "after_sha256": "2ece50ead2c94d19aaa3079dd18070bad8f33cea942e6a59b84ff8b257d722ee",
+      "bytes": 306
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/monitor/ipc_edit_n.png",
+      "before_sha256": "2cbe9fac5dc77cf4d05c65fac4fb2004e37458097913c30094ac2c68315ca0b6",
+      "after_sha256": "2d19758569ff0236a3a04b64aa704cde00e60dfb03cb9c1b02161d91ac4ed37f",
+      "bytes": 306
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/monitor/monitor_vto_edit.png",
+      "before_sha256": "b5b4293cf5d27241bed964a12982e0ee142252061d7b70aa33369333cd654336",
+      "after_sha256": "6022145e58be306da50c5d96624365936c1f9d0d807444408ee01c8783abbd2f",
+      "bytes": 123
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/monitor/record_d.png",
+      "before_sha256": "b686448860e3c53e2350afe29315ec7db5bfd64de350d93c44e9be98b5434df6",
+      "after_sha256": "c06605f97531828c2c3de11f95b8eddbe996c8f208c7c5d8bac630564aeff3fc",
+      "bytes": 693
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/monitor/record_h.png",
+      "before_sha256": "379f0924b58546d1a023b5c29c77601bfc38a4edb9a6b3a8e63a07b46e48481a",
+      "after_sha256": "23c35eeddf525422006961fcc2a4a5cccadf68cc06b83acb6810396c4ef1d49a",
+      "bytes": 732
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/monitor/record_n.png",
+      "before_sha256": "3d6e4277198bc6e4074b8828a78990dfd5623065b6de21fb51e57e898192f09d",
+      "after_sha256": "9356a5f3dead8425cc82502f0df6328b2b34e8379ecfcab4422e38e20b66ff57",
+      "bytes": 748
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/monitor/shout_d.png",
+      "before_sha256": "85a80fc34e74fa1437530469187d24dc8e97a2af4d43d7fe751fda0ea5e56aeb",
+      "after_sha256": "9caa4844f5d4cc8e4ec73c622590cc5b74019348618c5c96ede44c1cfd120e13",
+      "bytes": 934
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/monitor/shout_h.png",
+      "before_sha256": "7c1ba3b1c06701bc4eb3c62255707b9e537a22228298b7e19b3f938a97708e12",
+      "after_sha256": "53262946f753e972b99e83af2b644ffba0b7b1165ea744d500159fd949a531f5",
+      "bytes": 986
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/monitor/shout_n.png",
+      "before_sha256": "00835aecae2d5ca4f0d2936c6099d9e8b016b137bd95ce3f4280ea863d9ab6cf",
+      "after_sha256": "c8d666f0fe24b48dcde411df82fe736c60353470b59915a99a5b67fe60e7e0f9",
+      "bytes": 993
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/monitor/shout_stop_d.png",
+      "before_sha256": "8edeeddd17285579207ab6cbe53013c1b40fac5f340005a3057b4b180df6ba02",
+      "after_sha256": "0d72f106702d0362bbf4a66d9674cb4361a6aeff6d9816a6475b667f895be990",
+      "bytes": 594
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/monitor/shout_stop_h.png",
+      "before_sha256": "fa0f502af583cd6b1e923a06a7ab03c2c3a698b891fff7ee0ec5ac45665c42ea",
+      "after_sha256": "64fbf2ddcbe8edeb0916dcf56fe025da63589ae090e51caae393bc2c3daa85c0",
+      "bytes": 617
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/monitor/shout_stop_n.png",
+      "before_sha256": "400e0f8cf39706f647db117dbd0d68caf992365ec848abce9df874738616cb2b",
+      "after_sha256": "abc53f7a58646f5cec7905390ae5ac1a6f810e1fe943ae81f23811d055f02fd3",
+      "bytes": 625
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/monitor/snap_d.png",
+      "before_sha256": "f68d74928e4cc23ae86bd238064adee299f351415f6abd2241c05d6bb493d3c7",
+      "after_sha256": "9d4f0689c9475b8089db7e51f1a919301cf7d96b5ffdd2ca6d8791fcd8c2302b",
+      "bytes": 494
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/monitor/snap_h.png",
+      "before_sha256": "c7d4932de9738e6c160a29ac6af2c68401744d0ec7c8c26e81a52391ec9f1ff4",
+      "after_sha256": "07d253cbae5f0894c4779b0ffd6b7dcf7372ea03e9fe981a5ddb450e6874e18d",
+      "bytes": 513
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/monitor/snap_n.png",
+      "before_sha256": "f93f7a5b065db6587461653b6ce6111f1a1ab4c2bf23693481d7dc4536e913fa",
+      "after_sha256": "158c4dbac108ab8b9a6e01f2821a91c09c598d652fb6ac91417a6ce1569654ce",
+      "bytes": 513
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/monitor/unlock.png",
+      "before_sha256": "1e0503f46b0230c444b6c49da73733025f7ff69cb326f24a891a470c403676ba",
+      "after_sha256": "f3d9d982e80df6b3c8b2353558faf03bbd96d8a3880e0b292ebe1a38cda67f43",
+      "bytes": 577
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/monitor/unlock2.png",
+      "before_sha256": "724cecd1c83b31b8145c157a0c33e4f85beec0290b2c46338419ea95cca628ca",
+      "after_sha256": "44d52ee6860acbdb3153c8d14842141479142aca44eedb6f863f8b5c1fe66ff8",
+      "bytes": 223
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/monitor/unlock2_disable.png",
+      "before_sha256": "9846e21e80c087217f66ed49b300e923dd2fc82230abb5881e9ab3aae9269192",
+      "after_sha256": "ca3c7a3f6a87066ef3c9c90ff9f8bfecb2e7f13811b3bf40ba0085007a6471c9",
+      "bytes": 223
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/monitor/unlock2_push.png",
+      "before_sha256": "5731d16530dcdd037458a4aa7bc457f3e334c4b45cd8135fb2fe955e16652feb",
+      "after_sha256": "37ed164e5feaa09572438799d8dcfc86fc77ed259c72cbcb5e807d69c761a5f8",
+      "bytes": 223
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/monitor/unlock_disable.png",
+      "before_sha256": "c207de651ec8b029bde87a76cfdff8f8424127cac4ab4e8267fb6fb69a5abc19",
+      "after_sha256": "e7f200c2eb949c84ca951d9a7dadf94fff689eabd8e786f916553a21c6e5d873",
+      "bytes": 555
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/monitor/unlock_push.png",
+      "before_sha256": "1db592efdc5f0d32f924b916b21c6593462acc7e7eb5b25f355f46018a188af7",
+      "after_sha256": "e785fe50db26c327cc76221e35efb1b1beea6eb383af8395ef7b0974066ffdbd",
+      "bytes": 577
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/monitor/usercollect_h.png",
+      "before_sha256": "f015542606275ade890f1bff6e63421b096dc23d629bf572f8fa64a9c1832bc3",
+      "after_sha256": "520615f1be030bc6325fbacf696489467ced1289229c644545c300c2af39f8a7",
+      "bytes": 504
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/monitor/usercollect_n.png",
+      "before_sha256": "6571c77290c80ae22e358a7c8ab153464028bfcd695442a515f67eaad72f06ff",
+      "after_sha256": "21d48f6f99b1850a5f9c8d25db003a5697895536be7d828c3f066ae1042cb521",
+      "bytes": 588
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/monitor/video_show.png",
+      "before_sha256": "316f9ecc32d3a8f6986f2d756591b87d4cd8820f1d26151b91c7cade12ce122f",
+      "after_sha256": "8f32bc79c6ce4f83203a1d302ca63475991385c00834864fbde8adbdee102d95",
+      "bytes": 768
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/playback/back_disable.png",
+      "before_sha256": "11314c5ca97e56814d762f0d21d856803dbcf67d4b72c5f4bb53cf6349db4d2b",
+      "after_sha256": "948d7d7f7cc93b75fbe72a62c84d852d94d9f5942967937e60285f315074cab6",
+      "bytes": 259
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/playback/back_normal.png",
+      "before_sha256": "5cf873022649a855c2fe19b7e414df243090c345df00e8616ce18427673c7723",
+      "after_sha256": "1a529ad3d2dd47fdb00969b362e77d99b0023a73db2573791e1048eb84707a4b",
+      "bytes": 267
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/playback/back_push.png",
+      "before_sha256": "9cf915ec5da92c6e54094839b98783811ee6e51051486f8e4e5d9678f592b65c",
+      "after_sha256": "50b8a3e74bf4efc73f29423579be7f1cc2db743028e36f522c2764547fed1bf2",
+      "bytes": 264
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/playback/btnpause_d.png",
+      "before_sha256": "64f096c515bc41fee1d6c23a66508f62ae4ec555366942549e9d5f8dc4b0eb67",
+      "after_sha256": "54ddb9089f9c3f42c818032441ba8508392bafd8c1ea7f2591e9ebdb4246b4a0",
+      "bytes": 174
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/playback/btnpause_h.png",
+      "before_sha256": "4b7ed22563b906d8fdd5aab08daf0ac2f91ad99f4deb00e18f6e676f2ad210fd",
+      "after_sha256": "dd57b502328bef6ac9bedb9773f5828a61f96ef2cd92dfde74cc79652d6cba4e",
+      "bytes": 174
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/playback/btnpause_n.png",
+      "before_sha256": "faf640586b890e62b828ddae1d1d36389024d7514be89e7379a34f3c4e03dee9",
+      "after_sha256": "0c91855185f82e0bfb350c2947836ce59d6bb3ee604af2cbf20d5a62daf2c893",
+      "bytes": 174
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/playback/btnplay_d.png",
+      "before_sha256": "cf9e523089ce42c78577b9027bd80ee70865939987e7f3ffe27c80bec574a29f",
+      "after_sha256": "983aa1af7a38f8581d392e1db656548a0d8a997dcdf26953d92940dfef91945c",
+      "bytes": 293
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/playback/btnplay_h.png",
+      "before_sha256": "dcf0902bf022562f94e797cf0c1794f174651607de5489c481e298bb48a408a6",
+      "after_sha256": "7b3fd62fb595d4a20ab85b21d1e4a9d3b0467e6d045d54f34f97137423d73bc0",
+      "bytes": 289
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/playback/btnplay_n.png",
+      "before_sha256": "899e8182b4af591afde20e70f4d95153684f948f22b48394a1ea0468bf27bd86",
+      "after_sha256": "7f45ea331d04bcd1bd43972b9bed070a8a8984e7d554e90e9437ed7088717960",
+      "bytes": 293
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/playback/btnquick_d.png",
+      "before_sha256": "ac8e4e78aeea012157b8fc46da731d7c05f62768d0f3f9c54b66d243541b2575",
+      "after_sha256": "370baa5e3bf81f97b5d83266a57a1f08668068f7507cf0c2a1e652aff8ca66cd",
+      "bytes": 533
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/playback/btnquick_h.png",
+      "before_sha256": "a1bc218dcd2085c01311f20278425e14589c87cc7c42ae41a04b44b97703ad32",
+      "after_sha256": "8adeda96be07be40f18d021f9bc49eef45f8640b881f081fa4e80c7910aa4ef7",
+      "bytes": 560
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/playback/btnquick_n.png",
+      "before_sha256": "93530c21e93b3a2852fb5cd42397451c616749f5138feaab5442104787905d7a",
+      "after_sha256": "a9a23999c6d773c83c6c26984b2295771c47cb8a36007219c64f9df233a57cdd",
+      "bytes": 561
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/playback/btnslow_d.png",
+      "before_sha256": "f43c086cb0813d62081a0ede8c1a70ffc068bb17fe1b1260c9ba78f6d3e10b34",
+      "after_sha256": "27790a83ea35b361cf9b2d1b660c76ef9fb41854b78a3ff6943f96881f7cee83",
+      "bytes": 529
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/playback/btnslow_h.png",
+      "before_sha256": "c746eb82431bc0c7c01a545239aeb076acbcc511f5dbc32f2c388f691d4b806c",
+      "after_sha256": "219e59faa57f78ee10dc54ed01d21becd0a67059d4a06a3f914f52e4534d7cba",
+      "bytes": 552
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/playback/btnslow_n.png",
+      "before_sha256": "debf7142a6ea0fc3f3f287b4d8601907e572d76e7b0d6f6fee9d1d1808b54863",
+      "after_sha256": "22a48847d0ec61945d78eb59242a71216eb729589ebbff71561aa12791809582",
+      "bytes": 551
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/playback/btnstop_d.png",
+      "before_sha256": "7236fcf9560401c9dca9c5432c68c05a1631e3d4bcb111dcff131b9270c44c82",
+      "after_sha256": "dbfd88d4cf2f4a6554622465bd1079cdd4ea1d66b21ac4a41142ce9a4b6c0b0c",
+      "bytes": 202
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/playback/btnstop_h.png",
+      "before_sha256": "c6df62e70668bacb94e78c2a1abf385dc2058dab7732c987ff4a35f0268a5b01",
+      "after_sha256": "e5cb035f67f70e50276504801cc32b7aafd0b708c71a3c04fdc47cb5556616b1",
+      "bytes": 207
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/playback/btnstop_n.png",
+      "before_sha256": "cbcd917db8bff299980d759e0661838468283913d7949f0003d94d087be36ea7",
+      "after_sha256": "56234fcd1eb82fc51256ecc9904f5e5bc452761975f13dff6b93ef32f8f989ba",
+      "bytes": 207
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/playback/next.png",
+      "before_sha256": "bb3274aa02209330d5c6cf3e45e0da88b5d25ccc86241cd8dc1b068217b74bd2",
+      "after_sha256": "d64472b7e3a228af88127ee17c402eb0889bc71a41898c1169da96968c9ffba2",
+      "bytes": 380
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/playback/next_disable.png",
+      "before_sha256": "dde92eb8b393a5b870d2da6fc6f5b865ba0b73a100c72f90a7e916c640c73232",
+      "after_sha256": "35920cbab33afb9e59c84cebf320ac66f5a146a9037c57e2cdef328dd10d16e3",
+      "bytes": 370
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/playback/next_push.png",
+      "before_sha256": "c97fb743c50c7832cb5e0e8ea82cf2428a7b1df19f0b68dd1e366936963d32b5",
+      "after_sha256": "f49698c60b9c08f484d7193e9d1431c2c493b38929b7ec316355b3c3d4fd3621",
+      "bytes": 380
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/playback/previous.png",
+      "before_sha256": "c48f2bf2cc2173a17d0308ae2af3439278746c7194ddc056b3f3c71a65025b3a",
+      "after_sha256": "c2baa98dedbe21f326428f66eef2cb1d436914e30e40da280e531c0a4bb83f0d",
+      "bytes": 378
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/playback/previous_disable.png",
+      "before_sha256": "062d07eb9f6c7a0a075c1af082f89c0ef3f5523b091bd87db8fef1bd55291c3f",
+      "after_sha256": "444db77f764064a022c92dbfafdcaef9eadf4b22f541e82e63fb782ecd6345e3",
+      "bytes": 370
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/playback/previous_push.png",
+      "before_sha256": "ea7940693178eaf26e44db9a32c2ae50dcf7c26eddcd7508b3e5e73c19fda727",
+      "after_sha256": "6fd7c1cc70f806efd8ebed5f56fcac0a74d286aa8aa40f26f8b459c05322910c",
+      "bytes": 378
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/queryInfo/add_disable.png",
+      "before_sha256": "750bd93073ddeba467f52b75529138497d8b82baaa046d0e54ad630aac563733",
+      "after_sha256": "e45d9d5a348e1e937743096f4ac59c5826c4d4a7b2273f963452729dd19812fc",
+      "bytes": 167
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/queryInfo/add_hover.png",
+      "before_sha256": "99d01da6c232afee98e16c7d8d3f6508b52f3f4c203b3d590006f6a9573890e4",
+      "after_sha256": "3732c32792876a9f56b638741d966ffc7711dedd7fbdaa6cb300a02a88d366e5",
+      "bytes": 123
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/queryInfo/add_normal.png",
+      "before_sha256": "3f553ea20528b7f44fa42581d3c4861a942bc333216d28052ce0e465f95aa0f8",
+      "after_sha256": "ca8620935bae4a7ea48135239e517807f7a619cec98ca6bfe7776cd32f7a924f",
+      "bytes": 123
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/queryInfo/alarm.png",
+      "before_sha256": "225c8354b8146e5783fc6de737c5a9f9ea511d9f197e314294edc1c73f1faee9",
+      "after_sha256": "dd68dfb38711e03e5c736ad58b88fc2878f770b77b0ea960cf219c9c042bb33d",
+      "bytes": 570
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/queryInfo/alarm_disable.png",
+      "before_sha256": "f43e77f2e1ba795e7af5e9b9859ba2f9033e584a5c04cab72223e70f68981da3",
+      "after_sha256": "b345e9771e816b7c3e46f317519044201181f56d104ac5723ef7d9bba226d112",
+      "bytes": 570
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/queryInfo/all.png",
+      "before_sha256": "f79107cf432daf1cd125747d1e10f0fc2c178abf07d51d37e981ea6d55099c10",
+      "after_sha256": "3bcb95e9e6a0e0263b782e4f9e68d6ccd084c36d70edca7b8b427f5e9ddf9c60",
+      "bytes": 127
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/queryInfo/all_push.png",
+      "before_sha256": "83026030da8eb3d69508cd6b551b8d6981fdcb3e5bb861acd378e5f7a2ad0023",
+      "after_sha256": "898872d51eacaffa40bc499b42d41c0adfc38840d5c2722f70f0d6819eeb2802",
+      "bytes": 127
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/queryInfo/broadcast_select.png",
+      "before_sha256": "d4f19b1a152050fed8d70f579a27881826fd2a2f8da0590b3c2cfbaa93a075bd",
+      "after_sha256": "8b5b6f5fa662adb42f3d89ceb9a07523a2ff71ecd90d3f212dc65fe86a99f2eb",
+      "bytes": 314
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/queryInfo/camaral_h.png",
+      "before_sha256": "0fa261475e1d28fab7087b6df6aeb598fd814a840b0a119699cff07933691b15",
+      "after_sha256": "356f9b51f733fe94cd8404206aec8bc7f0d9bf5e0f48db0cf95bac0c80ffca88",
+      "bytes": 625
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/queryInfo/camaral_n.png",
+      "before_sha256": "2fb37ceb3ca0cda12bd5b071d294595f644fc410bf7ff2c923ce705383c49cfe",
+      "after_sha256": "95516b6ff8397063d99fad814d9882196ee3dce15ed24578222a73daa254732f",
+      "bytes": 636
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/queryInfo/del_hover.png",
+      "before_sha256": "6578538a49135b211c0fdd688c8a2d3e5ac9868ea6943c6b6c7a55ad606b2bb5",
+      "after_sha256": "3732c32792876a9f56b638741d966ffc7711dedd7fbdaa6cb300a02a88d366e5",
+      "bytes": 123
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/queryInfo/del_normal.png",
+      "before_sha256": "9ce56bb090cb6ff08cea0b0087efe48b1e4ffe83c22bc26d2db082e47ba968ac",
+      "after_sha256": "ca8620935bae4a7ea48135239e517807f7a619cec98ca6bfe7776cd32f7a924f",
+      "bytes": 123
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/queryInfo/empty_hover.png",
+      "before_sha256": "3fbbaa5261d191e53fd58825d0d778695de7ddf81c641c5e2d43ee90bf10a358",
+      "after_sha256": "3732c32792876a9f56b638741d966ffc7711dedd7fbdaa6cb300a02a88d366e5",
+      "bytes": 123
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/queryInfo/empty_normal.png",
+      "before_sha256": "2e8d562726d27458313df3ba133304a21ecda0990849b96ec54e3b2c0f7a1cbc",
+      "after_sha256": "ca8620935bae4a7ea48135239e517807f7a619cec98ca6bfe7776cd32f7a924f",
+      "bytes": 123
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/queryInfo/guest_message_h.png",
+      "before_sha256": "89c1c7cf60e957d026f7aeccacda1d816c93c1059eaa10d5053c9acbef3e4a9e",
+      "after_sha256": "1b8a43955435a626fd15a24721d5c9fd793da03a5307318931a77d6505dd22c9",
+      "bytes": 415
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/queryInfo/guest_message_n.png",
+      "before_sha256": "ba99d3c3d158813908fbb2d8776ea316a6ab9dbd7d7a969504cd85d805e735c3",
+      "after_sha256": "29f16cbd3ebfbfffca2b5a247a7dd22b298a3d1c0a52279642375beff930bb51",
+      "bytes": 419
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/queryInfo/infoLeft_h.png",
+      "before_sha256": "5f1287d2426ce4e0d6a3275a0eafea65ac5aa91cbdc4279d9057c1fcaa580c8d",
+      "after_sha256": "cdefc81a9bcb8f726bab880c1d6e4c4218902141e3df96e53e15283e8f57d51b",
+      "bytes": 199
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/queryInfo/infoLeft_n.png",
+      "before_sha256": "8e2dd267989362ddea3d91892f587792e0886fbac4a7c86bdb49f1261a13eabb",
+      "after_sha256": "03295aaad1b3fdeb477a919313d039eb588371c3caf777d236cae67af05fd364",
+      "bytes": 199
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/queryInfo/infoRight_h.png",
+      "before_sha256": "7afa679aaa0c8557264ffc1847e40f9ef4ef952d4aa8b742e26291a105717f5d",
+      "after_sha256": "99d57dc2ad768fa103ba694c2a0a470c6a79e6e07f72231949050822391efe69",
+      "bytes": 199
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/queryInfo/infoRight_n.png",
+      "before_sha256": "cc7ca28387ec9794c654f7c581ddcf930ddce121128c8998d5e48e04ccde3f2b",
+      "after_sha256": "708cb1ef0288199966ee0775cd12abd3c0e6e323613f87639abd62c5a010bf7c",
+      "bytes": 199
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/queryInfo/info_list_item.png",
+      "before_sha256": "1978fd3207cdf8b48dee839afba92619e1854048b42b27f8c0dbe00038d2ee83",
+      "after_sha256": "18ebcc9a58ed534305c9e397e4a81363ef9a6b08bf3c3df18dd028eb6b40661d",
+      "bytes": 166
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/queryInfo/info_list_item_hover.png",
+      "before_sha256": "2828873109d7ca4e961c3cf73a371258e1abcf4915d5f9b1d8d5007e21ea45e3",
+      "after_sha256": "49e0853bdcc23eb45ce8436e95662b3b18e7305233abd5597336f3d55ba46200",
+      "bytes": 166
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/queryInfo/massage.png",
+      "before_sha256": "4be5abed2b59b193a9800b77440180add5ad658273f43d808d49d85df0414880",
+      "after_sha256": "53909c127a7db7b65dc7eae4331da21cb9912997b1a358e800566f1c184590fd",
+      "bytes": 617
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/queryInfo/open_massage.png",
+      "before_sha256": "65e49c255305f73400c0b0806d8de5eff17e2bbaabead2785cbd5843953a13f9",
+      "after_sha256": "ce8aba9ba883fda03e64d468ac8bb2005769ac1a003018df7c9fbbbfc494c0e3",
+      "bytes": 614
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/queryInfo/public_info_h.png",
+      "before_sha256": "330ac6c1c6b5f0c73a02d2d25e8cbb24067be43114654758fa9814a860c8d7db",
+      "after_sha256": "18f1877d219cda5a765cf9297c48299adc7fd19e4e03bcfdfec65b3230c18429",
+      "bytes": 457
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/queryInfo/public_info_n.png",
+      "before_sha256": "ac2159d517ac2c938723dd7a8070721ce534e575ac0f187faf66ee7a53e15640",
+      "after_sha256": "f88fc5bfa4f8e39100b38bf93b3f19f9c604782d68095b954a4fb10f31bed770",
+      "bytes": 457
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/queryInfo/security_alarm_h.png",
+      "before_sha256": "11c217d1c03c92216373a02e47be6008c7ba86180697d9085b0ba95fd1de441c",
+      "after_sha256": "9a4626c4fea1999bac7e411720a39e34026d9d5e698e4d7e480d7bb73eab4a84",
+      "bytes": 480
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/queryInfo/security_alarm_n.png",
+      "before_sha256": "c49d76296c7a67d2ad039948c0117c8cfed20dc31c4e654368e0eaa2d833b6e6",
+      "after_sha256": "00284b30006b5aeda09b3f23bda618d8845b8094dbb88f0db4e1f5329edb8142",
+      "bytes": 483
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/toolbar/bar.png",
+      "before_sha256": "f6fc9f92f223434ddc8a7fb678c4d7afd236c6cc48927a6fdcdb14b54a422258",
+      "after_sha256": "47bfb6ec0af2bc87c39010de3fada4654805c96f6931578fa4e89be035cbd38c",
+      "bytes": 176
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/toolbar/broadband.png",
+      "before_sha256": "fc6dec51416f8a584d57a7088a59035f7c2d94f7f5b07c400ebad3eddf62be77",
+      "after_sha256": "23aa727bf3a7b8aa6729b6d63e1570e86c32f6ab1d1e903b5a0a686e06d6928d",
+      "bytes": 442
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/toolbar/broadband_ununited.png",
+      "before_sha256": "a2c5915ae799c2e9d8d80b0181dbb56aecece1329d645fcc4b84190e982e309a",
+      "after_sha256": "a616635c14adb0a7c48a5ae8e34324b8da28275bc44441b88508475f74dd374b",
+      "bytes": 700
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/toolbar/doormant.png",
+      "before_sha256": "f01379e5e97d74cb9d75c1e5be891fe52ffa83a4e3c47e275cda1357ff8b6653",
+      "after_sha256": "919cd379f6844e946ef2653d4521862ebefebca15700a527e6d8a72129467040",
+      "bytes": 424
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/toolbar/doorway_abnormal.png",
+      "before_sha256": "a05e6249365c866dfbfb6a60d098de95eae1a95333ebc17d0f75d8135fd93947",
+      "after_sha256": "ee84cc15c9527e06a1dd5edcb8f2da3496b0cab98498d69bc2f59fc8806823cd",
+      "bytes": 460
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/toolbar/home.png",
+      "before_sha256": "f922c983c603ee5fd6878b10fd2b38b901cb1ca9ab267b2cb74d3aae4d84e6c2",
+      "after_sha256": "bd34b3bc43d439abdb1702287666ab36f1ff2f2a18d0b0da4abc0a2bf848bea0",
+      "bytes": 471
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/toolbar/sd.png",
+      "before_sha256": "b6a8b955f64cd70ed15afde2da1efda941be64e05d131fef07bca9cc4fd179dd",
+      "after_sha256": "9da832bc9cf2f13caa59782e4106a553a4f3013c80e08b71f29553a5e3432e32",
+      "bytes": 359
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/toolbar/sd_abnormal.png",
+      "before_sha256": "26b9b7d69bb9f64cb020567a1f3d9fe93bf4d4a22e8ecd678591873bcd7317e5",
+      "after_sha256": "3cb9e99ef909b12d8dc32fb8ee36d92591569e32eed74ffd915d3034f73b96bc",
+      "bytes": 662
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/toolbar/signal0.png",
+      "before_sha256": "62db3714fa3c29009333d358ecc9e54ff69948fe41fc2c8533679eb8645d6066",
+      "after_sha256": "48e2d9cbdfc54c3a9d2b149c729c782ee30eaa77ab4f73d34b379559350e0511",
+      "bytes": 564
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/toolbar/signal1.png",
+      "before_sha256": "e7f9ad85af619f79b0db3f909ac62d1c09ce42678c8e48aa4a226e56f9235e44",
+      "after_sha256": "5f1e8d4b58348e5578b0067260e3aa54bb7180ab78a08e785cd67fc0afbf9c0b",
+      "bytes": 586
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/toolbar/signal2.png",
+      "before_sha256": "8bb615eb229b01c5ceb0cd453c98c71e85631e624333b14e100341c62f58f316",
+      "after_sha256": "b23a3766498d6121d71302674e960d2ba19672ca219fbf9494852733a1b1c019",
+      "bytes": 597
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/toolbar/signal3.png",
+      "before_sha256": "aa454f147b1ff8214ac0a305881c9f4e3f9916ccfa4db43a22bdc40beaa2bed6",
+      "after_sha256": "728d679db260611e075a80419df69c580ed17ef52e1e303addc961bd8ae54a0c",
+      "bytes": 559
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/toolbar/title.png",
+      "before_sha256": "6c6dd8c87219615d823f64f38e8b27d902fc4856c9f686435aa12376b01e22ed",
+      "after_sha256": "29221fdac2642886d96e3f6a9e64ad081759246248b226d46312528695d5f729",
+      "bytes": 700
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/toolbar/wifi_abnormal.png",
+      "before_sha256": "85d047700ae0aa93c20ccea4181a453f457ca8a68cc850aa6718914f4dc71500",
+      "after_sha256": "594df437f47a5e70cbb8ae9f66147a7f40b14d99bab2eadee31ea8fdfc50d0ae",
+      "bytes": 881
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/videotalk/BighangUp_h.png",
+      "before_sha256": "95ccb30145782aa12da1f42bf154c42c72998bd2033ce3633496264923a9ccd8",
+      "after_sha256": "64fbf2ddcbe8edeb0916dcf56fe025da63589ae090e51caae393bc2c3daa85c0",
+      "bytes": 617
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/videotalk/BighangUp_n.png",
+      "before_sha256": "f076d69ab6b08b59188916821d50d97e6a13a42d1fdc6642c99ed5f0dda30470",
+      "after_sha256": "abc53f7a58646f5cec7905390ae5ac1a6f810e1fe943ae81f23811d055f02fd3",
+      "bytes": 625
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/videotalk/IPC_Back_d.png",
+      "before_sha256": "97c0f2c6ec7da01e2ec3be9e3b088eb17b0aa5fd9d9dd74136a64f270f4acd4d",
+      "after_sha256": "1468dc069ac81a0f40cfbfec9e389ba92dc8f56dac73a1189338beeee0778914",
+      "bytes": 238
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/videotalk/IPC_Back_h.png",
+      "before_sha256": "ba09358ada3b6df0ad14153731ddf773ca6904351a3a90a97b12dd4443457e0e",
+      "after_sha256": "846da2064c4ef93fed1609d14a83c5d1729711a3247d8fbb92b2a830ce470f52",
+      "bytes": 242
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/videotalk/IPC_Back_n.png",
+      "before_sha256": "6612a39b428d1eb0dc20904c827d1f7d2e6f5d481c014bbc13ce1b0de3953d2e",
+      "after_sha256": "9901fef62ddc79d245a63b5c083a9b648a8be33aa19fcf61d766a9198a15ee09",
+      "bytes": 245
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/videotalk/addIPC_edit.png",
+      "before_sha256": "54d475474b2fb69a266af1d2f660656e184e0574648ee2a45da2ccfb3bcea716",
+      "after_sha256": "01b45306c5b4aeee81b65b526ce3841d8fc28761082383f0b75c1f0be935aebf",
+      "bytes": 264
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/videotalk/all.png",
+      "before_sha256": "a505e456c43af28be02398b2e2018ad4c5ba8ab4040d4f76c26e9dca913f1812",
+      "after_sha256": "3bcb95e9e6a0e0263b782e4f9e68d6ccd084c36d70edca7b8b427f5e9ddf9c60",
+      "bytes": 127
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/videotalk/all_push.png",
+      "before_sha256": "843c6a8115442871c4f82e65df7d7358c361eb15e9abb64d4b454989a577fead",
+      "after_sha256": "898872d51eacaffa40bc499b42d41c0adfc38840d5c2722f70f0d6819eeb2802",
+      "bytes": 127
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/videotalk/answer_disable.png",
+      "before_sha256": "d4e6ee2863db37fa6678c2762bd4559e32780cc4aff23ae4ceb34bfd3281dd1e",
+      "after_sha256": "f8a30f62a668f63748686a4c64a4af069c41ceb7634e9f54afe0acd19697061d",
+      "bytes": 809
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/videotalk/answer_hover.png",
+      "before_sha256": "d58f2c31a9b6ebb52153191b13b0e706eafcdfe34605da65b08e3cc216fe0270",
+      "after_sha256": "cf40014a53d856bfe2ae99d021a08d0af00a198df93506b4655aed10c735b8ce",
+      "bytes": 870
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/videotalk/answer_normal.png",
+      "before_sha256": "7c3eee19d10a4e512639b537a45546f533b78dbcee7ae3b0be01f7308c4dca76",
+      "after_sha256": "e60a934d2495d012988831305b6c6d9bd1787acb30eb18f15e94d0340d5657c1",
+      "bytes": 870
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/videotalk/call.png",
+      "before_sha256": "76397224ea13d1c528817afa5f6cdf30ff747b1856fb3a3daf062129e09b5cd3",
+      "after_sha256": "87a8c87f5b9359cb5319df11d5a54a6061847d258547c4a24fd5c792194da2dd",
+      "bytes": 1504
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/videotalk/call_disable.png",
+      "before_sha256": "1c12606cdf7ce658e156d42d45baed8014784f590a5f144d664f1af680372996",
+      "after_sha256": "fbe5f6803d7ef30efbcbef2e03dd98bc3087fa378ddfd9e77895f9859ecb7775",
+      "bytes": 898
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/videotalk/call_hover.png",
+      "before_sha256": "fb32eab1e96e8f55ebb6642e05da18b211f9c5ba1636b403c29d3db545512edc",
+      "after_sha256": "4d82a0aeaf11f1da2090528815799f64f95e5db9b30d209009ba9420d275a1f1",
+      "bytes": 716
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/videotalk/call_normal.png",
+      "before_sha256": "e68745674a6607608d88d64b249a38a867b1dad050c9e227fdb39f1d424753d9",
+      "after_sha256": "683eeceaf95dad35ea4685fb4fdb7b3daee799dd49c5301706ff411e0f25420d",
+      "bytes": 718
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/videotalk/call_push.png",
+      "before_sha256": "122ef8c101a8d1aefef4495ca7a3c2f2e30dbe1cf10c6e6bb598d624a41ec412",
+      "after_sha256": "409bc6bf230eb861fb103c4f20f5be819d6a929cf3b75985e64618bf0382e0b6",
+      "bytes": 936
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/videotalk/call_records_hover.png",
+      "before_sha256": "200b2d1371fe6bc30308dd7803d81f5b9ed4c800c6e6e2d568fa6d0d9971d7a0",
+      "after_sha256": "0e1af39494eafcdcb724d9fbd2f72cc05625c44f93e5d34ac3f6473a3b6aab35",
+      "bytes": 619
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/videotalk/call_records_normal.png",
+      "before_sha256": "69f23172994b961c4f5f80a7ee1ad0c4d8314309be116a34c7a2eed7ed065fd2",
+      "after_sha256": "91a5f43d6e683b93060e0c043f35b21a150d4454facd86c2dd2de75eb2ce9a3b",
+      "bytes": 623
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/videotalk/call_user_hover.png",
+      "before_sha256": "b7c039f951f14e65bb5524cd8c9882479fb4106ec14c3a27c7a5a3287bb750e9",
+      "after_sha256": "ce23909d0e26caf01cf385795e883398a68fa7adf8fbda2bd68cbea46d2c6a3b",
+      "bytes": 722
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/videotalk/call_user_normal.png",
+      "before_sha256": "7d5fff44ed95d5c51735e030a4210acd64bfb781561554985d20edd8d074f9bf",
+      "after_sha256": "dd47a18b8e6170d3a0d02ebca1fa1b5244828e9fef7f3e0a194f38983f47a6a7",
+      "bytes": 725
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/videotalk/callinfo_tips.png",
+      "before_sha256": "f25c979161c201d4503c410cb868db9fc8c396a81a7c2e6dfae368c877a685cd",
+      "after_sha256": "323c271e7b39a96cde885afd90ca04c6a7db06773a7e9689b1785de46dd1a7d2",
+      "bytes": 140
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/videotalk/camera_off.png",
+      "before_sha256": "359428244f3210563c98ed833157cabe127e2ad273042a08b1fd5846d67bccc4",
+      "after_sha256": "076dd3fa5602b407f0bb3fd01f010c40dcec270791cb716aa92d75a7b17691fb",
+      "bytes": 1317
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/videotalk/camera_on.png",
+      "before_sha256": "c06c0eb9c0f86dc2b36c137c351f1939af40dfa472ec4f36af72da28650a5609",
+      "after_sha256": "0f737d38fb9475b0f33d5cd303255886de8789c0769cb45d65b97b39f4bfd60c",
+      "bytes": 1038
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/videotalk/cameral_disable.png",
+      "before_sha256": "54d0a2d14b53beb82b520e6ed8b71db560e573f8d964ff5aab952e7607b1b9ca",
+      "after_sha256": "9d4f0689c9475b8089db7e51f1a919301cf7d96b5ffdd2ca6d8791fcd8c2302b",
+      "bytes": 494
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/videotalk/cameral_hover.png",
+      "before_sha256": "522e937736fa82350b7dfabb892ac607173100bc8dd7afd3ff5bd57274f8147e",
+      "after_sha256": "07d253cbae5f0894c4779b0ffd6b7dcf7372ea03e9fe981a5ddb450e6874e18d",
+      "bytes": 513
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/videotalk/cameral_normal.png",
+      "before_sha256": "d3f5fc6192ed5ec4f82e74860b13a95981c704179f5a18d76fda694d084129f4",
+      "after_sha256": "158c4dbac108ab8b9a6e01f2821a91c09c598d652fb6ac91417a6ce1569654ce",
+      "bytes": 513
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/videotalk/edit.png",
+      "before_sha256": "93a090a5681697a8b5590ff0e84a3603981366013e37d143df6b7c07ea6ee985",
+      "after_sha256": "fd5db17aaafed17b2daea14da3ca79892676eb727e5e8713c23cad74c3269bb4",
+      "bytes": 123
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/videotalk/eng_#_hover.png",
+      "before_sha256": "c2c25bd2fc34c115c005f60c950cb07cd09afb0b0cb298e0df6126352273e345",
+      "after_sha256": "5cfad90c97a70dd122745a42b8fa1261878e2c334a44ab11e1e94b88d50e5f6c",
+      "bytes": 1394
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/videotalk/eng_#_normal.png",
+      "before_sha256": "339204a7a5ff24cff86baabee7ee452eacac00cd434565c593e4bfbe2c018df6",
+      "after_sha256": "c9068cd2f7d73ab27f79a2ba96123ef24843536ac9b8b15d1309425f3321cf05",
+      "bytes": 1392
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/videotalk/eng_0_hover.png",
+      "before_sha256": "77e0816d12d979b2c2bfa5ee17aad6f67b798de8a36ab371db8a13e1c54f1194",
+      "after_sha256": "9f34166989c9965630c208bf0e0d3e2f96aa31dda3cb27c100bd9697b8b763ed",
+      "bytes": 1337
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/videotalk/eng_0_normal.png",
+      "before_sha256": "b7f10cc9762a590dee4d66722bc8cca634c835a2fae0eaafcf233f3abb3ac1e2",
+      "after_sha256": "eb1c110a9d67cfa3afc35ef775bc414c8298d6fc19a8737bfcb7a099548ec8d5",
+      "bytes": 1337
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/videotalk/eng_123_hover.png",
+      "before_sha256": "9c9b6f3322c34fb307a224ad70271e5e16c5ac411cfe143c30cdf30b82819b08",
+      "after_sha256": "a49ff0fef33df5632dd09257212e8a3fd55cfcdff4ace38ecb4703f23a5fb943",
+      "bytes": 1556
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/videotalk/eng_123_normal.png",
+      "before_sha256": "f763a57069d8f426eb70bf5888eaf09a8995c14f2dec5b8053661ca1e07f46e8",
+      "after_sha256": "e3642901dad946907a911cf4844d5208f25a6037834241e9e0d0102bec074d14",
+      "bytes": 1530
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/videotalk/eng_1_hover.png",
+      "before_sha256": "6c23974854528278c12022b121e5177739621ef63b6ff3b5c6b5fa28c4161126",
+      "after_sha256": "6ee53df7ab4037fa49aa1186c6a92e98acb89a0bc7afc812de83e0dda6308c41",
+      "bytes": 1244
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/videotalk/eng_1_normal.png",
+      "before_sha256": "fca16cfc8096f36ff36ec08d1abf1ee93942aecec54400da673d516736ec6752",
+      "after_sha256": "eb77fa2f496d4264dee64790688a693b4f6b5e28c6757721b27872ac14090dcc",
+      "bytes": 1247
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/videotalk/eng_2_hover.png",
+      "before_sha256": "af51270d4efd284f502af96d995080c57b8fc87a95c9701045bf64c0697cbc35",
+      "after_sha256": "a0ca05597130e3234fb56e204f72eed4560633b2534be864272f7f46bd26cff3",
+      "bytes": 1361
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/videotalk/eng_2_normal.png",
+      "before_sha256": "07cccdabba5d1f3d9b7e0d7f125b6bdb4613427ff097e7a4c16c8f11d089d892",
+      "after_sha256": "916e4c51f4d7a873a3812de66caf56c3b4e5385c6ca74c765e8de3669efd39ed",
+      "bytes": 1358
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/videotalk/eng_3_hover.png",
+      "before_sha256": "f683dd287d694dace73c50abb5b3f9d4fd056c548b6a0255e551e38996c0e082",
+      "after_sha256": "ef933f4c2aefa1a7a80656cf06cf912c176675498a6e831e81b20012eb419786",
+      "bytes": 1381
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/videotalk/eng_3_normal.png",
+      "before_sha256": "53326cea0adb7f524bb78d2df5567f8246f09f31782ece982532afda3c6822c6",
+      "after_sha256": "64caaab99d281dc0f2c8a8efa9138705e5033e9cf48fbb21e52e7de49cc8194d",
+      "bytes": 1358
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/videotalk/eng_4_hover.png",
+      "before_sha256": "882395771e8ea8787391ebe9a044f1a0c93cfd4b5756ed4c40b6fec3c42c51e2",
+      "after_sha256": "ec1aadc08f1a7658a87ca3315cac85cc3843bf1ca65418555d865c63ff40cd72",
+      "bytes": 1349
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/videotalk/eng_4_normal.png",
+      "before_sha256": "ae497d9fb28152c402d50a78210bdc84d9a73231c59aa07db30fab4380c76feb",
+      "after_sha256": "bf5a3f8de02f6e165ca6829c2ab91027b64e312a72f3ff77dc0ff245deb5a47f",
+      "bytes": 1336
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/videotalk/eng_5_hover.png",
+      "before_sha256": "125b2d85292b68e9d86a3a466ee3aad02429d8d9e32e50a24c049b4111a81e59",
+      "after_sha256": "b5cea0b6c08074916933b1ccd196341bffbc9076098ddcdcdd6d247b09416929",
+      "bytes": 1385
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/videotalk/eng_5_normal.png",
+      "before_sha256": "9260f86ea7b51832d0aac8cd201e06e1cdcaecfde50d49c33b87977cc6e94cf7",
+      "after_sha256": "bde2f72276f1fab5f9a4c16fb8c0fd744e22ff69fd15c09818eeeeae98279abf",
+      "bytes": 1379
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/videotalk/eng_6_hover.png",
+      "before_sha256": "93e2c971b5634ad779c6e8c643f670bd661432682151584ee17a6efbb9b9c5b2",
+      "after_sha256": "cb00f11bcccca0e6a1cda3523164b0eee003047fb43d528ccb5ecf72521158a2",
+      "bytes": 1410
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/videotalk/eng_6_normal.png",
+      "before_sha256": "6dcc7e8c15cf0e0dcee29c9585de37182c7196325ca8a48982b27833803d76d2",
+      "after_sha256": "1aa9aaa34e4cc6c2fad63aac57ce0cd1f705d8ba4832f4e6463ed1e72f63a883",
+      "bytes": 1404
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/videotalk/eng_7_hover.png",
+      "before_sha256": "878289f6efafa37dbd451efcb716edd29ba7e2bc55a57a340b91664b9bc01645",
+      "after_sha256": "7a4560c25ec8c643e36389113fc0814c13836ee6fa83b5f44050c9a0ae11c49e",
+      "bytes": 1304
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/videotalk/eng_7_normal.png",
+      "before_sha256": "b482688f678c7243818236fda160f7a66bc85b33949a259f29d71f5512b1b55c",
+      "after_sha256": "8cbd8688897f06b556122107cffeb35e228d53e11848934ac7495e39dd5385ca",
+      "bytes": 1311
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/videotalk/eng_8_hover.png",
+      "before_sha256": "85139d9b18598a9659b45e6185f4abd12a43d868ea4cc09ce8a9813713a4c11e",
+      "after_sha256": "c5a86810566bee770b3997a52823ebffd8e994db6340cf64a08152cdc41e66d6",
+      "bytes": 1413
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/videotalk/eng_8_normal.png",
+      "before_sha256": "c82e40048f5dd6f85d53f1cc9860e9e2dd800fda997e37f9d573aa07e2b0e90d",
+      "after_sha256": "765d979025811bf8f2146588adb0976a49245fd6a158a21befbaa66051a037c7",
+      "bytes": 1413
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/videotalk/eng_9_hover.png",
+      "before_sha256": "4d3783e4e5646acc85749b2ffcaefc3b8d43437314cbfdb8e034ccfb22f4b05c",
+      "after_sha256": "30efb471c113220320c637092201e07ddfb4f6f02a55d8349046580435866631",
+      "bytes": 1410
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/videotalk/eng_9_normal.png",
+      "before_sha256": "e4308b5ba1356bb86b68dfb8b5e1e735c277dcf64c28c7184ad22838f69b1cc5",
+      "after_sha256": "afab35850465f48f4326de795a880cccfbab58b619bf4d6f9ce1b309792c3b31",
+      "bytes": 1402
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/videotalk/eng_A_hover.png",
+      "before_sha256": "751f4f3d0eec66d750efe0436de010ea371ed89102433e9df813e9a870c2dfcb",
+      "after_sha256": "a97cfd716527413e7fe0c61b90f9ebeb771f91fbbaaa47b429ec0f24575077d1",
+      "bytes": 1341
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/videotalk/eng_A_normal.png",
+      "before_sha256": "4a5dc5e7378b1530ae02cf24f06cbaf81609995c466b20c0123e0b3142a25688",
+      "after_sha256": "aba9679d21a6aa8c740fa232469d86ac6baf82722d028e55d907fe06c7538b9a",
+      "bytes": 1328
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/videotalk/eng_B_hover.png",
+      "before_sha256": "959f3bec8f93027811092d486e4fe71f915c217bc57427f3d2f838d87f43f25c",
+      "after_sha256": "2b5255f83d7cb5a4d3d898e3edcb18a9edca27b56066af553092f1a31f845c8f",
+      "bytes": 1340
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/videotalk/eng_B_normal.png",
+      "before_sha256": "2121d3102a06218fbf60b9c452f71ecd75784c2b977efb3c718ed78512207b34",
+      "after_sha256": "df3b0a6463e51ac6689a5bd50d6585673b99ce383a571ad954a2e1581c074840",
+      "bytes": 1327
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/videotalk/eng_C_hover.png",
+      "before_sha256": "44c1f2648ee1ffc89cc931234632aa99fe8727008cad6adcd75f7d0376a1b1aa",
+      "after_sha256": "610bde82864ee47d7ddb5f7c7645f35196923e1edf2d35bc843ab8c58e930c46",
+      "bytes": 1368
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/videotalk/eng_C_normal.png",
+      "before_sha256": "e689dd95759c9d4cccb37a26794ae6879da55b14b1efc453cc45e9c213734a0c",
+      "after_sha256": "c233350879c6a815051bc6fb1c0e703429403dbcbdd9674cf6d62eb84460c31d",
+      "bytes": 1363
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/videotalk/eng_D_hover.png",
+      "before_sha256": "c03d9d453d0e730ee1367f4fc4032a700cbfc7a1b4af65f123717b17a40a2f2a",
+      "after_sha256": "e1e61029cced5c4c7d719a9bd51b1919118d7d4a73b07eab974efe7e995c3735",
+      "bytes": 1323
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/videotalk/eng_D_normal.png",
+      "before_sha256": "c9d3e5241a6253e0d54e0e498910dadda3bcf349be115250de05aa077415df1e",
+      "after_sha256": "fe1920fe975f0aeb8395ba8e37620b92a9768923a5b15f84e85a1dd07a3d70ef",
+      "bytes": 1308
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/videotalk/eng_E_hover.png",
+      "before_sha256": "7f3d121d99ba10eb5d62901c8e8bcbe365b62a9bf17b2379273fef5106902423",
+      "after_sha256": "16c4f941baac31441189720eb8598a79b5b1f1db7bf995cf785e9ef3b77c06a8",
+      "bytes": 1251
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/videotalk/eng_E_normal.png",
+      "before_sha256": "eb394955152d1be0c3e869c519c4128c169a202b67a7482e9c3b0f05f2bcabc5",
+      "after_sha256": "e8ed558ef816d85dfe40b9b20d1ee279f1ce830460b56a1dbc6d2c2041bfdf46",
+      "bytes": 1243
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/videotalk/eng_F_hover.png",
+      "before_sha256": "e81134f7cc7f13a23895892a49e45970ac509c8c1b08b32ac93073ff7379ffd7",
+      "after_sha256": "b63726966322117c6e2377c8b0e2a0e3bcdb7e7c38568925cd5f611088d25d35",
+      "bytes": 1237
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/videotalk/eng_F_normal.png",
+      "before_sha256": "ec15a4ae190c4b11b96c759605114d1f9fb1105e900f6b73aa133cdeae6fa1a9",
+      "after_sha256": "194e2f02ba6b4293d77f6068caf96104f7c3e0e178e3aa3e5e8a19056182f575",
+      "bytes": 1228
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/videotalk/eng_G_hover.png",
+      "before_sha256": "c326b4c04760e9d1b7d028949c13f7523f16a15c77f47e91e6d1d1788d288651",
+      "after_sha256": "67b83277616e789beb9b83a7c157bf7895f8b6eba4e91b1b9fdbd0f42b9f2ea2",
+      "bytes": 1390
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/videotalk/eng_G_normal.png",
+      "before_sha256": "082ca29b0fa8557bcbedd0e43e4d03bc45b91358063ffc2efabf406570619e46",
+      "after_sha256": "c54a5eba842c9b4eeb92d63c55088f70c5caeb20582a565f4148bd85a203c344",
+      "bytes": 1385
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/videotalk/eng_H_hover.png",
+      "before_sha256": "8bcf63331aa3e00e47dc9c814ae75e76c0cae8f6e3476a7c9ab1c5330452fe46",
+      "after_sha256": "5b41ac921fb784eb618f33317aa2c4733329ade0229c716555ecaec39767cb8c",
+      "bytes": 1237
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/videotalk/eng_H_normal.png",
+      "before_sha256": "abe853d20fd81e4eb59b0ea82f4e9b1724abad91628a49b26e7268f89da92111",
+      "after_sha256": "8cda2fd840ad19b97efd8bf761d5724e13ad0e2eb7e65ff50f872646313a890d",
+      "bytes": 1247
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/videotalk/eng_I_hover.png",
+      "before_sha256": "433557e4324cf5bc2be896df77770168a5800f480e7e084f3282e3105f9810d5",
+      "after_sha256": "6ddd888f087254c4a0dd73cd136470cd6ffaaea765f39a073bbdf69ac8d77cdd",
+      "bytes": 1176
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/videotalk/eng_I_normal.png",
+      "before_sha256": "ff73f863683cac862ec405f84d01c6f65a0cf4d95d60052512147004861401cc",
+      "after_sha256": "8b094ca94dcdcba79364e6829faaca20cf93b6aa070242f667f2b3d504760cdf",
+      "bytes": 1174
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/videotalk/eng_J_hover.png",
+      "before_sha256": "aa8367070d4c7f682cf643eece53ed420a95edd888873eac8c477565860bb62e",
+      "after_sha256": "7e45a53bf09707ee90acbc4726996e9d04655deafb655400310a17de3805500a",
+      "bytes": 1241
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/videotalk/eng_J_normal.png",
+      "before_sha256": "dc0040dd49ba661775f764c71c09adf912ffd6318dcd15937e493a66bf191204",
+      "after_sha256": "02bc5b7fc3d28274f70e448a9c8d7fc3304372c1937f5251e8b8c8b45a1c2f7c",
+      "bytes": 1229
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/videotalk/eng_K_hover.png",
+      "before_sha256": "ca29b0ee89606c960e94056bdaa59fed7a61c8cd7b5c66508a7ac19355f3f994",
+      "after_sha256": "7a17d5d2c0763b9556aef79cfb0ec030988fb7f597300ab46510dbb9a23d7966",
+      "bytes": 1300
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/videotalk/eng_K_normal.png",
+      "before_sha256": "049c3eeca11345e233cf03562ebc5ed50db02d10f14d53113f0fe98bc5166009",
+      "after_sha256": "169dc701d0040f45e53ff1b2bbea6ea932483798cda1905dc23b96be50760675",
+      "bytes": 1308
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/videotalk/eng_L_#_hover.png",
+      "before_sha256": "2129e16324c02c3fdea505aee063062ebb9ed6abaf1eaf761c2f5acc04a56e14",
+      "after_sha256": "c095ef98a2c16276d4ea6b65c5ce4dc5dec8fb5011895d0b8671b5ddca26176f",
+      "bytes": 1387
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/videotalk/eng_L_#_normal.png",
+      "before_sha256": "07ec748a72eb048b1130a5f4df81a636cc44dadaf0d3465055852e0d6914320a",
+      "after_sha256": "bacbf7e2bb0b7265274d5de35be90e5f78851f79f08db0c6a23d0d68937c4259",
+      "bytes": 1387
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/videotalk/eng_L_Asterisk_hover.png",
+      "before_sha256": "43e0be330998eb94d366431345107566ef0aa0ab7c2158d8a74041defb9977a1",
+      "after_sha256": "7386fc5fe776d5dfddf19739a578a825e321b851687e77942fddded741e83581",
+      "bytes": 1236
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/videotalk/eng_L_Asterisk_normal.png",
+      "before_sha256": "ada3e36ce4b8eef81118c5619dae4a31350419c97a39d6299a5376fdbcdd2808",
+      "after_sha256": "39401e607e0d88b6db0bc2fba4c52826660fd16aa8e946d21556af1d06b31918",
+      "bytes": 1229
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/videotalk/eng_L_hover.png",
+      "before_sha256": "6528ebe9558ac6e2a845925d23bbf48c53918ab7e675affd13fca75573a2b827",
+      "after_sha256": "9f4c0fa3ba7d0855adcf5d1c1e785f0e11d37950fcea22e86032bf08e8f0ef01",
+      "bytes": 1197
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/videotalk/eng_L_normal.png",
+      "before_sha256": "31155ff99c7272285956cb11c38c6e9b16ab1f01b1f0497fe2a9602ebebf108e",
+      "after_sha256": "72ecc7354b98737e05f8f4004ab0858ae2b2d3d3e972e2a1976759b0c86da458",
+      "bytes": 1193
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/videotalk/eng_M_hover.png",
+      "before_sha256": "62a5192c761bc97ad721bf64b8c071c97f0253529da2518781d37e15d16ff7c7",
+      "after_sha256": "05e5a031d5dd36ddac872b1a7540c0bc9cc94c87c40e8ffc7cebc09f8a4f5ff6",
+      "bytes": 1368
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/videotalk/eng_M_normal.png",
+      "before_sha256": "e7acfdaab7cba83b444cfc73759c256a3f56f93459dcf35941f186e4389b90fa",
+      "after_sha256": "a5ce3fcdb2f47badd85fbd7f1540f3eacd18dae830a686df683cec9166a37a41",
+      "bytes": 1356
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/videotalk/eng_N_hover.png",
+      "before_sha256": "cc652a965f886c28e59fa92335c9264ce29a69386211a404276205b3975aa76c",
+      "after_sha256": "a2b5b3ae842812c8f8280ecdcb3a17131e940ea798baf7121d7e171f7f240dcd",
+      "bytes": 1306
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/videotalk/eng_N_normal.png",
+      "before_sha256": "a9760aa204250516eb3aa62878cf50ba7d728ea6c44655002553393ed79675f9",
+      "after_sha256": "ae3cfd77512cf046449ea355722432fa0b169eb223418f95b00e64035427dc8b",
+      "bytes": 1288
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/videotalk/eng_O_hover.png",
+      "before_sha256": "134e68c19907a7b99f2ec12a906f7e0ed7de031a82653a36654ce96dfac1cfe5",
+      "after_sha256": "9c3850edfe665014052e51ea4c13d4cf7591839247ed6e4ae11a6b50db4eddee",
+      "bytes": 1381
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/videotalk/eng_O_normal.png",
+      "before_sha256": "a8b86bca8be51b807956c35c3fd530e5e9017bba9cd5deb9fc4e95111505d34c",
+      "after_sha256": "ed1bb6d469921bbd70b5d2c3de8bdbb37b66f6dd0fed47637bf529fbe213ada5",
+      "bytes": 1384
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/videotalk/eng_P_hover.png",
+      "before_sha256": "afc4e647911b90c8c0e3f105776d35cc39d5f0921dfc3f0c6b7532db392cf198",
+      "after_sha256": "49cb4e586e171254f6361789793dba78318ed15a1188775a68b5fe5e5a5ad7e0",
+      "bytes": 1293
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/videotalk/eng_P_normal.png",
+      "before_sha256": "f1a657cb1670058ba3942b3c78975c88ea69dccc93ba994da6ac0f08ca14c2bf",
+      "after_sha256": "397ebfeff7f764c8bbdb1faf29e531bbaa41e7490c1c40969b228190935293cf",
+      "bytes": 1284
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/videotalk/eng_Q_hover.png",
+      "before_sha256": "d0e407390da394821b93b9dac10fe19666cdd5a1020118d73aa0ec7b8fdcf07f",
+      "after_sha256": "04aefdd4c10da7b5679e83c194667f21d60feb6975844986069f8fd5cb961d19",
+      "bytes": 1395
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/videotalk/eng_Q_normal.png",
+      "before_sha256": "43b13d946dc1e34f593139955fbdb00f52e9a2a0c433b3993b1f7f0b31be9f21",
+      "after_sha256": "bcebc0799ca39d02bb16ff0b5f53439e01698b19f34ffeea63d40c2ddceba8e2",
+      "bytes": 1396
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/videotalk/eng_R_hover.png",
+      "before_sha256": "a88b943edcf3b9d9c7f6884db6fa6a4515be9811cd9459e42ff0aa792da68512",
+      "after_sha256": "fbcaa685974b86945e705ae23427a87375f6eedbc9022a2c46a4371a9ff6d6d0",
+      "bytes": 1331
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/videotalk/eng_R_normal.png",
+      "before_sha256": "12f8c0902e3887033961030eb93ca7a2ed804778e98a7a1982412d6ee5f9068f",
+      "after_sha256": "31d8c0097f224cd156eecb50ffbe1c5c3715189ec830b7356fb93530ed58d849",
+      "bytes": 1319
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/videotalk/eng_S_hover.png",
+      "before_sha256": "81ddff54fcab9746c32f4f9cd22ea20b255e969bb7711e170fc4892a87de165b",
+      "after_sha256": "0e86e3ee68899d69b45c72e170bc70ccebad317ab33586c08b9bd47cd5301960",
+      "bytes": 1379
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/videotalk/eng_S_normal.png",
+      "before_sha256": "7956fac2cc6884fc9a1d71d0cebf4c7dded41855fd0e765ca191c3a371ddff82",
+      "after_sha256": "0cd53328f5a2165dc55b6732c626c722efa212254126c5062ea680373e7d3456",
+      "bytes": 1366
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/videotalk/eng_T_hover.png",
+      "before_sha256": "4ede359e0720013c4b408b931ec1fd269857a139204ed16aee336043c212fc17",
+      "after_sha256": "3aece4781f58d664f9d6bc3894f1b6f7fcfbcb4673e5beb9f9a94c6bfdbd02bc",
+      "bytes": 1224
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/videotalk/eng_T_normal.png",
+      "before_sha256": "ac3625f3c18972cd84b24b780d32d57b8e5ecdaecd5454cfdc47b27eff72763b",
+      "after_sha256": "ad47b3d60cb4a53e23a9951321a4412b3397d7850846f3df41380ebf14c05fee",
+      "bytes": 1205
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/videotalk/eng_U_hover.png",
+      "before_sha256": "6355eb52b1147997e3f5fa532bd133fde9dae538f82b5669483f3bebf4fe46a3",
+      "after_sha256": "3da72937adb2efbcf651cd5a19ed4ffb76c5feadae59f84c1c1c9adc260b0a7e",
+      "bytes": 1293
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/videotalk/eng_U_normal.png",
+      "before_sha256": "6ca484095e45fa5838b831d63136f9150e6ac09b6cdeb66be56c65222736df2d",
+      "after_sha256": "f37c51c8c7a1a30b5f08967dd58f8e164a9e5106d6d14a77873fb953eb06aa72",
+      "bytes": 1289
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/videotalk/eng_V_hover.png",
+      "before_sha256": "e6cd4bc060eee109aec392194a8774f555195852ccf088b38f00c8d58098bb6a",
+      "after_sha256": "2721979cc154a19dd41ea6dc4704f2472e8d1d90a93bc66edb4cc68aabfe5054",
+      "bytes": 1339
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/videotalk/eng_V_normal.png",
+      "before_sha256": "caaa6761a88a47fa3aa6a4007c590ab49e47d3a55127c3e76a40037eff134ce1",
+      "after_sha256": "dbdc45b8149c440ca975ddb5b6f21f40d3079348eef5a86a6500295e78967747",
+      "bytes": 1341
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/videotalk/eng_W_hover.png",
+      "before_sha256": "b5c731283a9220daf6f5d9ee5b1fec403a4e2874337a71fae15a00c433cb8b34",
+      "after_sha256": "043bc5cce3af51050a0da1cc25008dfe2c48441ff40f7c7da3c10158645e2840",
+      "bytes": 1442
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/videotalk/eng_W_normal.png",
+      "before_sha256": "58a73e76e3c8db86a79a30eec8743265837e67d1702eb7947096f9629ea946bb",
+      "after_sha256": "e0a33ab1992dca2af9d87e443d258c7152ad80cf9fa0c96bd6fe9204dae05f8b",
+      "bytes": 1438
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/videotalk/eng_X_hover.png",
+      "before_sha256": "03b9801912a7f6f8ac6a6158e931f2c31fcfe2ccedb20673d6c6104ca8e3b95f",
+      "after_sha256": "d8fcbab03abd826dd7bd60b468f4c0777c4ba9f4570b15d86051f1bf7d0b1912",
+      "bytes": 1355
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/videotalk/eng_X_normal.png",
+      "before_sha256": "53ddcbeb9e846ebe71431be5b2891110a56ad0a5a8ff005907a81701aba51dc5",
+      "after_sha256": "a505a2fb6cb60c0ec052a00986346a73788fe068faa365c451feb4ff865e17c9",
+      "bytes": 1343
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/videotalk/eng_Y_hover.png",
+      "before_sha256": "535548e52c912e665024083eeca9cd80d85757fb716653e2db5c7f59ba5a6a56",
+      "after_sha256": "276faa696005eb3077e80119f3b072ff11c7be4bdee5bc4d946b5504d9149826",
+      "bytes": 1295
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/videotalk/eng_Y_normal.png",
+      "before_sha256": "d55060b4188ba91e2bede9062a0c24a1fd21fcdee7dacd35142bfd06490cd41f",
+      "after_sha256": "488c7eb6c2b12da1273e567333489c26c0b5a95f4837259bd649b3ca92474825",
+      "bytes": 1288
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/videotalk/eng_Z_hover.png",
+      "before_sha256": "c8046156682a333385fea13619f640af9b1c95d005815445b7cd14acaecd8a6b",
+      "after_sha256": "0e0cb06784d8355f52b0dd6d1ef5bdee6ab3616cd419d16bbc3357e5cb21750f",
+      "bytes": 1293
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/videotalk/eng_Z_normal.png",
+      "before_sha256": "13651fa34045d60c0df76a10a8cd05f2cb9ab1be7d6274c774501f6fee05e542",
+      "after_sha256": "33d7054000c6f34ba739bfeb8fc8a281a3545284aa1a48f06d0b974c0038ee9c",
+      "bytes": 1285
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/videotalk/eng_abc_hover.png",
+      "before_sha256": "24fbb7ea0ec71ed0d05ea7d2c86cd9e38b07d4d3d84b0fd3ed5d3a0382485d70",
+      "after_sha256": "91181ab84d9875cc59f34c4cea6250457cddf086e9016486f7fd92860993d05e",
+      "bytes": 1742
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/videotalk/eng_abc_normal.png",
+      "before_sha256": "e68f56330ca570e67fd99eb2903a21e26524fd6e7e79210f93aa997c12be36e1",
+      "after_sha256": "dbaac286ccbc277cfd3d813f6200278e720dd51e82f81c810371212a5b8e9480",
+      "bytes": 1743
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/videotalk/eng_asterisk_hover.png",
+      "before_sha256": "de9c9e2186786b853bca3754ee5651d90f0d9739d51e68cb4d3b6353afca0071",
+      "after_sha256": "c935a3504cbb051ed480d77c0751682d79b0df0398303bd5f8313903d946dcb7",
+      "bytes": 1238
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/videotalk/eng_asterisk_normal.png",
+      "before_sha256": "a743f06920ca70a51b5bb5cd403fb71b23b64a87802fffc6a1c43ff681bef7f4",
+      "after_sha256": "bd3edb7d0f8018d316d301ff2af8ad1bf7190c04763e5a51f5d468f3c21a7bc2",
+      "bytes": 1238
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/videotalk/eng_call_hover.png",
+      "before_sha256": "47405ad351ad2708d845cfa1eaca7ca621d8d6055d62c403fc21840cffc33280",
+      "after_sha256": "8b3aee8ce45c6a752a457675c3f6a1ee61df4dd5ce8000850cbb6e85aecb9fa1",
+      "bytes": 833
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/videotalk/eng_call_normal.png",
+      "before_sha256": "7bbb3c3a8a65eb7ffd0a0c74d28aef33840bb33d45253b775d6d61976dfa7018",
+      "after_sha256": "1fe84a9ad2cec48a5acd506611c82bc964342af69b8a1806b5a1c15c1b9c075a",
+      "bytes": 835
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/videotalk/hang_up.png",
+      "before_sha256": "67370f061c62e9cc7c4dfe0e3fb78167a9829c1e1608d2440abd703fb2c7db42",
+      "after_sha256": "1ced00371d72011e051d33a359e6d643d06e4f63f8b348754d5271f9e8791347",
+      "bytes": 584
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/videotalk/hang_up_push.png",
+      "before_sha256": "65fdbdb1940f200b36fb3a9de315b3cdbf2c26757f8bcddcea80f15776826f31",
+      "after_sha256": "35218fcaea5394860c6639474d992211e1f039bea0dd4c76ef0025cb9b26913f",
+      "bytes": 568
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/videotalk/hangingup_disable.png",
+      "before_sha256": "221ded75bdeee3489747f0ae18b2d6f38aaa423c9371d75b80b8583a21e34fda",
+      "after_sha256": "0f46db5137af2f3004db4e1eff79ba3991da33a801f87f2d332d93ba81d4e8d6",
+      "bytes": 430
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/videotalk/hangingup_hover.png",
+      "before_sha256": "f52a526e36d8cc4873f1994f993ae630a6b039722e7aad18afdfc3a1067e4c5c",
+      "after_sha256": "91d2f5d828c1a23c085155405409f8f4be3013a3cab1578c6a7e2982346b2b9d",
+      "bytes": 446
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/videotalk/hangingup_normal.png",
+      "before_sha256": "ad239e403b7fc9c04d0ed314f91f462d1075c2dceb041a2baefef27114fa867b",
+      "after_sha256": "e92dc1b7a4675c8015486d65adc0d1027818f120f906f6dd2425a52a09a498f2",
+      "bytes": 445
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/videotalk/info_list_item.png",
+      "before_sha256": "1978fd3207cdf8b48dee839afba92619e1854048b42b27f8c0dbe00038d2ee83",
+      "after_sha256": "18ebcc9a58ed534305c9e397e4a81363ef9a6b08bf3c3df18dd028eb6b40661d",
+      "bytes": 166
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/videotalk/info_list_item_hover.png",
+      "before_sha256": "2828873109d7ca4e961c3cf73a371258e1abcf4915d5f9b1d8d5007e21ea45e3",
+      "after_sha256": "49e0853bdcc23eb45ce8436e95662b3b18e7305233abd5597336f3d55ba46200",
+      "bytes": 166
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/videotalk/leftbar_background.png",
+      "before_sha256": "34c5eae44656dfbf382811524b041ced81d32d472627ef34293614adfec451e9",
+      "after_sha256": "33437580da4440c0a5574c9e1d0cccdf92d653b750b024f3657307da8af912b6",
+      "bytes": 233
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/videotalk/lock1_disable.png",
+      "before_sha256": "92c9fc71593db4dec6ca221b924233a7c8baae71cb1d88dff7ffb07877c0e793",
+      "after_sha256": "0201b67f3080be335fcbe3d0dcb9d2269df5f3d41fc3c72fc7cacd76e261cdbd",
+      "bytes": 571
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/videotalk/lock1_hover.png",
+      "before_sha256": "4892b093442aedf633b96811063819ca2e74a4b444be92d7af2919f1e385bf20",
+      "after_sha256": "9d5e779d612fd578f784db431a0028d196e5a8bc5adaba9c35d93f0c876ca126",
+      "bytes": 586
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/videotalk/lock1_normal.png",
+      "before_sha256": "be93ebd74b7492b5654dfdc15ec8f8be4560fd9fde6642260d41ef2e0c1a630b",
+      "after_sha256": "7269f6e9daa20a0350c78676c46b6a0711b3d1191dbfc64f06727dbc61e3e9c4",
+      "bytes": 586
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/videotalk/lock2_disable.png",
+      "before_sha256": "c9839574ee0969b0c26eeafa48a1d079d85efa17941bba8ad0c3a71748df1284",
+      "after_sha256": "feaf5a3fe0d2696f6af1eb44ab909ab801bcb3d57601601301d9342c70f26c7a",
+      "bytes": 241
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/videotalk/lock2_hover.png",
+      "before_sha256": "f0d761f913b66d168644fa671c7ed6bf78ffa162f35db1cac7a96827f39d90aa",
+      "after_sha256": "0efce2468566f1d9c8d5ac8b023b82e93c35d5d9cf333079c2fe470fbb341558",
+      "bytes": 241
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/videotalk/lock2_normal.png",
+      "before_sha256": "8a789d2db96641b97838e685162ec222df1b3c7774c7cbf8147fe463e6cd16d7",
+      "after_sha256": "0aadac3431356b328128aeadbf979d129b686f5dff2f2f9fc8ded9d55bec1a73",
+      "bytes": 241
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/videotalk/loudspeaker_off.png",
+      "before_sha256": "97f76c4ded83ded7151a77b9f66368aea464804ada05824b951ede09c07e2ab2",
+      "after_sha256": "f31302236dc49d67b6723324f724adf86e160942dd65cdc6e70ac9b0d93fc5ee",
+      "bytes": 891
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/videotalk/loudspeaker_off_push.png",
+      "before_sha256": "0f7266af98039c9d6af25b82dea5156738a663fc4abd4bbcca17e7cd1c982b03",
+      "after_sha256": "edcafadef0b0ec4526e3835c78c35690602265175136bb9398fbcf238ac3f43e",
+      "bytes": 893
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/videotalk/loudspeaker_on.png",
+      "before_sha256": "29b2e108fc5a7ff5c90434fedd627a56149524d13df18e472529063c932402a1",
+      "after_sha256": "6f31821cbbc0b08ce93f8beb7daa29d29c468802d74d39bf0ab0e1695496dba9",
+      "bytes": 715
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/videotalk/loudspeaker_on_push.png",
+      "before_sha256": "ecff2f29edc4801cd32e9af80081ad883ec859a215258a2aa99863271f61e597",
+      "after_sha256": "844e4d1cfd8e1709746f29224fb2a29fbb9835071e7ebafa9a08bb331e3cd818",
+      "bytes": 704
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/videotalk/mic_off_disable.png",
+      "before_sha256": "68359d67c65213db40e524445bbfaac67bc51978a63e87ea891476ec2087fa89",
+      "after_sha256": "5a59419d0a0ceb58a6a7be6fd62221402ed08af429a31343eaa6bae2b87bed9b",
+      "bytes": 684
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/videotalk/mic_off_hover.png",
+      "before_sha256": "4078f684be8943512fa0e94878fe859594ba729646fee694baa0474b035c7195",
+      "after_sha256": "8f1e00424aa68461c7b15c64d923b4782859906e7d048f74a075ccbace34ce58",
+      "bytes": 722
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/videotalk/mic_off_normal.png",
+      "before_sha256": "2100c64c984fab97824ad3065bd2b1cd2aeb635d4038957874c9d993b2ef9fb5",
+      "after_sha256": "c39ea9ea03f68d3c5ded16aab2b3193c9a0ca4180b341b7a73ef0afb0c1f181d",
+      "bytes": 735
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/videotalk/mic_on_disable.png",
+      "before_sha256": "fa57d6f4a4172969baec853862213e14b5c48f6279bd048359a39a90c33db862",
+      "after_sha256": "8d6ef68a7c547459ef50a9079afcb72d1f1117cd154a8ac81360c4e04c529bd8",
+      "bytes": 608
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/videotalk/mic_on_hover.png",
+      "before_sha256": "8e84a37ff2ad3e7ba20b3c84c14833e632edbb4cba6e22a05f3f2ad999dafb6d",
+      "after_sha256": "93191f42d810f82630a1d3ed74336d996a5770c0c1d31da243ccd371de540334",
+      "bytes": 637
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/videotalk/mic_on_normal.png",
+      "before_sha256": "0a51e69bae6f5e6cff0463bceabb1d2871051615fd7efbd5649e611c4a099303",
+      "after_sha256": "d164f82b2393cea461528d7c15a9ecbb3306be13fa2df0f62e33d812e167381f",
+      "bytes": 638
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/videotalk/page_num.png",
+      "before_sha256": "672a27272ed354a7614d4a443eb13c229dbfbd1db63c7bf57e732820b40d1536",
+      "after_sha256": "7344c94b4b581c2776c8084b3914db80aa53c9c406440c2f4a8baeb3cc02e5f3",
+      "bytes": 120
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/videotalk/start_record_d.png",
+      "before_sha256": "5f2cc959f95a765a45459bb55c93e1e20f63ed82ab57ebc3695ac17e584c9d74",
+      "after_sha256": "c06605f97531828c2c3de11f95b8eddbe996c8f208c7c5d8bac630564aeff3fc",
+      "bytes": 693
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/videotalk/start_record_h.png",
+      "before_sha256": "09e2657717d8d6033d296939eb37b520beb17a1a82dd44401fe6557209f50443",
+      "after_sha256": "23c35eeddf525422006961fcc2a4a5cccadf68cc06b83acb6810396c4ef1d49a",
+      "bytes": 732
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/videotalk/start_record_n.png",
+      "before_sha256": "7be886c5504b84220657d692330ef97416ec1bbd04a3fdfbad309e7c87174c48",
+      "after_sha256": "9356a5f3dead8425cc82502f0df6328b2b34e8379ecfcab4422e38e20b66ff57",
+      "bytes": 748
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/videotalk/stop_record_d.png",
+      "before_sha256": "a1de02c399afeb7d6a8b064bf8ca9f219c5f5c0cc0ea603cfae52d285b16d954",
+      "after_sha256": "a4fc48cd847bef075c35a358277b98431299b3aa1736d1241cddabf7b4ec6391",
+      "bytes": 643
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/videotalk/stop_record_h.png",
+      "before_sha256": "30118cd7b1568e8fa871bbd902963c9a08843c5c1acd11422a289310384c3182",
+      "after_sha256": "7773b7d9bf077648b25b0a15d1b32c6a6437e8208f04a12bd5add1509fb00dc3",
+      "bytes": 680
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/videotalk/stop_record_n.png",
+      "before_sha256": "5f041bfafe35f2b834d7f933c50c4e4a63dd219765aff33cabdcee5e001892c5",
+      "after_sha256": "b64573c3d2a5d300f94033c71e0d89e08fee486e302d93a0735233cf9e511cc8",
+      "bytes": 699
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/videotalk/table_button.png",
+      "before_sha256": "f79107cf432daf1cd125747d1e10f0fc2c178abf07d51d37e981ea6d55099c10",
+      "after_sha256": "3bcb95e9e6a0e0263b782e4f9e68d6ccd084c36d70edca7b8b427f5e9ddf9c60",
+      "bytes": 127
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/videotalk/table_button_general.png",
+      "before_sha256": "d554aee00cc3db49e2eb5ca5efa95ebc8c760610894d1f5480cbe3e56e6733a7",
+      "after_sha256": "0e3544f19ca82476a24c6ab6769cc1fcdea089e0883ea0cbd801720d622d7a6c",
+      "bytes": 351
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/videotalk/table_button_hover.png",
+      "before_sha256": "83026030da8eb3d69508cd6b551b8d6981fdcb3e5bb861acd378e5f7a2ad0023",
+      "after_sha256": "898872d51eacaffa40bc499b42d41c0adfc38840d5c2722f70f0d6819eeb2802",
+      "bytes": 127
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/videotalk/table_button_hover_general.png",
+      "before_sha256": "d575bceb58c9b82939d9501f2ba9a75958157ff446f2563e90cb24557b5d5bc4",
+      "after_sha256": "7af43ebba7eb62277b28877c05faefd5b8645475d38b2dd7f43aa6d07c583a93",
+      "bytes": 358
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/videotalk/talk_records_hover.png",
+      "before_sha256": "2a4b626270ea8161722751a652b31abf74cdf43c50eedce6b76aa6402a90aa6a",
+      "after_sha256": "0e1af39494eafcdcb724d9fbd2f72cc05625c44f93e5d34ac3f6473a3b6aab35",
+      "bytes": 619
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/videotalk/talk_records_normal.png",
+      "before_sha256": "345b20dcec919e4f468052e20fa860a9bb71fd00f98cb61ec45cb0e120469acf",
+      "after_sha256": "91a5f43d6e683b93060e0c043f35b21a150d4454facd86c2dd2de75eb2ce9a3b",
+      "bytes": 623
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/videotalk/tip_snapshot.png",
+      "before_sha256": "412c413291c1d4c82c8d26d9c7387a7060fa459f8a57bcb14a12e2c67c97a2fd",
+      "after_sha256": "d38b6f795bc883a79de015f2e875633acb590bc790c51b1a1974b047bb74ba7f",
+      "bytes": 227
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/videotalk/tipfaile_snapshot.png",
+      "before_sha256": "8b5368ef1278ef5015168c2d812a704fa4d58287e5dac32a04d855e7f007be4a",
+      "after_sha256": "d38b6f795bc883a79de015f2e875633acb590bc790c51b1a1974b047bb74ba7f",
+      "bytes": 227
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/videotalk/volume_plus_disable.png",
+      "before_sha256": "aba09cac4006ba6546299a98d0bf766864806c32e955a5a061086538e40df91a",
+      "after_sha256": "5185a09ed55fd9910d2cf47d5150028b7ebbac66598145abed5a01cd861110f4",
+      "bytes": 472
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/videotalk/volume_plus_hover.png",
+      "before_sha256": "143bb552c737131b0033e4103be7e43fd3ee22745bde102390e008d93e561bfd",
+      "after_sha256": "84d42814ac305a299a97f16dd894a58344197c315458a292221924198ab6deb1",
+      "bytes": 498
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/videotalk/volume_plus_normal.png",
+      "before_sha256": "1a49e56bc9d19c55b393c9f79ceb9742ffe6851e26739b1e63bf1e6ce3164f18",
+      "after_sha256": "1a3eb65b855c15f84e460ec5d8892d1c29e6ed8ce06b0c8c9b43f220c1add334",
+      "bytes": 497
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/videotalk/volume_reduce_disable.png",
+      "before_sha256": "32fb8117d6955169ddab341e88b5f9ebbb25deed10f113fe9dd1f2a0cd661a5c",
+      "after_sha256": "afc0e2582070c2b72e339217c3e139e2f9ff57a4549588aaf3098bee1de2cf27",
+      "bytes": 370
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/videotalk/volume_reduce_hover.png",
+      "before_sha256": "1a652cb429937862821eacc17fe50c561b7bfd4e5a846fd4e16890e72e1845a9",
+      "after_sha256": "801b2d41ca357894a704eaee68b96a56a18c0d3680a0d4d8fc6caea0a571ebcc",
+      "bytes": 378
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/videotalk/volume_reduce_normal.png",
+      "before_sha256": "36e4ca62f759a470cf9f93a5b2112a072804f5fa14aac4b7eabd6654a370262b",
+      "after_sha256": "2a1cb708fe912be4edc160d0b2c77f159f877523ba5a68aaf0ce3c8652869950",
+      "bytes": 378
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/vthedit_normal.png",
+      "before_sha256": "184d986a329dc6e75ab74b22f9e9fc087bd375df5a0ea79120dbfb428027a430",
+      "after_sha256": "c1abe5a5cf4c32e1a85dbebe8f437310fda185906c1825083d3263b3a7c3ef8e",
+      "bytes": 360
+    },
+    {
+      "partition": "gui",
+      "path": "/Skins/vthedit_select.png",
+      "before_sha256": "16479c86b6a17d0b49386bd8c98a4c5270ff3d878b7647152a1d21756ae88fd2",
+      "after_sha256": "0380a48b83a89cb2705c6cb28d4799765abdd8b4af6950ded90afafa0555cdff",
+      "bytes": 360
+    },
+    {
+      "partition": "data",
+      "path": "/Fonts/Font.bin",
+      "before_sha256": "01d2e7857dcd9cdaae4011061a2b7bf53b62ee15b79820c7f127260f95c63bdb",
+      "after_sha256": "80a31e83216b0bcf55d7fc63d2b07b38e16522536cb8327ca6aa70a1b2a483a4",
+      "bytes": 177720
+    },
+    {
+      "partition": "data",
+      "path": "/Fonts/Font24.bin",
+      "before_sha256": "ba4ad7a90a568cd869b96f2a859eb32aae4dde0952e5ac8658716bd97559322b",
+      "after_sha256": "58f503e48b85e8ffd977dbc3cab01e7e9216af3282582a4995b82fc934775a46",
+      "bytes": 92440
+    },
+    {
+      "partition": "data",
+      "path": "/Sounds/phoneRing/01_Jarvis_Chime.mp3",
+      "before_sha256": null,
+      "after_sha256": "28fc99b8ab788849700e9eba35370fa9240474f60db3e274fe4989b0b18332b4",
+      "bytes": 8208
+    },
+    {
+      "partition": "data",
+      "path": "/Sounds/phoneRing/02_Soft_Glass.mp3",
+      "before_sha256": null,
+      "after_sha256": "4345bfd6b2ca2aef2fd2f2ca93fa8232d629a3944534266661042bc6095cdedf",
+      "bytes": 8352
+    },
+    {
+      "partition": "data",
+      "path": "/Sounds/phoneRing/04_Porcelain.mp3",
+      "before_sha256": null,
+      "after_sha256": "0791922c395c0fd74c9496f0adf03ad3976712b0d73aa5cfb52212055c6a59f4",
+      "bytes": 16416
+    },
+    {
+      "partition": "data",
+      "path": "/Sounds/phoneRing/06_House_Call.mp3",
+      "before_sha256": null,
+      "after_sha256": "e5ddf28ff47806a695c1df5416b6a3ea83eb178fa7bca2dd7872d217a01bf6b4",
+      "bytes": 8928
+    },
+    {
+      "partition": "data",
+      "path": "/Sounds/phoneRing/07_Signal_Pair.mp3",
+      "before_sha256": null,
+      "after_sha256": "00b57f87bdc0a2bd94d8fedf7dcdd0bf2c4645f7c8d4160fd315edbcac253841",
+      "bytes": 16416
+    },
+    {
+      "partition": "data",
+      "path": "/Sounds/phoneRing/08_Pulse_Line.mp3",
+      "before_sha256": null,
+      "after_sha256": "3e8bc0ba4214b2d142d584c754ad5e56f9c962e31ce70752e13b6c995d2fb74b",
+      "bytes": 16416
+    },
+    {
+      "partition": "data",
+      "path": "/Sounds/phoneRing/09_Urgent_Call.mp3",
+      "before_sha256": null,
+      "after_sha256": "cd193b66d3b63c3812e3db99b2da2b5b7ff090dc5f6d44675d617bd4938e59b4",
+      "bytes": 16416
+    },
+    {
+      "partition": "data",
+      "path": "/Sounds/phoneRing/10_SOS_Pulse.mp3",
+      "before_sha256": null,
+      "after_sha256": "c646e0c5fd1dc6406f78b0362019f37aa16532dc5db042a7ee4f6fafb5794ee3",
+      "bytes": 10512
+    },
+    {
+      "partition": "data",
+      "path": "/Sounds/phoneRing/phone_ring1.mp3",
+      "before_sha256": "e4792951f1d1a167efd33d9b118085b12619ad10f4023238af74c1f06adbf49a",
+      "after_sha256": "9dd155b1e4d35e816b7d7e72d1a77907db26033c55873740e922e6345e52aec7",
+      "bytes": 7344
+    },
+    {
+      "partition": "data",
+      "path": "/Sounds/phoneRing/phone_ring2.mp3",
+      "before_sha256": "315458e2836dfd4fdb174e2e3a930aadb28ab45ad2b2ecfa312498c3e26b6479",
+      "after_sha256": "06d4c2f9b7b92414e71360f9fe49d48b698e0b63b4dab88e6ada43e2d343a3f2",
+      "bytes": 16416
+    },
+    {
+      "partition": "data",
+      "path": "/Strings/English.txt",
+      "before_sha256": "e0c8c78e84944dc88996fbb6cea89baf4eedbe204adaaba33e26a13b179cf140",
+      "after_sha256": "254b62ffe0147ac70970d52eba63986541e6d28166d70525351cfe2e7b64ed41",
+      "bytes": 22131
+    }
+  ],
+  "vto": [
+    {
+      "partition": "data",
+      "path": "/Sounds/English/Finger_print_collect_once.mp3",
+      "before_sha256": "06824c5eb83834c3f58a8ca04f96723232f3cfcad56dfc110a824d2896f45920",
+      "after_sha256": "3e836a448e93a6fb266f8ca80374ec0af2a54128023619e55a4f7961a2acb0b8",
+      "bytes": 4824
+    },
+    {
+      "partition": "data",
+      "path": "/Sounds/English/Finger_print_collect_twice.mp3",
+      "before_sha256": "bd99d2a1c669d815990b9c5930012fc60e6c6c1161460bfab81ddfc46919af39",
+      "after_sha256": "94ac32f33e9dd906106d8ce03829163e77194e56f6aea744286659bbdbbc3954",
+      "bytes": 4536
+    },
+    {
+      "partition": "data",
+      "path": "/Sounds/English/busy.mp3",
+      "before_sha256": "dfed9234372653e50caf76c84e0ef76a8596690f33cf92230d6bbf2a3f9479df",
+      "after_sha256": "37b4096c321e8b3045b94f99339025175813a5fc47c333b8f80c3a9c6079a4ba",
+      "bytes": 3888
+    },
+    {
+      "partition": "data",
+      "path": "/Sounds/English/call.mp3",
+      "before_sha256": "74dfcc8adc3867a482f9c007c1650b1ac313ce4aeb06e4501c2c49bbac86f3ac",
+      "after_sha256": "e16f691e4b0e1b20087e378533810134b3735efbe8b120ae192edb1872ffafe2",
+      "bytes": 3888
+    },
+    {
+      "partition": "data",
+      "path": "/Sounds/English/callfailed.mp3",
+      "before_sha256": "e1398609884e8fcac794c4abde779abadec0dcbfc07a65422e89c1ad5eaaf2f8",
+      "after_sha256": "12704a7693dc237363a06a2fd8e0c6dd1343d2b565c2ce87fe506936e73296af",
+      "bytes": 4752
+    },
+    {
+      "partition": "data",
+      "path": "/Sounds/English/errorpass.mp3",
+      "before_sha256": "ec2f547e830c908aefae397209a7b07518a1de94e79245384bb2c9576e56553f",
+      "after_sha256": "7d7ced6dda2528e4e1c6a0c80b964829c14f48fa794986814bb101cf862ed0ad",
+      "bytes": 4896
+    },
+    {
+      "partition": "data",
+      "path": "/Sounds/English/finger_print_collect_error.mp3",
+      "before_sha256": "cf6743395972bfaef56d69e793c68cb0c9851c0b80bb5db35ac82436fb65de94",
+      "after_sha256": "6ac0cdb76bcdb2b7f46ab547de7b6d8aebf1e9cb1f1ef372f909bd0077e84dfd",
+      "bytes": 7344
+    },
+    {
+      "partition": "data",
+      "path": "/Sounds/English/finger_print_collect_ok.mp3",
+      "before_sha256": "12c31467c53cac14d56401339a1b727532a81b83f567f87aa0911d605b0c2401",
+      "after_sha256": "baa77eef77d9d7a7b452d51fd81802753c7d277c8ac5f443dbd4df7cc094db3e",
+      "bytes": 4896
+    },
+    {
+      "partition": "data",
+      "path": "/Sounds/English/finger_print_not_match.mp3",
+      "before_sha256": "0bf4d5142770996cb8415494e5ae0dcb4f4fa102e7d8097d8c8ef631036b220c",
+      "after_sha256": "357edf1754ec326f322f4851fc1f9866df16a5db18e329ed9a8f81c20d13d711",
+      "bytes": 4824
+    },
+    {
+      "partition": "data",
+      "path": "/Sounds/English/finger_print_start_collect.mp3",
+      "before_sha256": "5ffed223e13c59ad42c03d13fa50d7a00f90d383e0ca6c0ff0e43460bf75d2cc",
+      "after_sha256": "ea715cf6657c651c15efdb09c292de7617015e0d962209699227ecb6a24cdc02",
+      "bytes": 5616
+    },
+    {
+      "partition": "data",
+      "path": "/Sounds/English/hangup.mp3",
+      "before_sha256": "01eccf9f5732a541aba2b72ff65c2c234bb742d85cfde7af07f77969f2fa7d06",
+      "after_sha256": "9a0225795b95a80f7119362ab6a24a83d839860993f134f22589604974020891",
+      "bytes": 1512
+    },
+    {
+      "partition": "data",
+      "path": "/Sounds/English/msg_select_build.mp3",
+      "before_sha256": "50cec7b23aaf95e70abc14635b25e1b0db5b81391c34ae49b5826f08885f9e03",
+      "after_sha256": "4609a1ff686fbba9324c2ec6678fe8067f97c3d52d7ce14b696170db03c7ea93",
+      "bytes": 6264
+    },
+    {
+      "partition": "data",
+      "path": "/Sounds/English/msg_select_villa.mp3",
+      "before_sha256": "32b5dc191bcfda0c3550e9ec0c1b34309dab46f74aa2ad2b84977f73397dbdc3",
+      "after_sha256": "cb9b7af423a3cfbeb2ccc5fe863f3ab2582d1b172f5e90719a2cc13f500c0b6f",
+      "bytes": 5472
+    },
+    {
+      "partition": "data",
+      "path": "/Sounds/English/msg_succ.mp3",
+      "before_sha256": "00fc9e7bec4415c9967d3888b2b82d7eff8d525329677e29a897b775a36e0a59",
+      "after_sha256": "bc12406e8e4c208367a80e786adcde686d93330f656c206edd8deab6ecada702",
+      "bytes": 4464
+    },
+    {
+      "partition": "data",
+      "path": "/Sounds/English/msg_tip.mp3",
+      "before_sha256": "d1e3bf5eb1f2523120cf52d743fd4c5aa7f30b21985dfd8722f62f557e0b48d8",
+      "after_sha256": "a086d68187d687d62b407335a268e6d8df0671f0a910e9c5577a30f9fc05fe72",
+      "bytes": 6984
+    },
+    {
+      "partition": "data",
+      "path": "/Sounds/English/notexist.mp3",
+      "before_sha256": "b04c11d312e861737c4130b6853256e4480c15cbdbb55628533d11a45673e51a",
+      "after_sha256": "551f42ff88a68a227ec27f0728d571b4c4e991eafd737b588f0e3c9e59a07010",
+      "bytes": 4896
+    },
+    {
+      "partition": "data",
+      "path": "/Sounds/English/num0.mp3",
+      "before_sha256": "8ad6ffd20655dc5d4d9e5ce38760c6057dcceda80bd748eddf918f649c311acc",
+      "after_sha256": "15583101cade8793518008aa201038e94fe2f77437619174becff81733f67f60",
+      "bytes": 3888
+    },
+    {
+      "partition": "data",
+      "path": "/Sounds/English/num1.mp3",
+      "before_sha256": "5ac6f4ea3d0d29e786ef4cca6ce41790b8c3fe4dc16515f8a991d029f287dea9",
+      "after_sha256": "7ceb03353386c7a5251439e7b6af314ea18bdfaed32843e64dd576f7826546e3",
+      "bytes": 3888
+    },
+    {
+      "partition": "data",
+      "path": "/Sounds/English/num2.mp3",
+      "before_sha256": "8b0fe6831ee6560c39a7600101f79e23f87d4694ee3392288c8ee91d50709ecf",
+      "after_sha256": "54a796702a3fbe94dbf48fda8b485ea9365519964fee079038cdb3666520f6ff",
+      "bytes": 3888
+    },
+    {
+      "partition": "data",
+      "path": "/Sounds/English/num3.mp3",
+      "before_sha256": "a6e2f38a22cc00f4d94200e10b215b968098d7d394f00b549a357ba698365682",
+      "after_sha256": "e4b5387b2cd05565a38b836f2da3e143dbe522880a5df4511a3983582505b93e",
+      "bytes": 3888
+    },
+    {
+      "partition": "data",
+      "path": "/Sounds/English/num4.mp3",
+      "before_sha256": "9717e67f5a7ec147d881e0bb4637d3d15d6bea20f492555a2a3d6c70b9491434",
+      "after_sha256": "ca379881427e6658878e041303b23de3cac29ad204fa2cb7e2d1998dd2e8c7a3",
+      "bytes": 3888
+    },
+    {
+      "partition": "data",
+      "path": "/Sounds/English/num5.mp3",
+      "before_sha256": "47b8ff628099fda58e6e4a65437cf4bd83aa697563eec3141d182a91d932ebad",
+      "after_sha256": "867d1cfb225dda0469011e6a0131643b6cc105713ba36fee8797489bbd453998",
+      "bytes": 3888
+    },
+    {
+      "partition": "data",
+      "path": "/Sounds/English/num6.mp3",
+      "before_sha256": "437086679c5cd006725605a4c67c624918f2e1ce74f8be18789d9167e92c7955",
+      "after_sha256": "0cfd9737e516e39b8afc873526b9383f07d881179193fdbb78cd0052465b5f52",
+      "bytes": 3888
+    },
+    {
+      "partition": "data",
+      "path": "/Sounds/English/num7.mp3",
+      "before_sha256": "5e4ab6f870f1b89159ceba8c2cfa0f8e16958cc2be2459c7aa4adbd13814b703",
+      "after_sha256": "232b83081654fc024e9a31fed30e16fb7f2c5bcdf492661f5c41e521f5aeece5",
+      "bytes": 3888
+    },
+    {
+      "partition": "data",
+      "path": "/Sounds/English/num8.mp3",
+      "before_sha256": "6e1f99c15fcf1b897ee36fc1c0e6617d6f0c4e69dd4080a956a5eb69d65572c7",
+      "after_sha256": "37b2d7de81da06a905fcad6c2a995cb9dd17e7518be7695678b7f887c81cec8c",
+      "bytes": 3888
+    },
+    {
+      "partition": "data",
+      "path": "/Sounds/English/num9.mp3",
+      "before_sha256": "d7ef0b8f521f3e6c7bf2d69138e8d77779877436ec82920941c1f5c34a76770d",
+      "after_sha256": "fca0dc03a47434bb4020a221be81edd6eb7cef50cc7d6c840f4ca4972438bad5",
+      "bytes": 3888
+    },
+    {
+      "partition": "data",
+      "path": "/Sounds/English/offline.mp3",
+      "before_sha256": "914d99fe5889de77dd2f95af440d4e2a375779b91eecb669a586eacc8f768663",
+      "after_sha256": "9f3c304d49b05e7f23b97ce0948d0df7fc4f8418f2edea8ab1f2f5e7dc51e1ac",
+      "bytes": 4752
+    },
+    {
+      "partition": "data",
+      "path": "/Sounds/English/unlock.mp3",
+      "before_sha256": "aee2604c40d0d15aa55c3efb3a295bb7415733b95df5a128996499639b3fc4aa",
+      "after_sha256": "ac31f152f0cc1510db94c8fcf0b4ebc2bd0b19dfd089d4ea5719dafdcb0cdbaa",
+      "bytes": 4104
+    },
+    {
+      "partition": "data",
+      "path": "/Sounds/English/unresponse.mp3",
+      "before_sha256": "a8f123487ed3cae1b22890f39fca959b1b2efee4264b6b1ef82f8805d1aee822",
+      "after_sha256": "b7636fd5607e7224124623cb1262bfc7da8039844c7f7e764c18272cbcbc3961",
+      "bytes": 4608
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "device_id": "vth5241d-hw1.10-dm365",
+  "images": [
+    {
+      "installation_package": "intercom-rebuild-kit-1.0.1.zip",
+      "package_sha256": "665bd0ec86e839539c2e7090473e95193e5e7e34ac0faacfa4b574865c0b5458",
+      "release_url": null,
+      "download_url": null,
+      "redistribution_status": "pending",
+      "kind": "vendor",
+      "version": "4.300.0000000.5.R",
+      "vendor_build_date": "20211126",
+      "filename": "General_VTH52X1D_Eng_P_SIP_V4.300.0000000.5.R.20211126.bin",
+      "sha256": "28ebf1f919526121de710c5bcbaff54f298b7d32f42d7e5ec7f96cd2bac471cb",
+      "archive_member": "firmware/inputs/vth-vendor.bin",
+      "language": "English vendor base",
+      "source": "Dahua; exact original input recorded in reference package 1.0.1",
+      "validation": "hash_pinned_reference_input"
+    },
+    {
+      "installation_package": "intercom-rebuild-kit-1.0.1.zip",
+      "package_sha256": "665bd0ec86e839539c2e7090473e95193e5e7e34ac0faacfa4b574865c0b5458",
+      "release_url": null,
+      "download_url": null,
+      "redistribution_status": "pending",
+      "kind": "custom",
+      "version": "1.0.1",
+      "vendor_base_version": "4.300.0000000.5.R",
+      "filename": "Intercom_VTH5241D_1.10.bin",
+      "sha256": "dc99a52aeacc244714cfdc4465eca16f9bca76fd066e9fe92ac20a4d87e8fe62",
+      "archive_member": "firmware/example/Intercom_VTH5241D_1.10.bin",
+      "language": "German reference customization",
+      "source": "Reference package 1.0.1, example profile",
+      "validation": "offline_verified",
+      "physical_acceptance": "pending"
+    }
+  ]
+}

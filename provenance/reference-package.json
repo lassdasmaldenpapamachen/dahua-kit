@@ -1,0 +1,13 @@
+{
+  "reference_package": {
+    "archive": "intercom-rebuild-kit-1.0.1.zip",
+    "sha256": "665bd0ec86e839539c2e7090473e95193e5e7e34ac0faacfa4b574865c0b5458",
+    "bytes": 88333364,
+    "files": 812
+  },
+  "kit": "kits/vto2000a-vth5241d",
+  "source": "Sanitized reference release 1.0.1",
+  "firmware_bytes_changed": false,
+  "public_physical_acceptance": "pending",
+  "git_firmware_inputs_included": false
+}

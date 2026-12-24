@@ -1,0 +1,62 @@
+{
+  "custom_wss_url": "wss://@DOMAIN@/sip/ws",
+  "pbx_server": "@DOMAIN@",
+  "ice_config": {
+    "iceGatheringTimeout": 1500,
+    "iceTransportPolicy": "all",
+    "iceServers": []
+  },
+  "users": [
+    {
+      "ha_username": "@USER1_ID@",
+      "extension": "@USER1_ENDPOINT@",
+      "password": "@SIP_PASSWORD@",
+      "display_name": "Person1 \u00b7 R1"
+    },
+    {
+      "ha_username": "@USER2_ID@",
+      "extension": "@USER2_ENDPOINT@",
+      "password": "@SIP_PASSWORD@",
+      "display_name": "Person2 \u00b7 R1"
+    },
+    {
+      "ha_username": "@USER3_ID@",
+      "extension": "@USER3_ENDPOINT@",
+      "password": "@SIP_PASSWORD@",
+      "display_name": "Person3 \u00b7 R2"
+    },
+    {
+      "ha_username": "@USER4_ID@",
+      "extension": "@USER4_ENDPOINT@",
+      "password": "@SIP_PASSWORD@",
+      "display_name": "Person4 \u00b7 R2"
+    },
+    {
+      "ha_username": "@USER5_ID@",
+      "extension": "@USER5_ENDPOINT@",
+      "password": "@SIP_PASSWORD@",
+      "display_name": "Person5 \u00b7 R3"
+    }
+  ],
+  "sip_video": false,
+  "auto_answer": false,
+  "outgoingRingtoneUrl": "/sip_core_files/ringback-tone.mp3",
+  "incomingRingtoneUrl": "/sip_core_files/ring-tone.mp3",
+  "popup_config": {
+    "auto_open": true,
+    "large": false,
+    "hide_header_button": true,
+    "buttons": [],
+    "extensions": {
+      "@D1_NUMBER@": {
+        "name": "@D1_TITLE@"
+      },
+      "@D2_NUMBER@": {
+        "name": "@D2_TITLE@"
+      },
+      "*990": {
+        "name": "Audiotest"
+      }
+    }
+  }
+}

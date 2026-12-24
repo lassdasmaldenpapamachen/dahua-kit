@@ -1,0 +1,1 @@
+{"domain":"jarvis_intercom","name":"Jarvis Anrufe","version":"0.1.0","documentation":"https://www.home-assistant.io/integrations/camera/","dependencies":["http","websocket_api","camera"],"codeowners":[],"iot_class":"local_push"}

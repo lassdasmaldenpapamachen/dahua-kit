@@ -1,0 +1,11 @@
+private/
+build/
+node_modules/
+__pycache__/
+*.pyc
+*.o
+source/squashfs-tools/mksquashfs
+source/squashfs-tools/unsquashfs
+*.pcap
+*.age
+*.sops.*

@@ -1,0 +1,90 @@
+{
+  "status": "PASS_NO_UNRESOLVED_PERSONAL_DATA_FINDINGS",
+  "revision": "1.0.1",
+  "archive": {
+    "archive": "intercom-rebuild-kit-1.0.1.zip",
+    "sha256": "665bd0ec86e839539c2e7090473e95193e5e7e34ac0faacfa4b574865c0b5458",
+    "bytes": 88333364,
+    "files": 812,
+    "checksum_records": 811,
+    "unchanged_files": 801,
+    "changed_or_added_files": [
+      "FORUMPOST.bbcode.txt",
+      "FORUMPOST.md",
+      "README.md",
+      "SHA256SUMS",
+      "docs/11-paketpruefung.md",
+      "docs/12-herkunft.md",
+      "provenance/privacy-review.json",
+      "provenance/release-tests.json",
+      "provenance/source-files.json",
+      "templates/ha/jarvis-sip-pilot/browser-config.json",
+      "tests/test_package.py"
+    ],
+    "all_firmware_and_media_bytes_identical_to_deep_scan": true,
+    "zip_crc_pass": true,
+    "all_sha256_pass": true,
+    "outer_archive_comments_and_extra_fields_empty": true,
+    "private_work_and_cache_excluded": true,
+    "profile_titles_verified_after_json_decode": true
+  },
+  "scope": "All delivered ZIP entries; nested firmware/filesystems/compressed remnants; decoded strings, source maps, metadata and media.",
+  "comparison": {
+    "source_files": 1645,
+    "rules": 1537,
+    "categories": {
+      "account_or_label": 206,
+      "email": 4,
+      "historical_number": 3,
+      "identity": 415,
+      "mac": 521,
+      "network": 254,
+      "personal_term": 16,
+      "secret": 110,
+      "short_name": 8
+    },
+    "decrypted_vaults": 7
+  },
+  "inspection": {
+    "payloads_scanned": 8151,
+    "encoded_variants": 8777,
+    "decoded_text_objects": 310,
+    "decoded_pem_objects": 8,
+    "classified_candidate_matches": 4793,
+    "unresolved_findings": 0
+  },
+  "media": {
+    "changed_images_ocr": 507,
+    "changed_images_visually_reviewed": 507,
+    "contact_sheets": 7,
+    "ocr_private_hits": 0,
+    "ocr_reviewed_generic_project_label_matches": 1,
+    "audio_unique": 85,
+    "audio_categories": {
+      "unchanged_vendor_audio": 43,
+      "generic_synthetic_speech": 28,
+      "synthesized_instrumental_ringtone": 10,
+      "non_speech_tone": 2,
+      "unmodified_upstream_sip_tone": 2
+    },
+    "audio_unclassified": 0
+  },
+  "changes": [
+    "Replaced one site-specific Unicode-escaped entrance label with its profile token.",
+    "Added a regression assertion for both entrance names in both profiles.",
+    "Removed private predecessor fingerprints from public provenance."
+  ],
+  "retained_intentionally": [
+    "Public example names, addresses and documented bootstrap credentials.",
+    "Manufacturer default literals and byte-identical manufacturer SSH keys.",
+    "Software/component names, upstream documentation links and required author/license attribution."
+  ],
+  "validation": {
+    "python_tests_passed": 13,
+    "browser_fixture": "pass",
+    "archive_crc_and_all_file_sha256": "pass",
+    "documentation_links": "pass",
+    "no_live_system_changes": true
+  },
+  "limits": "No further household-private data identified in this audit. Finite comparison and inspection do not establish a mathematical guarantee about all unknown information."
+}
